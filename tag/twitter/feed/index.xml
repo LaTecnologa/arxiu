@@ -12,8 +12,8 @@
 
 <channel>
 	<title>Twitter &#8211; La Tecnòloga</title>
-	<atom:link href="/tag/twitter/feed/" rel="self" type="application/rss+xml" />
-	<link>/</link>
+	<atom:link href="/arxiu/tag/twitter/feed/index.xml" rel="self" type="application/rss+xml" />
+	<link>https://latecnologa.github.io/arxiu/</link>
 	<description>La revista tecnològica digital en català</description>
 	<lastBuildDate>Sat, 27 Nov 2021 21:24:05 +0000</lastBuildDate>
 	<language>ca</language>
@@ -24,15 +24,15 @@
 	<generator>https://wordpress.org/?v=5.8.2</generator>
 
 <image>
-	<url>/wp-content/uploads/2019/10/icona_64_fons_trans.png</url>
+	<url>https://latecnologa.github.io/arxiu/wp-content/uploads/2019/10/icona_64_fons_trans.png</url>
 	<title>Twitter &#8211; La Tecnòloga</title>
-	<link>/</link>
+	<link>https://latecnologa.github.io/arxiu/</link>
 	<width>32</width>
 	<height>32</height>
 </image> 
 <site xmlns="com-wordpress:feed-additions:1">177489427</site>	<item>
 		<title>Twitter fa una prova per fer canviar als usuaris les respostes ofensives</title>
-		<link>/2020/05/06/twitter-experiment-canviar-usuaris-respostes-ofensives/</link>
+		<link>https://latecnologa.github.io/arxiu/2020/05/06/twitter-experiment-canviar-usuaris-respostes-ofensives/</link>
 		
 		<dc:creator><![CDATA[La Tecnòloga]]></dc:creator>
 		<pubDate>Wed, 06 May 2020 17:35:29 +0000</pubDate>
@@ -69,7 +69,7 @@
 
 
 
-<figure class="wp-block-image size-large"><img loading="lazy" width="2048" height="1387" src="https://i1.wp.com/tecnologa.cat/wp-content/uploads/2020/05/81309613_587460808492674_2956521328967942144_n.png?fit=1024%2C694&amp;ssl=1" alt="" class="wp-image-1059" srcset="/wp-content/uploads/2020/05/81309613_587460808492674_2956521328967942144_n.png 2048w, /wp-content/uploads/2020/05/81309613_587460808492674_2956521328967942144_n-300x203.png 300w, /wp-content/uploads/2020/05/81309613_587460808492674_2956521328967942144_n-1024x694.png 1024w, /wp-content/uploads/2020/05/81309613_587460808492674_2956521328967942144_n-768x520.png 768w, /wp-content/uploads/2020/05/81309613_587460808492674_2956521328967942144_n-1536x1040.png 1536w" sizes="(max-width: 2048px) 100vw, 2048px" /><figcaption>Instagram.</figcaption></figure>
+<figure class="wp-block-image size-large"><img loading="lazy" width="2048" height="1387" src="https://i1.wp.com/tecnologa.cat/wp-content/uploads/2020/05/81309613_587460808492674_2956521328967942144_n.png?fit=1024%2C694&amp;ssl=1" alt="" class="wp-image-1059" srcset="/arxiu/wp-content/uploads/2020/05/81309613_587460808492674_2956521328967942144_n.png 2048w, /arxiu/wp-content/uploads/2020/05/81309613_587460808492674_2956521328967942144_n-300x203.png 300w, /arxiu/wp-content/uploads/2020/05/81309613_587460808492674_2956521328967942144_n-1024x694.png 1024w, /arxiu/wp-content/uploads/2020/05/81309613_587460808492674_2956521328967942144_n-768x520.png 768w, /arxiu/wp-content/uploads/2020/05/81309613_587460808492674_2956521328967942144_n-1536x1040.png 1536w" sizes="(max-width: 2048px) 100vw, 2048px" /><figcaption>Instagram.</figcaption></figure>
 
 
 

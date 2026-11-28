@@ -12,8 +12,8 @@
 
 <channel>
 	<title>Slack &#8211; La Tecnòloga</title>
-	<atom:link href="/tag/slack/feed/" rel="self" type="application/rss+xml" />
-	<link>/</link>
+	<atom:link href="/arxiu/tag/slack/feed/index.xml" rel="self" type="application/rss+xml" />
+	<link>https://latecnologa.github.io/arxiu/</link>
 	<description>La revista tecnològica digital en català</description>
 	<lastBuildDate>Tue, 08 Sep 2020 11:30:21 +0000</lastBuildDate>
 	<language>ca</language>
@@ -24,16 +24,16 @@
 	<generator>https://wordpress.org/?v=5.8.2</generator>
 
 <image>
-	<url>/wp-content/uploads/2019/10/icona_64_fons_trans.png</url>
+	<url>https://latecnologa.github.io/arxiu/wp-content/uploads/2019/10/icona_64_fons_trans.png</url>
 	<title>Slack &#8211; La Tecnòloga</title>
-	<link>/</link>
+	<link>https://latecnologa.github.io/arxiu/</link>
 	<width>32</width>
 	<height>32</height>
 </image> 
 <site xmlns="com-wordpress:feed-additions:1">177489427</site>	<item>
 		<title>“A CoronaWhy s’obren per a les Dades Massives nous horitzons en la recerca mèdica”</title>
-		<link>/2020/04/01/coronawhy-big-data-nous-horitzons-recerca/</link>
-					<comments>/2020/04/01/coronawhy-big-data-nous-horitzons-recerca/#comments</comments>
+		<link>https://latecnologa.github.io/arxiu/2020/04/01/coronawhy-big-data-nous-horitzons-recerca/</link>
+					<comments>https://latecnologa.github.io/arxiu/2020/04/01/coronawhy-big-data-nous-horitzons-recerca/#comments</comments>
 		
 		<dc:creator><![CDATA[Anna Schnabel]]></dc:creator>
 		<pubDate>Wed, 01 Apr 2020 20:05:16 +0000</pubDate>
@@ -99,7 +99,7 @@
 
 
 
-<figure class="wp-block-image size-large"><img loading="lazy" width="1024" height="683" src="/wp-content/uploads/2020/04/DSC_0054-1024x683.jpg" alt="" class="wp-image-904" srcset="/wp-content/uploads/2020/04/DSC_0054-1024x683.jpg 1024w, /wp-content/uploads/2020/04/DSC_0054-300x200.jpg 300w, /wp-content/uploads/2020/04/DSC_0054-768x512.jpg 768w, /wp-content/uploads/2020/04/DSC_0054-1536x1024.jpg 1536w, /wp-content/uploads/2020/04/DSC_0054-2048x1365.jpg 2048w" sizes="(max-width: 1024px) 100vw, 1024px" /><figcaption>Manuel Álvarez és científic de dades i voluntari de CoronaWhy.</figcaption></figure>
+<figure class="wp-block-image size-large"><img loading="lazy" width="1024" height="683" src="/arxiu/wp-content/uploads/2020/04/DSC_0054-1024x683.jpg" alt="" class="wp-image-904" srcset="/arxiu/wp-content/uploads/2020/04/DSC_0054-1024x683.jpg 1024w, /arxiu/wp-content/uploads/2020/04/DSC_0054-300x200.jpg 300w, /arxiu/wp-content/uploads/2020/04/DSC_0054-768x512.jpg 768w, /arxiu/wp-content/uploads/2020/04/DSC_0054-1536x1024.jpg 1536w, /arxiu/wp-content/uploads/2020/04/DSC_0054-2048x1365.jpg 2048w" sizes="(max-width: 1024px) 100vw, 1024px" /><figcaption>Manuel Álvarez és científic de dades i voluntari de CoronaWhy.</figcaption></figure>
 
 
 
@@ -123,7 +123,7 @@
 
 
 
-<p>Aquest esforç no seria possible sense <a href="/2020/01/23/pydata-mallorca-2020-software-lliure-cientific/">el pes de la comunitat del Software Lliure</a> i plataformes com <a href="https://www.kaggle.com/allen-institute-for-ai/CORD-19-research-challenge/tasks"><em>Kaggle</em></a>, que canalitzen aquesta iniciativa. Desconec si això tindrà una influència en el món acadèmic i canviarà la manera d’investigar, però sí que s’obren per a les Dades Massives (en anglès, <em>Big Data</em>) nous horitzons en la recerca mèdica. És a dir, sobre el coronavirus s’ha fet recerca, i nosaltres fem recerca sobre la recerca. Dit d’una altra manera: busquem quins resultats de la investigació són més o menys influents. Molts equips científics s’han adonat que els mateixos estudis no arriben als mateixos resultats o, directament, són difícils o impossibles de replicar o reproduir. La ciència de dades també pot ajudar a resoldre aquesta mena de problemes que s’han convertit en sistemàtics en el món de la recerca.</p>
+<p>Aquest esforç no seria possible sense <a href="/arxiu/2020/01/23/pydata-mallorca-2020-software-lliure-cientific/">el pes de la comunitat del Software Lliure</a> i plataformes com <a href="https://www.kaggle.com/allen-institute-for-ai/CORD-19-research-challenge/tasks"><em>Kaggle</em></a>, que canalitzen aquesta iniciativa. Desconec si això tindrà una influència en el món acadèmic i canviarà la manera d’investigar, però sí que s’obren per a les Dades Massives (en anglès, <em>Big Data</em>) nous horitzons en la recerca mèdica. És a dir, sobre el coronavirus s’ha fet recerca, i nosaltres fem recerca sobre la recerca. Dit d’una altra manera: busquem quins resultats de la investigació són més o menys influents. Molts equips científics s’han adonat que els mateixos estudis no arriben als mateixos resultats o, directament, són difícils o impossibles de replicar o reproduir. La ciència de dades també pot ajudar a resoldre aquesta mena de problemes que s’han convertit en sistemàtics en el món de la recerca.</p>
 
 
 
@@ -135,14 +135,14 @@
 
 
 
-<p><a href="/2020/03/23/el-govern-espanyol-utilitzara-els-nostres-mobils-per-monitoritzar-la-quarentena/"><strong>L’Estat utilitzarà les dades de les teleoperadores per rastrejar els moviments anonimitzats dels ciutadans</strong></a><strong> amb la finalitat de monitoritzar l’avanç de la Covid-19. Què n’opines?&nbsp;</strong></p>
+<p><a href="/arxiu/2020/03/23/el-govern-espanyol-utilitzara-els-nostres-mobils-per-monitoritzar-la-quarentena/"><strong>L’Estat utilitzarà les dades de les teleoperadores per rastrejar els moviments anonimitzats dels ciutadans</strong></a><strong> amb la finalitat de monitoritzar l’avanç de la Covid-19. Què n’opines?&nbsp;</strong></p>
 
 
 
 <p>Fa uns dies vaig llegir en algun lloc que, abans d’una tragèdia, totes les prevencions semblen innecessàries i, després, totes les mesures pal·liatives semblen insuficients. Al gener, ningú podia saber que això explotaria d’aquesta manera. També és cert que l’Estat ha badat i ha flaquejat a l’hora d’implementar determinades mesures. No tenia sentit mantenir el transport públic i la indústria en funcionament mentre es tancaven tots els bars. Opino que la mesura de monitoritzar els moviments de la població arriba tard i és insuficient, perquè ja hi ha hospitals col·lapsats i falta material. Tot i així, com a mesura em sembla vàlida. Una llei que no és capaç de forçar el seu compliment no serveix per a res. Aquesta sembla una mica orwelliana, però té sentit que es controli la quarentena perquè és una situació molt extremada. També espero que quan tot això passi, el control s’aturi. I això sospito que no passarà, perquè lamentablement trobaran nous motius per fer-ho. </p>
 ]]></content:encoded>
 					
-					<wfw:commentRss>/2020/04/01/coronawhy-big-data-nous-horitzons-recerca/feed/</wfw:commentRss>
+					<wfw:commentRss>https://latecnologa.github.io/arxiu/2020/04/01/coronawhy-big-data-nous-horitzons-recerca/feed/index.xml</wfw:commentRss>
 			<slash:comments>1</slash:comments>
 		
 		

@@ -12,8 +12,8 @@
 
 <channel>
 	<title>Robots &#8211; La Tecnòloga</title>
-	<atom:link href="/tag/robots/feed/" rel="self" type="application/rss+xml" />
-	<link>/</link>
+	<atom:link href="/arxiu/tag/robots/feed/index.xml" rel="self" type="application/rss+xml" />
+	<link>https://latecnologa.github.io/arxiu/</link>
 	<description>La revista tecnològica digital en català</description>
 	<lastBuildDate>Sat, 27 Nov 2021 21:24:05 +0000</lastBuildDate>
 	<language>ca</language>
@@ -24,15 +24,15 @@
 	<generator>https://wordpress.org/?v=5.8.2</generator>
 
 <image>
-	<url>/wp-content/uploads/2019/10/icona_64_fons_trans.png</url>
+	<url>https://latecnologa.github.io/arxiu/wp-content/uploads/2019/10/icona_64_fons_trans.png</url>
 	<title>Robots &#8211; La Tecnòloga</title>
-	<link>/</link>
+	<link>https://latecnologa.github.io/arxiu/</link>
 	<width>32</width>
 	<height>32</height>
 </image> 
 <site xmlns="com-wordpress:feed-additions:1">177489427</site>	<item>
 		<title>Teresa López-Pellisa, enderrocant el masclisme des de la cibercultura</title>
-		<link>/2020/09/18/teresa-lopez-pellisa-enderrocant-masclisme-cibercultura/</link>
+		<link>https://latecnologa.github.io/arxiu/2020/09/18/teresa-lopez-pellisa-enderrocant-masclisme-cibercultura/</link>
 		
 		<dc:creator><![CDATA[Anna Schnabel]]></dc:creator>
 		<pubDate>Fri, 18 Sep 2020 17:39:52 +0000</pubDate>
@@ -144,7 +144,7 @@
 
 
 
-<p><strong>Per què hi ha encara tan poques tecnòlogues dones amb relació als homes? </strong><a href="/2020/02/11/mhan-arribat-a-dir-que-som-massa-guapa-per-ser-informatica/"><strong>A la UIB, les dones no arriben al 8,5% del total de matriculats a Enginyeria Informàtica a la Universitat de les Illes Balears i representen com a màxim el 18% dels treballadors amb perfil tècnic del sector digital</strong></a><strong>. Què cal fer per empènyer les dones a intervenir-hi, tenint en compte que la tecnologia tindrà un pes tan gran en la fabricació del futur?</strong></p>
+<p><strong>Per què hi ha encara tan poques tecnòlogues dones amb relació als homes? </strong><a href="/arxiu/2020/02/11/mhan-arribat-a-dir-que-som-massa-guapa-per-ser-informatica/"><strong>A la UIB, les dones no arriben al 8,5% del total de matriculats a Enginyeria Informàtica a la Universitat de les Illes Balears i representen com a màxim el 18% dels treballadors amb perfil tècnic del sector digital</strong></a><strong>. Què cal fer per empènyer les dones a intervenir-hi, tenint en compte que la tecnologia tindrà un pes tan gran en la fabricació del futur?</strong></p>
 
 
 
@@ -172,7 +172,7 @@
 		<post-id xmlns="com-wordpress:feed-additions:1">1601</post-id>	</item>
 		<item>
 		<title>Art i robots</title>
-		<link>/2020/08/10/art-i-robots/</link>
+		<link>https://latecnologa.github.io/arxiu/2020/08/10/art-i-robots/</link>
 		
 		<dc:creator><![CDATA[Peter Suechting]]></dc:creator>
 		<pubDate>Mon, 10 Aug 2020 16:26:09 +0000</pubDate>
@@ -214,7 +214,7 @@
 
 
 
-<p>Què va provocar el frenesí per apostar per part dels participants presents aquella tarda a la sala de subhastes? El fet que la tela havia estat ‘pintada’ per una màquina. La <a rel="noreferrer noopener" href="https://obvious-art.com/gallery-obvious/" target="_blank">sèrie de retrats de Belamy</a> és obra d’<a rel="noreferrer noopener" href="http://obvious-art.com/" target="_blank"><em>Obvious</em></a>, un grup de tres artistes i programadors francesos que produïren la peça utilitzant <a rel="noreferrer noopener" href="/2020/01/03/intelligencia-artificial-els-dilemes-etics-del-2020/" target="_blank">Xarxes Generatives Antagòniques</a>, o GANs, a partir d’un conjunt de dades de 15.000 retrats europeus¹. El resultat? Onze obres úniques, incloent-hi el retrat Edmond de Belamy, amb trets característics de les obres que van nodrir i entrenar el model.</p>
+<p>Què va provocar el frenesí per apostar per part dels participants presents aquella tarda a la sala de subhastes? El fet que la tela havia estat ‘pintada’ per una màquina. La <a rel="noreferrer noopener" href="https://obvious-art.com/gallery-obvious/" target="_blank">sèrie de retrats de Belamy</a> és obra d’<a rel="noreferrer noopener" href="http://obvious-art.com/" target="_blank"><em>Obvious</em></a>, un grup de tres artistes i programadors francesos que produïren la peça utilitzant <a rel="noreferrer noopener" href="/arxiu/2020/01/03/intelligencia-artificial-els-dilemes-etics-del-2020/" target="_blank">Xarxes Generatives Antagòniques</a>, o GANs, a partir d’un conjunt de dades de 15.000 retrats europeus¹. El resultat? Onze obres úniques, incloent-hi el retrat Edmond de Belamy, amb trets característics de les obres que van nodrir i entrenar el model.</p>
 
 
 
@@ -286,8 +286,8 @@
 		<post-id xmlns="com-wordpress:feed-additions:1">1554</post-id>	</item>
 		<item>
 		<title>Distopies tecnològiques per jutjar el demà</title>
-		<link>/2020/05/29/distopies-tecnologiques-per-jutjar-el-dema/</link>
-					<comments>/2020/05/29/distopies-tecnologiques-per-jutjar-el-dema/#comments</comments>
+		<link>https://latecnologa.github.io/arxiu/2020/05/29/distopies-tecnologiques-per-jutjar-el-dema/</link>
+					<comments>https://latecnologa.github.io/arxiu/2020/05/29/distopies-tecnologiques-per-jutjar-el-dema/#comments</comments>
 		
 		<dc:creator><![CDATA[Anna Schnabel]]></dc:creator>
 		<pubDate>Fri, 29 May 2020 16:39:13 +0000</pubDate>
@@ -339,7 +339,7 @@
 
 
 
-<p>Predir el futur mai ha estat fàcil. Tot i això, durant l&#8217;acte del CETC, Ramón López de Mántaras, enginyer físic i investigador del Consell Superior d&#8217;Investigacions Científiques (CSIC), ens recordà la gran quantitat de projectes de recerca en IA dels darrers 50 anys que van ser anticipats per <em>2001: una Odissea a l’Espai</em> (1968). Per exemple, <a rel="noreferrer noopener" href="/2019/12/13/una-tecnologia-que-avanca-malgrat-els-emperons/" target="_blank">el reconeixement facial</a> -“fins i tot quan la cara només hi està dibuixada”, precisa l&#8217;investigador-, el diagnòstic predictiu d’avaries, la lectura de llavis, la capacitat de jugar a escacs a molt alt nivell o el domini absolut del llenguatge natural. López de Mántaras afegeix que el supercomputador Hal, encarregat de controlar les funcions de la nau espacial, no simula tenir estats mentals sinó que realment els experimenta, així com la por de ser desconnectat. Per això Hal &#8220;mata en defensa pròpia&#8221;, diu. De nou, la màquina es rebel·la.&nbsp;</p>
+<p>Predir el futur mai ha estat fàcil. Tot i això, durant l&#8217;acte del CETC, Ramón López de Mántaras, enginyer físic i investigador del Consell Superior d&#8217;Investigacions Científiques (CSIC), ens recordà la gran quantitat de projectes de recerca en IA dels darrers 50 anys que van ser anticipats per <em>2001: una Odissea a l’Espai</em> (1968). Per exemple, <a rel="noreferrer noopener" href="/arxiu/2019/12/13/una-tecnologia-que-avanca-malgrat-els-emperons/" target="_blank">el reconeixement facial</a> -“fins i tot quan la cara només hi està dibuixada”, precisa l&#8217;investigador-, el diagnòstic predictiu d’avaries, la lectura de llavis, la capacitat de jugar a escacs a molt alt nivell o el domini absolut del llenguatge natural. López de Mántaras afegeix que el supercomputador Hal, encarregat de controlar les funcions de la nau espacial, no simula tenir estats mentals sinó que realment els experimenta, així com la por de ser desconnectat. Per això Hal &#8220;mata en defensa pròpia&#8221;, diu. De nou, la màquina es rebel·la.&nbsp;</p>
 
 
 
@@ -354,15 +354,15 @@
 <p>Així, Kike Maíllo aconsegueix a la seva pel·lícula <em>Eva</em> que el gran públic es plantegi: Les màquines de companyia podran ser bones amigues nostres? Serem capaços d&#8217;establir lligams d&#8217;afecte amb artefactes que es limiten a obeir el seu propietari? I si els conferim consciència i lliure albir per a igualar-nos-hi, quina relació de poder hi establirem amb les màquines, una vegada hagin adquirit una intel·ligència immensament superior a la nostra?</p>
 ]]></content:encoded>
 					
-					<wfw:commentRss>/2020/05/29/distopies-tecnologiques-per-jutjar-el-dema/feed/</wfw:commentRss>
+					<wfw:commentRss>https://latecnologa.github.io/arxiu/2020/05/29/distopies-tecnologiques-per-jutjar-el-dema/feed/index.xml</wfw:commentRss>
 			<slash:comments>1</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">1337</post-id>	</item>
 		<item>
 		<title>Intel·ligència Artificial per combatre el Covid-19</title>
-		<link>/2020/03/20/intelligencia-artificial-per-combatre-el-covid-19/</link>
-					<comments>/2020/03/20/intelligencia-artificial-per-combatre-el-covid-19/#respond</comments>
+		<link>https://latecnologa.github.io/arxiu/2020/03/20/intelligencia-artificial-per-combatre-el-covid-19/</link>
+					<comments>https://latecnologa.github.io/arxiu/2020/03/20/intelligencia-artificial-per-combatre-el-covid-19/#respond</comments>
 		
 		<dc:creator><![CDATA[Anna Schnabel]]></dc:creator>
 		<pubDate>Fri, 20 Mar 2020 21:26:48 +0000</pubDate>
@@ -397,7 +397,7 @@
 
 
 
-<p>El gegant asiàtic, però, també ha fet ús del vessant més polèmic de la tecnologia. El sofisticat sistema de vigilància del règim de Xi Jinping <a href="/2019/10/13/els-perills-del-reconeixement-facial/">s’ha servit del reconeixement facial</a> i de programari de detecció de temperatura per identificar persones que tenen febre o més probabilitats de patir el virus. Fins i tot va proporcionar a la policia de la regió de Sichuan cascos intel·ligents per identificar persones amb temperatura elevada. Mentre l’exigència de la privadesa en el tractament de les dades personals guanya pes arreu, és sabut que a la Xina la protecció de la informació personal decau en l’escala de prioritats.&nbsp;</p>
+<p>El gegant asiàtic, però, també ha fet ús del vessant més polèmic de la tecnologia. El sofisticat sistema de vigilància del règim de Xi Jinping <a href="/arxiu/2019/10/13/els-perills-del-reconeixement-facial/">s’ha servit del reconeixement facial</a> i de programari de detecció de temperatura per identificar persones que tenen febre o més probabilitats de patir el virus. Fins i tot va proporcionar a la policia de la regió de Sichuan cascos intel·ligents per identificar persones amb temperatura elevada. Mentre l’exigència de la privadesa en el tractament de les dades personals guanya pes arreu, és sabut que a la Xina la protecció de la informació personal decau en l’escala de prioritats.&nbsp;</p>
 
 
 
@@ -445,18 +445,18 @@
 
 
 
-<p>Així doncs, la Intel·ligència Artificial s’ha unit a la lluita contra una pandèmia que ens ha tancat a casa i ha paralitzat el frenètic ritme de vida del planeta. Per ara, però, el principal problema és que aquests sistemes necessiten una sèrie de dades que, o bé encara s&#8217;estan generant, o bé no resulten completament accessibles. Tot i que BlueDot va predir el brot deu dies abans que fos anunciat per l’OMS, empreses com aquesta no solen revelar a qui proporcionen la informació ni com l’utilitzen. A més, també és cert que sovint la publicitat entorn les capacitats de la IA supera la realitat. Confiar-hi massa podria provocar la presa de decisions incorrectes, tenint en compte que els algoritmes <a href="/2020/01/03/intelligencia-artificial-els-dilemes-etics-del-2020/">poden contenir biaixos i no ser infalibles</a>. </p>
+<p>Així doncs, la Intel·ligència Artificial s’ha unit a la lluita contra una pandèmia que ens ha tancat a casa i ha paralitzat el frenètic ritme de vida del planeta. Per ara, però, el principal problema és que aquests sistemes necessiten una sèrie de dades que, o bé encara s&#8217;estan generant, o bé no resulten completament accessibles. Tot i que BlueDot va predir el brot deu dies abans que fos anunciat per l’OMS, empreses com aquesta no solen revelar a qui proporcionen la informació ni com l’utilitzen. A més, també és cert que sovint la publicitat entorn les capacitats de la IA supera la realitat. Confiar-hi massa podria provocar la presa de decisions incorrectes, tenint en compte que els algoritmes <a href="/arxiu/2020/01/03/intelligencia-artificial-els-dilemes-etics-del-2020/">poden contenir biaixos i no ser infalibles</a>. </p>
 ]]></content:encoded>
 					
-					<wfw:commentRss>/2020/03/20/intelligencia-artificial-per-combatre-el-covid-19/feed/</wfw:commentRss>
+					<wfw:commentRss>https://latecnologa.github.io/arxiu/2020/03/20/intelligencia-artificial-per-combatre-el-covid-19/feed/index.xml</wfw:commentRss>
 			<slash:comments>0</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">847</post-id>	</item>
 		<item>
 		<title>Seducció en línia: Internet ha canviat les regles del joc?</title>
-		<link>/2020/02/27/seduccio-online-adeu-als-jocs-de-mirades/</link>
-					<comments>/2020/02/27/seduccio-online-adeu-als-jocs-de-mirades/#respond</comments>
+		<link>https://latecnologa.github.io/arxiu/2020/02/27/seduccio-online-adeu-als-jocs-de-mirades/</link>
+					<comments>https://latecnologa.github.io/arxiu/2020/02/27/seduccio-online-adeu-als-jocs-de-mirades/#respond</comments>
 		
 		<dc:creator><![CDATA[Anna Schnabel]]></dc:creator>
 		<pubDate>Thu, 27 Feb 2020 22:02:29 +0000</pubDate>
@@ -587,7 +587,7 @@
 <p>Tot i així, vuit de cada deu persones continuen convençudes que l’amor pot durar per sempre. I la majoria -dos terços dels homes i més de la meitat de les dones- creuen que sense una parella romàntica falta a la vida quelcom d&#8217;essencial. De fet, la noció d’amor etern és encara tan present que més d’un 40% prefereix romandre en una relació que no és del tot satisfactòria, que no pas estar sol. Però, igual que la tecnologia ha fet aparèixer noves formes de començar una relació, també ha propiciat noves maneres d’acabar-les. Segons el mateix informe, quasi el 60% de la gent creu que és més fàcil tallar a través d’un missatge o les xarxes socials que no pas en persona. Simplement esvaïnt-se.</p>
 ]]></content:encoded>
 					
-					<wfw:commentRss>/2020/02/27/seduccio-online-adeu-als-jocs-de-mirades/feed/</wfw:commentRss>
+					<wfw:commentRss>https://latecnologa.github.io/arxiu/2020/02/27/seduccio-online-adeu-als-jocs-de-mirades/feed/index.xml</wfw:commentRss>
 			<slash:comments>0</slash:comments>
 		
 		

@@ -12,8 +12,8 @@
 
 <channel>
 	<title>Fake News &#8211; La Tecnòloga</title>
-	<atom:link href="/tag/fake-news/feed/" rel="self" type="application/rss+xml" />
-	<link>/</link>
+	<atom:link href="/arxiu/tag/fake-news/feed/index.xml" rel="self" type="application/rss+xml" />
+	<link>https://latecnologa.github.io/arxiu/</link>
 	<description>La revista tecnològica digital en català</description>
 	<lastBuildDate>Fri, 08 May 2020 16:40:52 +0000</lastBuildDate>
 	<language>ca</language>
@@ -24,16 +24,16 @@
 	<generator>https://wordpress.org/?v=5.8.2</generator>
 
 <image>
-	<url>/wp-content/uploads/2019/10/icona_64_fons_trans.png</url>
+	<url>https://latecnologa.github.io/arxiu/wp-content/uploads/2019/10/icona_64_fons_trans.png</url>
 	<title>Fake News &#8211; La Tecnòloga</title>
-	<link>/</link>
+	<link>https://latecnologa.github.io/arxiu/</link>
 	<width>32</width>
 	<height>32</height>
 </image> 
 <site xmlns="com-wordpress:feed-additions:1">177489427</site>	<item>
 		<title>Facebook prohibeix els &#8216;deepfakes&#8217;, però permet alguns vídeos manipulats</title>
-		<link>/2020/01/08/facebook-prohibeix-els-deepfakes-pero-permet-alguns-videos-manipulats/</link>
-					<comments>/2020/01/08/facebook-prohibeix-els-deepfakes-pero-permet-alguns-videos-manipulats/#respond</comments>
+		<link>https://latecnologa.github.io/arxiu/2020/01/08/facebook-prohibeix-els-deepfakes-pero-permet-alguns-videos-manipulats/</link>
+					<comments>https://latecnologa.github.io/arxiu/2020/01/08/facebook-prohibeix-els-deepfakes-pero-permet-alguns-videos-manipulats/#respond</comments>
 		
 		<dc:creator><![CDATA[La Tecnòloga]]></dc:creator>
 		<pubDate>Wed, 08 Jan 2020 11:38:25 +0000</pubDate>
@@ -48,7 +48,7 @@
 
 					<description><![CDATA[Facebook eliminarà vídeos manipulats amb Intel·ligència Artificial (IA) per distorsionar la realitat, coneguts com a &#8216;deepfakes&#8217;, alguns dels quals són pràcticament indistingibles d&#8217;un vídeo real.&#8230;]]></description>
 										<content:encoded><![CDATA[
-<p>Facebook eliminarà vídeos manipulats amb Intel·ligència Artificial (IA) per distorsionar la realitat, <a href="/2019/11/13/equipo-e-deepfake-desinformacio/">coneguts com a &#8216;deepfakes&#8217;</a>, alguns dels quals són pràcticament indistingibles d&#8217;un vídeo real. Però&#8230; què són exactament els deepfakes? Tècnicament, són models matemàtics d&#8217;Aprenentatge Automàtic (<em>Machine Learning</em>) que analitzen milers de fotos d&#8217;una persona i aprenen a generar imatges amb la seva cara. Si això es fa per separat amb dues persones i es combinen els dos models, s&#8217;aconsegueix crear un model nou -o sigui, una imatge nova-, que és el deepfake.</p>
+<p>Facebook eliminarà vídeos manipulats amb Intel·ligència Artificial (IA) per distorsionar la realitat, <a href="/arxiu/2019/11/13/equipo-e-deepfake-desinformacio/">coneguts com a &#8216;deepfakes&#8217;</a>, alguns dels quals són pràcticament indistingibles d&#8217;un vídeo real. Però&#8230; què són exactament els deepfakes? Tècnicament, són models matemàtics d&#8217;Aprenentatge Automàtic (<em>Machine Learning</em>) que analitzen milers de fotos d&#8217;una persona i aprenen a generar imatges amb la seva cara. Si això es fa per separat amb dues persones i es combinen els dos models, s&#8217;aconsegueix crear un model nou -o sigui, una imatge nova-, que és el deepfake.</p>
 
 
 
@@ -83,15 +83,15 @@
 <p></p>
 ]]></content:encoded>
 					
-					<wfw:commentRss>/2020/01/08/facebook-prohibeix-els-deepfakes-pero-permet-alguns-videos-manipulats/feed/</wfw:commentRss>
+					<wfw:commentRss>https://latecnologa.github.io/arxiu/2020/01/08/facebook-prohibeix-els-deepfakes-pero-permet-alguns-videos-manipulats/feed/index.xml</wfw:commentRss>
 			<slash:comments>0</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">633</post-id>	</item>
 		<item>
 		<title>Deepfakes per riure&#8230; i enganyar</title>
-		<link>/2019/11/13/equipo-e-deepfake-desinformacio/</link>
-					<comments>/2019/11/13/equipo-e-deepfake-desinformacio/#respond</comments>
+		<link>https://latecnologa.github.io/arxiu/2019/11/13/equipo-e-deepfake-desinformacio/</link>
+					<comments>https://latecnologa.github.io/arxiu/2019/11/13/equipo-e-deepfake-desinformacio/#respond</comments>
 		
 		<dc:creator><![CDATA[Anna Schnabel]]></dc:creator>
 		<pubDate>Tue, 12 Nov 2019 23:21:28 +0000</pubDate>
@@ -173,15 +173,15 @@
 <p>De moment, la legislació no és clara sobre els Deepfakes, tot i que un grapat d&#8217;Estats ja han pres partit. Fa menys d&#8217;una setmana que <a rel="noreferrer noopener" aria-label="Califòrnia ha il·legalitzat la creació i la distribució (s'obre en una nova pestanya)" href="https://www.theguardian.com/us-news/2019/oct/07/california-makes-deepfake-videos-illegal-but-law-may-be-hard-to-enforce" target="_blank">Califòrnia ha il·legalitzat la creació i la distribució</a> de Deepfakes amb l&#8217;argument de protegir els votants de la desinformació.</p>
 ]]></content:encoded>
 					
-					<wfw:commentRss>/2019/11/13/equipo-e-deepfake-desinformacio/feed/</wfw:commentRss>
+					<wfw:commentRss>https://latecnologa.github.io/arxiu/2019/11/13/equipo-e-deepfake-desinformacio/feed/index.xml</wfw:commentRss>
 			<slash:comments>0</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">349</post-id>	</item>
 		<item>
 		<title>OpenAI allibera un generador intel·ligent de text que considerava massa perillós</title>
-		<link>/2019/11/12/openai-allibera-un-generador-intelligent-de-text-que-considerava-massa-perillos/</link>
-					<comments>/2019/11/12/openai-allibera-un-generador-intelligent-de-text-que-considerava-massa-perillos/#comments</comments>
+		<link>https://latecnologa.github.io/arxiu/2019/11/12/openai-allibera-un-generador-intelligent-de-text-que-considerava-massa-perillos/</link>
+					<comments>https://latecnologa.github.io/arxiu/2019/11/12/openai-allibera-un-generador-intelligent-de-text-que-considerava-massa-perillos/#comments</comments>
 		
 		<dc:creator><![CDATA[Carles Sala]]></dc:creator>
 		<pubDate>Tue, 12 Nov 2019 12:13:44 +0000</pubDate>
@@ -221,7 +221,7 @@
 
 
 
-<div class="wp-block-image"><figure class="aligncenter is-resized"><img loading="lazy" src="/wp-content/uploads/2019/11/image-2.png" alt="" class="wp-image-318" width="557" height="497" srcset="/wp-content/uploads/2019/11/image-2.png 626w, /wp-content/uploads/2019/11/image-2-300x268.png 300w" sizes="(max-width: 557px) 100vw, 557px" /><figcaption>GPT-2 és capaç d&#8217;entendre el context i fins i tot continuar el diàleg entre personatges</figcaption></figure></div>
+<div class="wp-block-image"><figure class="aligncenter is-resized"><img loading="lazy" src="/arxiu/wp-content/uploads/2019/11/image-2.png" alt="" class="wp-image-318" width="557" height="497" srcset="/arxiu/wp-content/uploads/2019/11/image-2.png 626w, /arxiu/wp-content/uploads/2019/11/image-2-300x268.png 300w" sizes="(max-width: 557px) 100vw, 557px" /><figcaption>GPT-2 és capaç d&#8217;entendre el context i fins i tot continuar el diàleg entre personatges</figcaption></figure></div>
 
 
 
@@ -229,7 +229,7 @@
 
 
 
-<div class="wp-block-image"><figure class="aligncenter is-resized"><img loading="lazy" src="/wp-content/uploads/2019/11/image-1.png" alt="" class="wp-image-315" width="496" height="383" srcset="/wp-content/uploads/2019/11/image-1.png 605w, /wp-content/uploads/2019/11/image-1-300x232.png 300w, /wp-content/uploads/2019/11/image-1-520x400.png 520w" sizes="(max-width: 496px) 100vw, 496px" /><figcaption>GPT-2 és fins i tot capaç de generar codi font amb una certa coherència, però sense cap utilitat real.</figcaption></figure></div>
+<div class="wp-block-image"><figure class="aligncenter is-resized"><img loading="lazy" src="/arxiu/wp-content/uploads/2019/11/image-1.png" alt="" class="wp-image-315" width="496" height="383" srcset="/arxiu/wp-content/uploads/2019/11/image-1.png 605w, /arxiu/wp-content/uploads/2019/11/image-1-300x232.png 300w, /arxiu/wp-content/uploads/2019/11/image-1-520x400.png 520w" sizes="(max-width: 496px) 100vw, 496px" /><figcaption>GPT-2 és fins i tot capaç de generar codi font amb una certa coherència, però sense cap utilitat real.</figcaption></figure></div>
 
 
 
@@ -259,7 +259,7 @@
 
 
 
-<ol><li><strong>GPT-2 produeix resultats convincents.</strong> A mida que s’alliberaven les versions, la Universitat de Cornell feia enquestes per comprovar si els textos generats resultaven prou convincents. El model complet té una credibilitat de 6.91 sobre 10, mentre que les versions anteriors, més reduïdes, van tenir puntuacions d’entre 6.07 i 6.72.</li><li><strong>GPT-2 pot ser modificat per fer-ne un mal ús.</strong> Investigadors del Middlebury Institute of International Studies’ Center on Terrorism, Extremism, and Counterterrorism (CTEC) han demostrat que el sistema es pot modificar per tal de generar massivament propaganda sintètica convincent enfocada a ideologies extremistes, com la supremacia blanca o el gihadisme islàmic. Tot i així, malgrat que els sistemes de detecció automàtics encara no són prou robustos, asseguren que el desenvolupament d&#8217;eines que assisteixin als humans a detectar textos sintètics és viable.</li><li><strong>És difícil de detectar.</strong> OpenAI ha desenvolupat un altre model especialitzat en la detecció de textos generats per GPT-2. Aquest assoleix un encert del 95%, però els investigadors consideren que aquest resultat encara no és prou bo com per considerar que té prous garanties. Per aquest motiu, també <a rel="noreferrer noopener" aria-label=" (s'obre en una nova pestanya)" href="https://github.com/openai/gpt-2-output-dataset/tree/master/detector" target="_blank">han publicat el model de detecció</a>, així com les dades que han fet servir per al seu desenvolupament, amb l’esperança que altres investigadors puguin millorar els seus resultats.</li><li><strong>Encara no han detectat cap mal ús.</strong> Tot i que consideren que el sistema podria utilitzar-se amb males intencions, encara no han observat cap cas. A més, admeten que, tot i no fer públic el model complet, qualsevol interessat en fer-ne un mal ús podria reproduir els seus passos i generar la seva pròpia versió.</li><li><strong>Cal estandaritzar l’estudi del biaix.</strong> OpenAI ha estat intentant avaluar si el model està esbiaixat i, per tant, pot generar <a href="/2019/11/11/algoritmes-esbiaixats-maquines-que-no-fan-justicia/">textos amb desviacions ètiques per raons de gènere, raça o religió</a>. Els investigadors han fet públics els resultats d’aquesta anàlisi, però també subratllen que és insuficient degut a l’absència de metodologies i marcs de treball estandarditzats per fer aquest tipus d’avaluacions.</li></ol>
+<ol><li><strong>GPT-2 produeix resultats convincents.</strong> A mida que s’alliberaven les versions, la Universitat de Cornell feia enquestes per comprovar si els textos generats resultaven prou convincents. El model complet té una credibilitat de 6.91 sobre 10, mentre que les versions anteriors, més reduïdes, van tenir puntuacions d’entre 6.07 i 6.72.</li><li><strong>GPT-2 pot ser modificat per fer-ne un mal ús.</strong> Investigadors del Middlebury Institute of International Studies’ Center on Terrorism, Extremism, and Counterterrorism (CTEC) han demostrat que el sistema es pot modificar per tal de generar massivament propaganda sintètica convincent enfocada a ideologies extremistes, com la supremacia blanca o el gihadisme islàmic. Tot i així, malgrat que els sistemes de detecció automàtics encara no són prou robustos, asseguren que el desenvolupament d&#8217;eines que assisteixin als humans a detectar textos sintètics és viable.</li><li><strong>És difícil de detectar.</strong> OpenAI ha desenvolupat un altre model especialitzat en la detecció de textos generats per GPT-2. Aquest assoleix un encert del 95%, però els investigadors consideren que aquest resultat encara no és prou bo com per considerar que té prous garanties. Per aquest motiu, també <a rel="noreferrer noopener" aria-label=" (s'obre en una nova pestanya)" href="https://github.com/openai/gpt-2-output-dataset/tree/master/detector" target="_blank">han publicat el model de detecció</a>, així com les dades que han fet servir per al seu desenvolupament, amb l’esperança que altres investigadors puguin millorar els seus resultats.</li><li><strong>Encara no han detectat cap mal ús.</strong> Tot i que consideren que el sistema podria utilitzar-se amb males intencions, encara no han observat cap cas. A més, admeten que, tot i no fer públic el model complet, qualsevol interessat en fer-ne un mal ús podria reproduir els seus passos i generar la seva pròpia versió.</li><li><strong>Cal estandaritzar l’estudi del biaix.</strong> OpenAI ha estat intentant avaluar si el model està esbiaixat i, per tant, pot generar <a href="/arxiu/2019/11/11/algoritmes-esbiaixats-maquines-que-no-fan-justicia/">textos amb desviacions ètiques per raons de gènere, raça o religió</a>. Els investigadors han fet públics els resultats d’aquesta anàlisi, però també subratllen que és insuficient degut a l’absència de metodologies i marcs de treball estandarditzats per fer aquest tipus d’avaluacions.</li></ol>
 
 
 
@@ -278,15 +278,15 @@
 <p><br></p>
 ]]></content:encoded>
 					
-					<wfw:commentRss>/2019/11/12/openai-allibera-un-generador-intelligent-de-text-que-considerava-massa-perillos/feed/</wfw:commentRss>
+					<wfw:commentRss>https://latecnologa.github.io/arxiu/2019/11/12/openai-allibera-un-generador-intelligent-de-text-que-considerava-massa-perillos/feed/index.xml</wfw:commentRss>
 			<slash:comments>1</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">312</post-id>	</item>
 		<item>
 		<title>Decàleg per enxampar notícies falses</title>
-		<link>/2019/10/14/enxampa-les-fake-news/</link>
-					<comments>/2019/10/14/enxampa-les-fake-news/#respond</comments>
+		<link>https://latecnologa.github.io/arxiu/2019/10/14/enxampa-les-fake-news/</link>
+					<comments>https://latecnologa.github.io/arxiu/2019/10/14/enxampa-les-fake-news/#respond</comments>
 		
 		<dc:creator><![CDATA[Anna Schnabel]]></dc:creator>
 		<pubDate>Mon, 14 Oct 2019 15:02:57 +0000</pubDate>
@@ -342,7 +342,7 @@
 <p>Som, en teoria, més lliures que mai i, no obstant, en la pràctica, som blancs d&#8217;intents constants de manipulació. &#8220;L’element principal del control social és l’estratègia de distracció, desviar l’atenció del públic de les qüestions determinants per les elits polítiques i econòmiques&#8221;, sostenia <a rel="noreferrer noopener" aria-label="Noam Chomsky, que sintetitzà en un decàleg (s'obre en una nova pestanya)" href="https://noam-chomsky.tumblr.com/post/13867896307/noam-chomsky-10-strategies-of-manipulation-by" target="_blank">Noam Chomsky, que sintetitzà en un decàleg</a> les estratègies més comunes dels mitjans de comunicació per modelar l&#8217;opinió pública. Velles tècniques que, malgrat tot, continuen fent-nos caure en l&#8217;engany.</p>
 ]]></content:encoded>
 					
-					<wfw:commentRss>/2019/10/14/enxampa-les-fake-news/feed/</wfw:commentRss>
+					<wfw:commentRss>https://latecnologa.github.io/arxiu/2019/10/14/enxampa-les-fake-news/feed/index.xml</wfw:commentRss>
 			<slash:comments>0</slash:comments>
 		
 		

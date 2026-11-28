@@ -12,8 +12,8 @@
 
 <channel>
 	<title>Termcat &#8211; La Tecnòloga</title>
-	<atom:link href="/tag/termcat/feed/" rel="self" type="application/rss+xml" />
-	<link>/</link>
+	<atom:link href="/arxiu/tag/termcat/feed/index.xml" rel="self" type="application/rss+xml" />
+	<link>https://latecnologa.github.io/arxiu/</link>
 	<description>La revista tecnològica digital en català</description>
 	<lastBuildDate>Sat, 27 Nov 2021 21:24:04 +0000</lastBuildDate>
 	<language>ca</language>
@@ -24,15 +24,15 @@
 	<generator>https://wordpress.org/?v=5.8.2</generator>
 
 <image>
-	<url>/wp-content/uploads/2019/10/icona_64_fons_trans.png</url>
+	<url>https://latecnologa.github.io/arxiu/wp-content/uploads/2019/10/icona_64_fons_trans.png</url>
 	<title>Termcat &#8211; La Tecnòloga</title>
-	<link>/</link>
+	<link>https://latecnologa.github.io/arxiu/</link>
 	<width>32</width>
 	<height>32</height>
 </image> 
 <site xmlns="com-wordpress:feed-additions:1">177489427</site>	<item>
 		<title>Què és la mineria de dades?</title>
-		<link>/2020/09/28/que-es-la-mineria-de-dades/</link>
+		<link>https://latecnologa.github.io/arxiu/2020/09/28/que-es-la-mineria-de-dades/</link>
 		
 		<dc:creator><![CDATA[Termcat]]></dc:creator>
 		<pubDate>Mon, 28 Sep 2020 08:40:12 +0000</pubDate>
@@ -75,7 +75,7 @@
 		<post-id xmlns="com-wordpress:feed-additions:1">1615</post-id>	</item>
 		<item>
 		<title>Com aprenen les màquines?</title>
-		<link>/2020/09/08/com-aprenen-les-maquines/</link>
+		<link>https://latecnologa.github.io/arxiu/2020/09/08/com-aprenen-les-maquines/</link>
 		
 		<dc:creator><![CDATA[Termcat]]></dc:creator>
 		<pubDate>Tue, 08 Sep 2020 11:31:15 +0000</pubDate>
@@ -103,12 +103,12 @@
 
 
 
-<p>Tot i remuntar-se a la dècada dels anys 50, la intel·ligència artificial està més d’actualitat que mai per les aplicacions que tècniques com el <a href="/2019/12/13/una-tecnologia-que-avanca-malgrat-els-emperons/">reconeixement de veu i d’imatge</a>, la traducció automàtica o la mateixa predicció de paraules tenen en l’àmbit de la comunicació entre els humans i les màquines.&nbsp;</p>
+<p>Tot i remuntar-se a la dècada dels anys 50, la intel·ligència artificial està més d’actualitat que mai per les aplicacions que tècniques com el <a href="/arxiu/2019/12/13/una-tecnologia-que-avanca-malgrat-els-emperons/">reconeixement de veu i d’imatge</a>, la traducció automàtica o la mateixa predicció de paraules tenen en l’àmbit de la comunicació entre els humans i les màquines.&nbsp;</p>
 
 
 
 <figure class="wp-block-embed-wordpress wp-block-embed is-type-wp-embed is-provider-la-tecnologa"><div class="wp-block-embed__wrapper">
-<blockquote class="wp-embedded-content" data-secret="hQ7z2qwpjr"><a href="/2020/01/03/intelligencia-artificial-els-dilemes-etics-del-2020/">Intel·ligència Artificial: dilemes ètics del 2020</a></blockquote><iframe class="wp-embedded-content" sandbox="allow-scripts" security="restricted" title="&#8220;Intel·ligència Artificial: dilemes ètics del 2020&#8221; &#8212; La Tecnòloga" src="/2020/01/03/intelligencia-artificial-els-dilemes-etics-del-2020/embed/#?secret=hQ7z2qwpjr" data-secret="hQ7z2qwpjr" width="600" height="338" frameborder="0" marginwidth="0" marginheight="0" scrolling="no"></iframe>
+<blockquote class="wp-embedded-content" data-secret="hQ7z2qwpjr"><a href="/arxiu/2020/01/03/intelligencia-artificial-els-dilemes-etics-del-2020/">Intel·ligència Artificial: dilemes ètics del 2020</a></blockquote><iframe class="wp-embedded-content" sandbox="allow-scripts" security="restricted" title="&#8220;Intel·ligència Artificial: dilemes ètics del 2020&#8221; &#8212; La Tecnòloga" src="/arxiu/2020/01/03/intelligencia-artificial-els-dilemes-etics-del-2020/embed/#?secret=hQ7z2qwpjr" data-secret="hQ7z2qwpjr" width="600" height="338" frameborder="0" marginwidth="0" marginheight="0" scrolling="no"></iframe>
 </div></figure>
 
 
@@ -126,7 +126,7 @@
 
 
 <figure class="wp-block-embed-wordpress wp-block-embed is-type-wp-embed is-provider-la-tecnologa"><div class="wp-block-embed__wrapper">
-<blockquote class="wp-embedded-content" data-secret="gath1nzlhJ"><a href="/2020/04/01/coronawhy-big-data-nous-horitzons-recerca/">“A CoronaWhy s’obren per a les Dades Massives nous horitzons en la recerca mèdica”</a></blockquote><iframe class="wp-embedded-content" sandbox="allow-scripts" security="restricted" title="&#8220;“A CoronaWhy s’obren per a les Dades Massives nous horitzons en la recerca mèdica”&#8221; &#8212; La Tecnòloga" src="/2020/04/01/coronawhy-big-data-nous-horitzons-recerca/embed/#?secret=gath1nzlhJ" data-secret="gath1nzlhJ" width="600" height="338" frameborder="0" marginwidth="0" marginheight="0" scrolling="no"></iframe>
+<blockquote class="wp-embedded-content" data-secret="gath1nzlhJ"><a href="/arxiu/2020/04/01/coronawhy-big-data-nous-horitzons-recerca/">“A CoronaWhy s’obren per a les Dades Massives nous horitzons en la recerca mèdica”</a></blockquote><iframe class="wp-embedded-content" sandbox="allow-scripts" security="restricted" title="&#8220;“A CoronaWhy s’obren per a les Dades Massives nous horitzons en la recerca mèdica”&#8221; &#8212; La Tecnòloga" src="/arxiu/2020/04/01/coronawhy-big-data-nous-horitzons-recerca/embed/#?secret=gath1nzlhJ" data-secret="gath1nzlhJ" width="600" height="338" frameborder="0" marginwidth="0" marginheight="0" scrolling="no"></iframe>
 </div></figure>
 
 
@@ -143,7 +143,7 @@
 
 
 
-<div class="wp-block-image"><figure class="aligncenter size-medium is-resized"><a href="https://www.termcat.cat/en/cercaterm" target="_blank" rel="noopener noreferrer"><img loading="lazy" src="/wp-content/uploads/2020/09/Logo_TERMCAT_Color-300x75.png" alt="Termcat" class="wp-image-1588" width="300" height="75" srcset="/wp-content/uploads/2020/09/Logo_TERMCAT_Color-300x75.png 300w, /wp-content/uploads/2020/09/Logo_TERMCAT_Color.png 620w" sizes="(max-width: 300px) 100vw, 300px" /></a></figure></div>
+<div class="wp-block-image"><figure class="aligncenter size-medium is-resized"><a href="https://www.termcat.cat/en/cercaterm" target="_blank" rel="noopener noreferrer"><img loading="lazy" src="/arxiu/wp-content/uploads/2020/09/Logo_TERMCAT_Color-300x75.png" alt="Termcat" class="wp-image-1588" width="300" height="75" srcset="/arxiu/wp-content/uploads/2020/09/Logo_TERMCAT_Color-300x75.png 300w, /arxiu/wp-content/uploads/2020/09/Logo_TERMCAT_Color.png 620w" sizes="(max-width: 300px) 100vw, 300px" /></a></figure></div>
 
 
 

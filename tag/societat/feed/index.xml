@@ -12,8 +12,8 @@
 
 <channel>
 	<title>Societat &#8211; La Tecnòloga</title>
-	<atom:link href="/tag/societat/feed/" rel="self" type="application/rss+xml" />
-	<link>/</link>
+	<atom:link href="/arxiu/tag/societat/feed/index.xml" rel="self" type="application/rss+xml" />
+	<link>https://latecnologa.github.io/arxiu/</link>
 	<description>La revista tecnològica digital en català</description>
 	<lastBuildDate>Sat, 27 Nov 2021 21:24:05 +0000</lastBuildDate>
 	<language>ca</language>
@@ -24,15 +24,15 @@
 	<generator>https://wordpress.org/?v=5.8.2</generator>
 
 <image>
-	<url>/wp-content/uploads/2019/10/icona_64_fons_trans.png</url>
+	<url>https://latecnologa.github.io/arxiu/wp-content/uploads/2019/10/icona_64_fons_trans.png</url>
 	<title>Societat &#8211; La Tecnòloga</title>
-	<link>/</link>
+	<link>https://latecnologa.github.io/arxiu/</link>
 	<width>32</width>
 	<height>32</height>
 </image> 
 <site xmlns="com-wordpress:feed-additions:1">177489427</site>	<item>
 		<title>Alumnes sense ordinador i ordinadors en desús: recollida solidària contra la bretxa digital</title>
-		<link>/2020/05/14/alumnes-sense-ordinador-i-ordinadors-en-desus-recollida-solidaria-contra-la-bretxa-digital/</link>
+		<link>https://latecnologa.github.io/arxiu/2020/05/14/alumnes-sense-ordinador-i-ordinadors-en-desus-recollida-solidaria-contra-la-bretxa-digital/</link>
 		
 		<dc:creator><![CDATA[Anna Schnabel]]></dc:creator>
 		<pubDate>Thu, 14 May 2020 15:34:26 +0000</pubDate>
@@ -48,7 +48,7 @@
 
 
 
-<p>Internet no és una utopia amb possibilitats il·limitades, tal com es pensava als anys 90. No és un espai lliure de vigilància, on es pot expressar qualsevol opinió, com va demostrar <a href="/2019/11/16/edward-snowden-project-tor/">Edward Snowden</a>. Més aviat sembla un lloc ple de gent enfadada i obsessionada amb la seva pròpia representació, d&#8217;acord amb la periodista <a rel="noreferrer noopener" href="http://lab.cccb.org/ca/el-jo-a-internet/" target="_blank">Jia Tolentino, que al llibre <em>Falso Espejo</em></a> descriu Internet com un &#8220;infern elèctric, febril i invivible&#8221;. </p>
+<p>Internet no és una utopia amb possibilitats il·limitades, tal com es pensava als anys 90. No és un espai lliure de vigilància, on es pot expressar qualsevol opinió, com va demostrar <a href="/arxiu/2019/11/16/edward-snowden-project-tor/">Edward Snowden</a>. Més aviat sembla un lloc ple de gent enfadada i obsessionada amb la seva pròpia representació, d&#8217;acord amb la periodista <a rel="noreferrer noopener" href="http://lab.cccb.org/ca/el-jo-a-internet/" target="_blank">Jia Tolentino, que al llibre <em>Falso Espejo</em></a> descriu Internet com un &#8220;infern elèctric, febril i invivible&#8221;. </p>
 
 
 
@@ -90,7 +90,7 @@
 
 
 
-<div class="wp-block-image"><figure class="aligncenter size-large"><img loading="lazy" width="410" height="1024" src="https://nova.tecnologa.cat/wp-content/uploads/2020/05/Infographic.cat_-410x1024.png" alt="" class="wp-image-1167" srcset="/wp-content/uploads/2020/05/Infographic.cat_-410x1024.png 410w, /wp-content/uploads/2020/05/Infographic.cat_-120x300.png 120w, /wp-content/uploads/2020/05/Infographic.cat_-768x1920.png 768w, /wp-content/uploads/2020/05/Infographic.cat_.png 800w" sizes="(max-width: 410px) 100vw, 410px" /><figcaption>Infografia de la Fundació Privada Viarany.</figcaption></figure></div>
+<div class="wp-block-image"><figure class="aligncenter size-large"><img loading="lazy" width="410" height="1024" src="https://nova.tecnologa.cat/wp-content/uploads/2020/05/Infographic.cat_-410x1024.png" alt="" class="wp-image-1167" srcset="/arxiu/wp-content/uploads/2020/05/Infographic.cat_-410x1024.png 410w, /arxiu/wp-content/uploads/2020/05/Infographic.cat_-120x300.png 120w, /arxiu/wp-content/uploads/2020/05/Infographic.cat_-768x1920.png 768w, /arxiu/wp-content/uploads/2020/05/Infographic.cat_.png 800w" sizes="(max-width: 410px) 100vw, 410px" /><figcaption>Infografia de la Fundació Privada Viarany.</figcaption></figure></div>
 
 
 
@@ -110,7 +110,7 @@
 		<post-id xmlns="com-wordpress:feed-additions:1">1165</post-id>	</item>
 		<item>
 		<title>Twitter fa una prova per fer canviar als usuaris les respostes ofensives</title>
-		<link>/2020/05/06/twitter-experiment-canviar-usuaris-respostes-ofensives/</link>
+		<link>https://latecnologa.github.io/arxiu/2020/05/06/twitter-experiment-canviar-usuaris-respostes-ofensives/</link>
 		
 		<dc:creator><![CDATA[La Tecnòloga]]></dc:creator>
 		<pubDate>Wed, 06 May 2020 17:35:29 +0000</pubDate>
@@ -147,7 +147,7 @@
 
 
 
-<figure class="wp-block-image size-large"><img loading="lazy" width="2048" height="1387" src="https://i1.wp.com/tecnologa.cat/wp-content/uploads/2020/05/81309613_587460808492674_2956521328967942144_n.png?fit=1024%2C694&amp;ssl=1" alt="" class="wp-image-1059" srcset="/wp-content/uploads/2020/05/81309613_587460808492674_2956521328967942144_n.png 2048w, /wp-content/uploads/2020/05/81309613_587460808492674_2956521328967942144_n-300x203.png 300w, /wp-content/uploads/2020/05/81309613_587460808492674_2956521328967942144_n-1024x694.png 1024w, /wp-content/uploads/2020/05/81309613_587460808492674_2956521328967942144_n-768x520.png 768w, /wp-content/uploads/2020/05/81309613_587460808492674_2956521328967942144_n-1536x1040.png 1536w" sizes="(max-width: 2048px) 100vw, 2048px" /><figcaption>Instagram.</figcaption></figure>
+<figure class="wp-block-image size-large"><img loading="lazy" width="2048" height="1387" src="https://i1.wp.com/tecnologa.cat/wp-content/uploads/2020/05/81309613_587460808492674_2956521328967942144_n.png?fit=1024%2C694&amp;ssl=1" alt="" class="wp-image-1059" srcset="/arxiu/wp-content/uploads/2020/05/81309613_587460808492674_2956521328967942144_n.png 2048w, /arxiu/wp-content/uploads/2020/05/81309613_587460808492674_2956521328967942144_n-300x203.png 300w, /arxiu/wp-content/uploads/2020/05/81309613_587460808492674_2956521328967942144_n-1024x694.png 1024w, /arxiu/wp-content/uploads/2020/05/81309613_587460808492674_2956521328967942144_n-768x520.png 768w, /arxiu/wp-content/uploads/2020/05/81309613_587460808492674_2956521328967942144_n-1536x1040.png 1536w" sizes="(max-width: 2048px) 100vw, 2048px" /><figcaption>Instagram.</figcaption></figure>
 
 
 
@@ -159,8 +159,8 @@
 		<post-id xmlns="com-wordpress:feed-additions:1">1057</post-id>	</item>
 		<item>
 		<title>Luis Montero: &#8220;Les màquines reflecteixen la nostra lògica occidental, masculina i de domini del món&#8221;</title>
-		<link>/2020/04/28/luis-montero-maquines-logica-occidental-masculina-domini/</link>
-					<comments>/2020/04/28/luis-montero-maquines-logica-occidental-masculina-domini/#comments</comments>
+		<link>https://latecnologa.github.io/arxiu/2020/04/28/luis-montero-maquines-logica-occidental-masculina-domini/</link>
+					<comments>https://latecnologa.github.io/arxiu/2020/04/28/luis-montero-maquines-logica-occidental-masculina-domini/#comments</comments>
 		
 		<dc:creator><![CDATA[Anna Schnabel]]></dc:creator>
 		<pubDate>Tue, 28 Apr 2020 15:43:13 +0000</pubDate>
@@ -275,14 +275,14 @@
 <p>Llavors, com fer que aquest marc ètic no quedi en pur blanqueig? Cal posar límits a les nostres accions, perquè potser els nostres guanys no compensen el mal que fem. És un pensament una mica&nbsp;antiutilitarista. La idea que el benefici de les majories val més que el perjudici de les minories és mentida. Si el benefici es crea matant a algú, mai podrà compensar-se el mal. Per això, com ha passat amb la pandèmia, la clau és prendre consciència que som amenaça.</p>
 ]]></content:encoded>
 					
-					<wfw:commentRss>/2020/04/28/luis-montero-maquines-logica-occidental-masculina-domini/feed/</wfw:commentRss>
+					<wfw:commentRss>https://latecnologa.github.io/arxiu/2020/04/28/luis-montero-maquines-logica-occidental-masculina-domini/feed/index.xml</wfw:commentRss>
 			<slash:comments>2</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">1011</post-id>	</item>
 		<item>
 		<title>Visita virtual a set museus del món</title>
-		<link>/2020/04/17/visita-virtual-a-set-dels-millors-museus-del-mon/</link>
+		<link>https://latecnologa.github.io/arxiu/2020/04/17/visita-virtual-a-set-dels-millors-museus-del-mon/</link>
 		
 		<dc:creator><![CDATA[Anna Schnabel]]></dc:creator>
 		<pubDate>Fri, 17 Apr 2020 20:13:54 +0000</pubDate>
@@ -313,7 +313,7 @@
 
 
 
-<figure class="wp-block-image size-large"><img loading="lazy" width="2560" height="1524" src="https://i0.wp.com/tecnologa.cat/wp-content/uploads/2020/04/frida-ok-1-scaled.jpg?fit=1024%2C610&amp;ssl=1" alt="" class="wp-image-1047" srcset="/wp-content/uploads/2020/04/frida-ok-1-scaled.jpg 2560w, /wp-content/uploads/2020/04/frida-ok-1-300x179.jpg 300w, /wp-content/uploads/2020/04/frida-ok-1-1024x610.jpg 1024w, /wp-content/uploads/2020/04/frida-ok-1-768x457.jpg 768w, /wp-content/uploads/2020/04/frida-ok-1-1536x914.jpg 1536w, /wp-content/uploads/2020/04/frida-ok-1-2048x1219.jpg 2048w" sizes="(max-width: 2560px) 100vw, 2560px" /><figcaption>La Casa Azul, Museu de Frida Kahlo.</figcaption></figure>
+<figure class="wp-block-image size-large"><img loading="lazy" width="2560" height="1524" src="https://i0.wp.com/tecnologa.cat/wp-content/uploads/2020/04/frida-ok-1-scaled.jpg?fit=1024%2C610&amp;ssl=1" alt="" class="wp-image-1047" srcset="/arxiu/wp-content/uploads/2020/04/frida-ok-1-scaled.jpg 2560w, /arxiu/wp-content/uploads/2020/04/frida-ok-1-300x179.jpg 300w, /arxiu/wp-content/uploads/2020/04/frida-ok-1-1024x610.jpg 1024w, /arxiu/wp-content/uploads/2020/04/frida-ok-1-768x457.jpg 768w, /arxiu/wp-content/uploads/2020/04/frida-ok-1-1536x914.jpg 1536w, /arxiu/wp-content/uploads/2020/04/frida-ok-1-2048x1219.jpg 2048w" sizes="(max-width: 2560px) 100vw, 2560px" /><figcaption>La Casa Azul, Museu de Frida Kahlo.</figcaption></figure>
 
 
 
@@ -329,7 +329,7 @@
 
 
 
-<figure class="wp-block-image size-large"><img loading="lazy" width="2560" height="1524" src="https://i2.wp.com/tecnologa.cat/wp-content/uploads/2020/04/botticelli-ok-scaled.jpg?fit=1024%2C610&amp;ssl=1" alt="" class="wp-image-1003" srcset="/wp-content/uploads/2020/04/botticelli-ok-scaled.jpg 2560w, /wp-content/uploads/2020/04/botticelli-ok-300x179.jpg 300w, /wp-content/uploads/2020/04/botticelli-ok-1024x610.jpg 1024w, /wp-content/uploads/2020/04/botticelli-ok-768x457.jpg 768w, /wp-content/uploads/2020/04/botticelli-ok-1536x914.jpg 1536w, /wp-content/uploads/2020/04/botticelli-ok-2048x1219.jpg 2048w" sizes="(max-width: 2560px) 100vw, 2560px" /><figcaption>El naixement de Venus<br>Sandro Boticelli &#8211; 1482-1485</figcaption></figure>
+<figure class="wp-block-image size-large"><img loading="lazy" width="2560" height="1524" src="https://i2.wp.com/tecnologa.cat/wp-content/uploads/2020/04/botticelli-ok-scaled.jpg?fit=1024%2C610&amp;ssl=1" alt="" class="wp-image-1003" srcset="/arxiu/wp-content/uploads/2020/04/botticelli-ok-scaled.jpg 2560w, /arxiu/wp-content/uploads/2020/04/botticelli-ok-300x179.jpg 300w, /arxiu/wp-content/uploads/2020/04/botticelli-ok-1024x610.jpg 1024w, /arxiu/wp-content/uploads/2020/04/botticelli-ok-768x457.jpg 768w, /arxiu/wp-content/uploads/2020/04/botticelli-ok-1536x914.jpg 1536w, /arxiu/wp-content/uploads/2020/04/botticelli-ok-2048x1219.jpg 2048w" sizes="(max-width: 2560px) 100vw, 2560px" /><figcaption>El naixement de Venus<br>Sandro Boticelli &#8211; 1482-1485</figcaption></figure>
 
 
 
@@ -345,7 +345,7 @@
 
 
 
-<figure class="wp-block-image size-large"><img loading="lazy" width="2560" height="1524" src="https://i1.wp.com/tecnologa.cat/wp-content/uploads/2020/04/vangogh-ok-scaled.jpg?fit=1024%2C610&amp;ssl=1" alt="" class="wp-image-1004" srcset="/wp-content/uploads/2020/04/vangogh-ok-scaled.jpg 2560w, /wp-content/uploads/2020/04/vangogh-ok-300x179.jpg 300w, /wp-content/uploads/2020/04/vangogh-ok-1024x610.jpg 1024w, /wp-content/uploads/2020/04/vangogh-ok-768x457.jpg 768w, /wp-content/uploads/2020/04/vangogh-ok-1536x914.jpg 1536w, /wp-content/uploads/2020/04/vangogh-ok-2048x1219.jpg 2048w" sizes="(max-width: 2560px) 100vw, 2560px" /><figcaption>Terrassa de cafè de nit<br>Vincent Van Gogh &#8211; 1888</figcaption></figure>
+<figure class="wp-block-image size-large"><img loading="lazy" width="2560" height="1524" src="https://i1.wp.com/tecnologa.cat/wp-content/uploads/2020/04/vangogh-ok-scaled.jpg?fit=1024%2C610&amp;ssl=1" alt="" class="wp-image-1004" srcset="/arxiu/wp-content/uploads/2020/04/vangogh-ok-scaled.jpg 2560w, /arxiu/wp-content/uploads/2020/04/vangogh-ok-300x179.jpg 300w, /arxiu/wp-content/uploads/2020/04/vangogh-ok-1024x610.jpg 1024w, /arxiu/wp-content/uploads/2020/04/vangogh-ok-768x457.jpg 768w, /arxiu/wp-content/uploads/2020/04/vangogh-ok-1536x914.jpg 1536w, /arxiu/wp-content/uploads/2020/04/vangogh-ok-2048x1219.jpg 2048w" sizes="(max-width: 2560px) 100vw, 2560px" /><figcaption>Terrassa de cafè de nit<br>Vincent Van Gogh &#8211; 1888</figcaption></figure>
 
 
 
@@ -361,7 +361,7 @@
 
 
 
-<figure class="wp-block-image size-large"><img loading="lazy" width="2560" height="1524" src="https://i0.wp.com/tecnologa.cat/wp-content/uploads/2020/04/india-ok-1-scaled.jpg?fit=1024%2C610&amp;ssl=1" alt="" class="wp-image-1048" srcset="/wp-content/uploads/2020/04/india-ok-1-scaled.jpg 2560w, /wp-content/uploads/2020/04/india-ok-1-300x179.jpg 300w, /wp-content/uploads/2020/04/india-ok-1-1024x610.jpg 1024w, /wp-content/uploads/2020/04/india-ok-1-768x457.jpg 768w, /wp-content/uploads/2020/04/india-ok-1-1536x914.jpg 1536w, /wp-content/uploads/2020/04/india-ok-1-2048x1219.jpg 2048w" sizes="(max-width: 2560px) 100vw, 2560px" /><figcaption>Una de les sales del museu.</figcaption></figure>
+<figure class="wp-block-image size-large"><img loading="lazy" width="2560" height="1524" src="https://i0.wp.com/tecnologa.cat/wp-content/uploads/2020/04/india-ok-1-scaled.jpg?fit=1024%2C610&amp;ssl=1" alt="" class="wp-image-1048" srcset="/arxiu/wp-content/uploads/2020/04/india-ok-1-scaled.jpg 2560w, /arxiu/wp-content/uploads/2020/04/india-ok-1-300x179.jpg 300w, /arxiu/wp-content/uploads/2020/04/india-ok-1-1024x610.jpg 1024w, /arxiu/wp-content/uploads/2020/04/india-ok-1-768x457.jpg 768w, /arxiu/wp-content/uploads/2020/04/india-ok-1-1536x914.jpg 1536w, /arxiu/wp-content/uploads/2020/04/india-ok-1-2048x1219.jpg 2048w" sizes="(max-width: 2560px) 100vw, 2560px" /><figcaption>Una de les sales del museu.</figcaption></figure>
 
 
 
@@ -377,7 +377,7 @@
 
 
 
-<figure class="wp-block-image size-large"><img loading="lazy" width="2560" height="1524" src="https://i0.wp.com/tecnologa.cat/wp-content/uploads/2020/04/Egyptian_mummy_in_the_British_Museum_4-scaled.jpg?fit=1024%2C610&amp;ssl=1" alt="" class="wp-image-990" srcset="/wp-content/uploads/2020/04/Egyptian_mummy_in_the_British_Museum_4-scaled.jpg 2560w, /wp-content/uploads/2020/04/Egyptian_mummy_in_the_British_Museum_4-300x179.jpg 300w, /wp-content/uploads/2020/04/Egyptian_mummy_in_the_British_Museum_4-1024x610.jpg 1024w, /wp-content/uploads/2020/04/Egyptian_mummy_in_the_British_Museum_4-768x457.jpg 768w, /wp-content/uploads/2020/04/Egyptian_mummy_in_the_British_Museum_4-1536x914.jpg 1536w, /wp-content/uploads/2020/04/Egyptian_mummy_in_the_British_Museum_4-2048x1219.jpg 2048w" sizes="(max-width: 2560px) 100vw, 2560px" /><figcaption>Mòmia egípcia</figcaption></figure>
+<figure class="wp-block-image size-large"><img loading="lazy" width="2560" height="1524" src="https://i0.wp.com/tecnologa.cat/wp-content/uploads/2020/04/Egyptian_mummy_in_the_British_Museum_4-scaled.jpg?fit=1024%2C610&amp;ssl=1" alt="" class="wp-image-990" srcset="/arxiu/wp-content/uploads/2020/04/Egyptian_mummy_in_the_British_Museum_4-scaled.jpg 2560w, /arxiu/wp-content/uploads/2020/04/Egyptian_mummy_in_the_British_Museum_4-300x179.jpg 300w, /arxiu/wp-content/uploads/2020/04/Egyptian_mummy_in_the_British_Museum_4-1024x610.jpg 1024w, /arxiu/wp-content/uploads/2020/04/Egyptian_mummy_in_the_British_Museum_4-768x457.jpg 768w, /arxiu/wp-content/uploads/2020/04/Egyptian_mummy_in_the_British_Museum_4-1536x914.jpg 1536w, /arxiu/wp-content/uploads/2020/04/Egyptian_mummy_in_the_British_Museum_4-2048x1219.jpg 2048w" sizes="(max-width: 2560px) 100vw, 2560px" /><figcaption>Mòmia egípcia</figcaption></figure>
 
 
 
@@ -393,7 +393,7 @@
 
 
 
-<figure class="wp-block-image size-large"><img loading="lazy" width="2560" height="1524" src="https://i1.wp.com/tecnologa.cat/wp-content/uploads/2020/04/dali-ok-scaled.jpg?fit=1024%2C610&amp;ssl=1" alt="" class="wp-image-1006" srcset="/wp-content/uploads/2020/04/dali-ok-scaled.jpg 2560w, /wp-content/uploads/2020/04/dali-ok-300x179.jpg 300w, /wp-content/uploads/2020/04/dali-ok-1024x610.jpg 1024w, /wp-content/uploads/2020/04/dali-ok-768x457.jpg 768w, /wp-content/uploads/2020/04/dali-ok-1536x914.jpg 1536w, /wp-content/uploads/2020/04/dali-ok-2048x1219.jpg 2048w" sizes="(max-width: 2560px) 100vw, 2560px" /><figcaption>Nen geopolític vigilant el naixement de l’home nou<br>Salvador Dalí &#8211; 1943</figcaption></figure>
+<figure class="wp-block-image size-large"><img loading="lazy" width="2560" height="1524" src="https://i1.wp.com/tecnologa.cat/wp-content/uploads/2020/04/dali-ok-scaled.jpg?fit=1024%2C610&amp;ssl=1" alt="" class="wp-image-1006" srcset="/arxiu/wp-content/uploads/2020/04/dali-ok-scaled.jpg 2560w, /arxiu/wp-content/uploads/2020/04/dali-ok-300x179.jpg 300w, /arxiu/wp-content/uploads/2020/04/dali-ok-1024x610.jpg 1024w, /arxiu/wp-content/uploads/2020/04/dali-ok-768x457.jpg 768w, /arxiu/wp-content/uploads/2020/04/dali-ok-1536x914.jpg 1536w, /arxiu/wp-content/uploads/2020/04/dali-ok-2048x1219.jpg 2048w" sizes="(max-width: 2560px) 100vw, 2560px" /><figcaption>Nen geopolític vigilant el naixement de l’home nou<br>Salvador Dalí &#8211; 1943</figcaption></figure>
 
 
 
@@ -409,7 +409,7 @@
 
 
 
-<figure class="wp-block-image size-large"><img loading="lazy" width="2560" height="1524" src="https://i1.wp.com/tecnologa.cat/wp-content/uploads/2020/04/monalisa-ok-scaled.jpg?fit=1024%2C610&amp;ssl=1" alt="" class="wp-image-1007" srcset="/wp-content/uploads/2020/04/monalisa-ok-scaled.jpg 2560w, /wp-content/uploads/2020/04/monalisa-ok-300x179.jpg 300w, /wp-content/uploads/2020/04/monalisa-ok-1024x610.jpg 1024w, /wp-content/uploads/2020/04/monalisa-ok-768x457.jpg 768w, /wp-content/uploads/2020/04/monalisa-ok-1536x914.jpg 1536w, /wp-content/uploads/2020/04/monalisa-ok-2048x1219.jpg 2048w" sizes="(max-width: 2560px) 100vw, 2560px" /><figcaption>Mona Lisa (La Gioconda)<br>Leonardo da Vinci &#8211; 1503-1505</figcaption></figure>
+<figure class="wp-block-image size-large"><img loading="lazy" width="2560" height="1524" src="https://i1.wp.com/tecnologa.cat/wp-content/uploads/2020/04/monalisa-ok-scaled.jpg?fit=1024%2C610&amp;ssl=1" alt="" class="wp-image-1007" srcset="/arxiu/wp-content/uploads/2020/04/monalisa-ok-scaled.jpg 2560w, /arxiu/wp-content/uploads/2020/04/monalisa-ok-300x179.jpg 300w, /arxiu/wp-content/uploads/2020/04/monalisa-ok-1024x610.jpg 1024w, /arxiu/wp-content/uploads/2020/04/monalisa-ok-768x457.jpg 768w, /arxiu/wp-content/uploads/2020/04/monalisa-ok-1536x914.jpg 1536w, /arxiu/wp-content/uploads/2020/04/monalisa-ok-2048x1219.jpg 2048w" sizes="(max-width: 2560px) 100vw, 2560px" /><figcaption>Mona Lisa (La Gioconda)<br>Leonardo da Vinci &#8211; 1503-1505</figcaption></figure>
 ]]></content:encoded>
 					
 		
@@ -417,7 +417,7 @@
 		<post-id xmlns="com-wordpress:feed-additions:1">982</post-id>	</item>
 		<item>
 		<title>El voluntariat digital triomfa en la competició catalana d&#8217;apps per al confinament</title>
-		<link>/2020/04/16/el-voluntariat-digital-triomfa-en-la-competicio-catalana-dapps-per-al-confinament/</link>
+		<link>https://latecnologa.github.io/arxiu/2020/04/16/el-voluntariat-digital-triomfa-en-la-competicio-catalana-dapps-per-al-confinament/</link>
 		
 		<dc:creator><![CDATA[Anna Schnabel]]></dc:creator>
 		<pubDate>Thu, 16 Apr 2020 16:33:11 +0000</pubDate>
@@ -531,7 +531,7 @@
 
 
 
-<p>Però la Hackovid és només una gota de la pluja d&#8217;esforços col·laboratius que s&#8217;han propagat amb la pandèmia. Alguns d&#8217;aquests projectes han agafat una dimensió exponencial des de la seva creació, com és el cas de <a rel="noreferrer noopener" href="/2020/04/01/coronawhy-big-data-nous-horitzons-recerca/" target="_blank">Coronawhy, una organització de tecnòlegs voluntaris</a> que treballen per fer digerible amb Intel·ligència Artificial la col·lecció d’articles científics vinculats a l&#8217;epidèmia per facilitar la recerca mèdica. D&#8217;altra banda, la setmana que ve la Comissió Europea acull una hackató per connectar la societat civil i tecnòlegs i inversors de tot el continent per desenvolupar solucions innovadores per combatre el virus que ha posat en pausa el món.</p>
+<p>Però la Hackovid és només una gota de la pluja d&#8217;esforços col·laboratius que s&#8217;han propagat amb la pandèmia. Alguns d&#8217;aquests projectes han agafat una dimensió exponencial des de la seva creació, com és el cas de <a rel="noreferrer noopener" href="/arxiu/2020/04/01/coronawhy-big-data-nous-horitzons-recerca/" target="_blank">Coronawhy, una organització de tecnòlegs voluntaris</a> que treballen per fer digerible amb Intel·ligència Artificial la col·lecció d’articles científics vinculats a l&#8217;epidèmia per facilitar la recerca mèdica. D&#8217;altra banda, la setmana que ve la Comissió Europea acull una hackató per connectar la societat civil i tecnòlegs i inversors de tot el continent per desenvolupar solucions innovadores per combatre el virus que ha posat en pausa el món.</p>
 
 
 
@@ -545,7 +545,7 @@
 		<post-id xmlns="com-wordpress:feed-additions:1">961</post-id>	</item>
 		<item>
 		<title>Dol virtual en temps de quarantena</title>
-		<link>/2020/04/04/dol-virtual-en-temps-de-quarantena/</link>
+		<link>https://latecnologa.github.io/arxiu/2020/04/04/dol-virtual-en-temps-de-quarantena/</link>
 		
 		<dc:creator><![CDATA[Anna Schnabel]]></dc:creator>
 		<pubDate>Sat, 04 Apr 2020 10:17:49 +0000</pubDate>
@@ -617,8 +617,8 @@
 		<post-id xmlns="com-wordpress:feed-additions:1">930</post-id>	</item>
 		<item>
 		<title>Seducció en línia: Internet ha canviat les regles del joc?</title>
-		<link>/2020/02/27/seduccio-online-adeu-als-jocs-de-mirades/</link>
-					<comments>/2020/02/27/seduccio-online-adeu-als-jocs-de-mirades/#respond</comments>
+		<link>https://latecnologa.github.io/arxiu/2020/02/27/seduccio-online-adeu-als-jocs-de-mirades/</link>
+					<comments>https://latecnologa.github.io/arxiu/2020/02/27/seduccio-online-adeu-als-jocs-de-mirades/#respond</comments>
 		
 		<dc:creator><![CDATA[Anna Schnabel]]></dc:creator>
 		<pubDate>Thu, 27 Feb 2020 22:02:29 +0000</pubDate>
@@ -749,15 +749,15 @@
 <p>Tot i així, vuit de cada deu persones continuen convençudes que l’amor pot durar per sempre. I la majoria -dos terços dels homes i més de la meitat de les dones- creuen que sense una parella romàntica falta a la vida quelcom d&#8217;essencial. De fet, la noció d’amor etern és encara tan present que més d’un 40% prefereix romandre en una relació que no és del tot satisfactòria, que no pas estar sol. Però, igual que la tecnologia ha fet aparèixer noves formes de començar una relació, també ha propiciat noves maneres d’acabar-les. Segons el mateix informe, quasi el 60% de la gent creu que és més fàcil tallar a través d’un missatge o les xarxes socials que no pas en persona. Simplement esvaïnt-se.</p>
 ]]></content:encoded>
 					
-					<wfw:commentRss>/2020/02/27/seduccio-online-adeu-als-jocs-de-mirades/feed/</wfw:commentRss>
+					<wfw:commentRss>https://latecnologa.github.io/arxiu/2020/02/27/seduccio-online-adeu-als-jocs-de-mirades/feed/index.xml</wfw:commentRss>
 			<slash:comments>0</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">824</post-id>	</item>
 		<item>
 		<title>“M’han arribat a dir que sóc massa guapa per ser informàtica”</title>
-		<link>/2020/02/11/mhan-arribat-a-dir-que-som-massa-guapa-per-ser-informatica/</link>
-					<comments>/2020/02/11/mhan-arribat-a-dir-que-som-massa-guapa-per-ser-informatica/#comments</comments>
+		<link>https://latecnologa.github.io/arxiu/2020/02/11/mhan-arribat-a-dir-que-som-massa-guapa-per-ser-informatica/</link>
+					<comments>https://latecnologa.github.io/arxiu/2020/02/11/mhan-arribat-a-dir-que-som-massa-guapa-per-ser-informatica/#comments</comments>
 		
 		<dc:creator><![CDATA[Anna Schnabel]]></dc:creator>
 		<pubDate>Tue, 11 Feb 2020 10:38:10 +0000</pubDate>
@@ -787,7 +787,7 @@
 <p class="has-small-font-size">Foto: María Calzada i Clara Bonnín, enginyeres informàtiques i programadores d’Habitíssimo, durant un dels actes organitzats per la <a rel="noreferrer noopener" aria-label="Plataforma 11F, amb motiu del Dia de la Dona i la Nina en la Ciència (opens in a new tab)" href="https://11fbalears.org/" target="_blank">Plataforma 11F, amb motiu del Dia de la Dona i la Nina en la Ciència</a>. Autora: <em>Anna Schnabel</em>.</p>
 ]]></content:encoded>
 					
-					<wfw:commentRss>/2020/02/11/mhan-arribat-a-dir-que-som-massa-guapa-per-ser-informatica/feed/</wfw:commentRss>
+					<wfw:commentRss>https://latecnologa.github.io/arxiu/2020/02/11/mhan-arribat-a-dir-que-som-massa-guapa-per-ser-informatica/feed/index.xml</wfw:commentRss>
 			<slash:comments>1</slash:comments>
 		
 		

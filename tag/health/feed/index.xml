@@ -12,8 +12,8 @@
 
 <channel>
 	<title>Health &#8211; La Tecnòloga</title>
-	<atom:link href="/tag/health/feed/" rel="self" type="application/rss+xml" />
-	<link>/</link>
+	<atom:link href="/arxiu/tag/health/feed/index.xml" rel="self" type="application/rss+xml" />
+	<link>https://latecnologa.github.io/arxiu/</link>
 	<description>La revista tecnològica digital en català</description>
 	<lastBuildDate>Fri, 08 May 2020 16:34:54 +0000</lastBuildDate>
 	<language>ca</language>
@@ -24,16 +24,16 @@
 	<generator>https://wordpress.org/?v=5.8.2</generator>
 
 <image>
-	<url>/wp-content/uploads/2019/10/icona_64_fons_trans.png</url>
+	<url>https://latecnologa.github.io/arxiu/wp-content/uploads/2019/10/icona_64_fons_trans.png</url>
 	<title>Health &#8211; La Tecnòloga</title>
-	<link>/</link>
+	<link>https://latecnologa.github.io/arxiu/</link>
 	<width>32</width>
 	<height>32</height>
 </image> 
 <site xmlns="com-wordpress:feed-additions:1">177489427</site>	<item>
 		<title>Algoritmes esbiaixats: màquines que no fan justícia</title>
-		<link>/2019/11/11/algoritmes-esbiaixats-maquines-que-no-fan-justicia/</link>
-					<comments>/2019/11/11/algoritmes-esbiaixats-maquines-que-no-fan-justicia/#respond</comments>
+		<link>https://latecnologa.github.io/arxiu/2019/11/11/algoritmes-esbiaixats-maquines-que-no-fan-justicia/</link>
+					<comments>https://latecnologa.github.io/arxiu/2019/11/11/algoritmes-esbiaixats-maquines-que-no-fan-justicia/#respond</comments>
 		
 		<dc:creator><![CDATA[Carles Sala i Anna Schnabel]]></dc:creator>
 		<pubDate>Mon, 11 Nov 2019 12:22:37 +0000</pubDate>
@@ -134,7 +134,7 @@
 <p class="has-small-font-size">*COMPAS és l&#8217;acrònim de Correctional Offender Management Profiling for Alternative Sanctions, que en català es tradueix com a Perfilat per la Gestió Correctiva d&#8217;Infractors per Sancions Alternatives.<br></p>
 ]]></content:encoded>
 					
-					<wfw:commentRss>/2019/11/11/algoritmes-esbiaixats-maquines-que-no-fan-justicia/feed/</wfw:commentRss>
+					<wfw:commentRss>https://latecnologa.github.io/arxiu/2019/11/11/algoritmes-esbiaixats-maquines-que-no-fan-justicia/feed/index.xml</wfw:commentRss>
 			<slash:comments>0</slash:comments>
 		
 		

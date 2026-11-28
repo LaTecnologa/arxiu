@@ -12,8 +12,8 @@
 
 <channel>
 	<title>Carles Sala i Anna Schnabel &#8211; La Tecnòloga</title>
-	<atom:link href="/author/anna-i-carles/feed/" rel="self" type="application/rss+xml" />
-	<link>/</link>
+	<atom:link href="/arxiu/author/anna-i-carles/feed/index.xml" rel="self" type="application/rss+xml" />
+	<link>https://latecnologa.github.io/arxiu/</link>
 	<description>La revista tecnològica digital en català</description>
 	<lastBuildDate>Sat, 23 May 2020 11:28:39 +0000</lastBuildDate>
 	<language>ca</language>
@@ -24,16 +24,16 @@
 	<generator>https://wordpress.org/?v=5.8.2</generator>
 
 <image>
-	<url>/wp-content/uploads/2019/10/icona_64_fons_trans.png</url>
+	<url>https://latecnologa.github.io/arxiu/wp-content/uploads/2019/10/icona_64_fons_trans.png</url>
 	<title>Carles Sala i Anna Schnabel &#8211; La Tecnòloga</title>
-	<link>/</link>
+	<link>https://latecnologa.github.io/arxiu/</link>
 	<width>32</width>
 	<height>32</height>
 </image> 
 <site xmlns="com-wordpress:feed-additions:1">177489427</site>	<item>
 		<title>Les veritats incòmodes del negoci del software</title>
-		<link>/2020/02/09/les-veritats-incomodes-del-negoci-del-software/</link>
-					<comments>/2020/02/09/les-veritats-incomodes-del-negoci-del-software/#respond</comments>
+		<link>https://latecnologa.github.io/arxiu/2020/02/09/les-veritats-incomodes-del-negoci-del-software/</link>
+					<comments>https://latecnologa.github.io/arxiu/2020/02/09/les-veritats-incomodes-del-negoci-del-software/#respond</comments>
 		
 		<dc:creator><![CDATA[Carles Sala i Anna Schnabel]]></dc:creator>
 		<pubDate>Sun, 09 Feb 2020 11:03:38 +0000</pubDate>
@@ -64,7 +64,7 @@
 
 
 
-<p>El 14 de gener, Microsoft anunciava la fi del suport per a un dels seus sistemes operatius més exitosos, Windows 7. Des d’aleshores, ja no es reparen els errors que es descobreixen i, per tant, <a rel="noreferrer noopener" aria-label=" (opens in a new tab)" href="/2019/11/05/com-evitar-el-ransomware-el-virus-que-recorre-europa/" target="_blank">ja no és segur continuar utilitzant-lo</a>. Per això, Windows ofereix dues opcions: <a rel="noreferrer noopener" aria-label=" (opens in a new tab)" href="https://www.genbeta.com/windows/microsoft-extendera-soporte-windows-7-tres-anos-a-quienes-paguen" target="_blank">o bé pagar pel suport durant tres anys més</a>, o bé <a rel="noreferrer noopener" aria-label=" (opens in a new tab)" href="https://www.xataka.com/basics/fin-soporte-windows-7-que-significa-que-implicaciones-tiene-como-actualizar-gratis-a-windows-10" target="_blank">actualitzar de manera gratuïta a Windows 10</a>. De fet, els sistemes operatius de Microsoft són, amb gran diferència, els més habituals del planeta -quasi un 90% dels usuaris fan servir alguna variant de Windows, com es pot comprovar a la gràfica de Stadista. Però aquest gegant tecnològic no té el quasi-monopoli dels sistemes operatius per casualitat. Ni tan sols per la qualitat del seu <em>software</em>. Si el seu fundador, Bill Gates, <a rel="noreferrer noopener" aria-label=" (opens in a new tab)" href="https://www.forbes.com/billionaires/#702e5e42251c" target="_blank">és un habitual de la llista dels més rics del món</a>, es deu més aviat a l’ús de pràctiques èticament qüestionables -i algunes sancionades- per atrapar a milions d’usuaris i ofegar la competència.</p>
+<p>El 14 de gener, Microsoft anunciava la fi del suport per a un dels seus sistemes operatius més exitosos, Windows 7. Des d’aleshores, ja no es reparen els errors que es descobreixen i, per tant, <a rel="noreferrer noopener" aria-label=" (opens in a new tab)" href="/arxiu/2019/11/05/com-evitar-el-ransomware-el-virus-que-recorre-europa/" target="_blank">ja no és segur continuar utilitzant-lo</a>. Per això, Windows ofereix dues opcions: <a rel="noreferrer noopener" aria-label=" (opens in a new tab)" href="https://www.genbeta.com/windows/microsoft-extendera-soporte-windows-7-tres-anos-a-quienes-paguen" target="_blank">o bé pagar pel suport durant tres anys més</a>, o bé <a rel="noreferrer noopener" aria-label=" (opens in a new tab)" href="https://www.xataka.com/basics/fin-soporte-windows-7-que-significa-que-implicaciones-tiene-como-actualizar-gratis-a-windows-10" target="_blank">actualitzar de manera gratuïta a Windows 10</a>. De fet, els sistemes operatius de Microsoft són, amb gran diferència, els més habituals del planeta -quasi un 90% dels usuaris fan servir alguna variant de Windows, com es pot comprovar a la gràfica de Stadista. Però aquest gegant tecnològic no té el quasi-monopoli dels sistemes operatius per casualitat. Ni tan sols per la qualitat del seu <em>software</em>. Si el seu fundador, Bill Gates, <a rel="noreferrer noopener" aria-label=" (opens in a new tab)" href="https://www.forbes.com/billionaires/#702e5e42251c" target="_blank">és un habitual de la llista dels més rics del món</a>, es deu més aviat a l’ús de pràctiques èticament qüestionables -i algunes sancionades- per atrapar a milions d’usuaris i ofegar la competència.</p>
 
 
 
@@ -104,7 +104,7 @@
 
 
 
-<p>Les pràctiques monopolistes de Microsoft també van arribar a la Comissió Europea (CE), que el 2000 va començar a investigar el gegant tecnològic per dos motius: la manca d’informació per assegurar la interoperabilitat -o sigui, la compatibilitat d’aquest sistema operatiu amb altres components de <em>hardware</em>-, i la incorporació del Windows Media Player, que requeria un esquema de llicències incompatible amb el <em><a href="/2020/01/23/pydata-mallorca-2020-software-lliure-cientific/">Software Lliure</a></em>. Va caler esperar quatre anys perquè la CE resolgués que la companyia de Bill Gates havia comès, efectivament, tots dos abusos i <a rel="noreferrer noopener" aria-label=" (opens in a new tab)" href="https://fsfe.org/activities/ms-vs-eu/timeline.en.html" target="_blank">li va imposar una multa de 497,2 milions de dòlars</a>.</p>
+<p>Les pràctiques monopolistes de Microsoft també van arribar a la Comissió Europea (CE), que el 2000 va començar a investigar el gegant tecnològic per dos motius: la manca d’informació per assegurar la interoperabilitat -o sigui, la compatibilitat d’aquest sistema operatiu amb altres components de <em>hardware</em>-, i la incorporació del Windows Media Player, que requeria un esquema de llicències incompatible amb el <em><a href="/arxiu/2020/01/23/pydata-mallorca-2020-software-lliure-cientific/">Software Lliure</a></em>. Va caler esperar quatre anys perquè la CE resolgués que la companyia de Bill Gates havia comès, efectivament, tots dos abusos i <a rel="noreferrer noopener" aria-label=" (opens in a new tab)" href="https://fsfe.org/activities/ms-vs-eu/timeline.en.html" target="_blank">li va imposar una multa de 497,2 milions de dòlars</a>.</p>
 
 
 
@@ -143,15 +143,15 @@
 <p>Linux ha creat els efectes especials de <a rel="noreferrer noopener" aria-label=" (opens in a new tab)" href="http://www.dicosmo.org/HoldUp/English/hijacking_the_world/" target="_blank">pel·lícules com Titanic i gestiona la distribució de correspondència</a> a l’Oficina de Correus dels Estats Units des de fa més de vint anys. Segons Stadista, ja es fa servir a un 13% dels servidors de tot el món, <a rel="noreferrer noopener" aria-label=" (opens in a new tab)" href="https://en.wikipedia.org/wiki/Usage_share_of_operating_systems" target="_blank">tot i que altres fonts eleven la xifra i compten que Linux manté una posició dominant als servidors d’Internet públics</a>. I no només això. Aquest sistema operatiu ja s’utilitza de manera habitual en disciplines tècniques <a rel="noreferrer noopener" aria-label=" (opens in a new tab)" href="https://en.wikipedia.org/wiki/List_of_Linux_adopters" target="_blank">a universitats i centres d’investigació de tot el planeta</a>. Administracions públiques d’Amèrica del Nord i de la Unió Europea estan fent la transició a Linux per la seva estabilitat i obertura del codi font que, al seu torn, és més segur. Espanya va atrevir-se a implementar les distribucions LinEx i Guadalinux el 2003 i 2004, mentre <a rel="noreferrer noopener" aria-label=" (opens in a new tab)" href="https://computerhoy.com/noticias/software/barcelona-cambiara-windows-linux-antes-2019-74335" target="_blank">Barcelona va anunciar el 2018 que passaria tota la seva infrastructura a Linux</a>.&nbsp;</p>
 ]]></content:encoded>
 					
-					<wfw:commentRss>/2020/02/09/les-veritats-incomodes-del-negoci-del-software/feed/</wfw:commentRss>
+					<wfw:commentRss>https://latecnologa.github.io/arxiu/2020/02/09/les-veritats-incomodes-del-negoci-del-software/feed/index.xml</wfw:commentRss>
 			<slash:comments>0</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">712</post-id>	</item>
 		<item>
 		<title>PyData: La comunitat que impulsa el Software Científic Lliure també es reuneix a Mallorca</title>
-		<link>/2020/01/23/pydata-mallorca-2020-software-lliure-cientific/</link>
-					<comments>/2020/01/23/pydata-mallorca-2020-software-lliure-cientific/#comments</comments>
+		<link>https://latecnologa.github.io/arxiu/2020/01/23/pydata-mallorca-2020-software-lliure-cientific/</link>
+					<comments>https://latecnologa.github.io/arxiu/2020/01/23/pydata-mallorca-2020-software-lliure-cientific/#comments</comments>
 		
 		<dc:creator><![CDATA[Carles Sala i Anna Schnabel]]></dc:creator>
 		<pubDate>Thu, 23 Jan 2020 13:07:23 +0000</pubDate>
@@ -173,7 +173,7 @@
 
 
 
-<figure class="wp-block-image size-large"><img loading="lazy" width="1019" height="619" src="/wp-content/uploads/2020/01/image.png" alt="" class="wp-image-676" srcset="/wp-content/uploads/2020/01/image.png 1019w, /wp-content/uploads/2020/01/image-300x182.png 300w, /wp-content/uploads/2020/01/image-768x467.png 768w" sizes="(max-width: 1019px) 100vw, 1019px" /></figure>
+<figure class="wp-block-image size-large"><img loading="lazy" width="1019" height="619" src="/arxiu/wp-content/uploads/2020/01/image.png" alt="" class="wp-image-676" srcset="/arxiu/wp-content/uploads/2020/01/image.png 1019w, /arxiu/wp-content/uploads/2020/01/image-300x182.png 300w, /arxiu/wp-content/uploads/2020/01/image-768x467.png 768w" sizes="(max-width: 1019px) 100vw, 1019px" /></figure>
 
 
 
@@ -188,15 +188,15 @@
 <p>El terme de &#8216;Programari Lliure&#8217; (que prové de l&#8217;anglès <em>Free Software</em>) va ser encunyat el 1985 per Richard Stallman, aleshores investigador del MIT, que potseriorment va crear l&#8217;ONG <a rel="noreferrer noopener" aria-label=" (opens in a new tab)" href="https://www.fsf.org/" target="_blank">Free Software Foundation</a>. L&#8217;organització té l&#8217;objectiu de garantir la llibertat d&#8217;executar el programari, estudiar-lo i modificar-lo sense impediments. Independentment de la llicència i el llenguatge, els desenvolupadors de programari lliure creen, comparteixen i modifiquen el codi font junts. I treballar un codi de manera conjunta significa moltes coses: transparència, franquesa i cooperació són paraules que sovint esmenten els desenvolupadors. A diferència de les aplicacions privades, que impedeixen verificar si el seu funcionament real es correspon de manera exacta amb allò exposat en la descripció, el codi obert permet la seva revisió per part de la comunitat.</p>
 ]]></content:encoded>
 					
-					<wfw:commentRss>/2020/01/23/pydata-mallorca-2020-software-lliure-cientific/feed/</wfw:commentRss>
+					<wfw:commentRss>https://latecnologa.github.io/arxiu/2020/01/23/pydata-mallorca-2020-software-lliure-cientific/feed/index.xml</wfw:commentRss>
 			<slash:comments>1</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">675</post-id>	</item>
 		<item>
 		<title>Intel·ligència Artificial: dilemes ètics del 2020</title>
-		<link>/2020/01/03/intelligencia-artificial-els-dilemes-etics-del-2020/</link>
-					<comments>/2020/01/03/intelligencia-artificial-els-dilemes-etics-del-2020/#comments</comments>
+		<link>https://latecnologa.github.io/arxiu/2020/01/03/intelligencia-artificial-els-dilemes-etics-del-2020/</link>
+					<comments>https://latecnologa.github.io/arxiu/2020/01/03/intelligencia-artificial-els-dilemes-etics-del-2020/#comments</comments>
 		
 		<dc:creator><![CDATA[Carles Sala i Anna Schnabel]]></dc:creator>
 		<pubDate>Fri, 03 Jan 2020 22:23:18 +0000</pubDate>
@@ -257,7 +257,7 @@
 
 
 
-<p>Els GAN, en alguns casos, persegueixen fins inofensius, com rejovenir actors de cinema o fer vídeos còmics, però també poden utilitzar-se per a<a href="/2019/11/13/equipo-e-deepfake-desinformacio/"> generar els anomenats <em>Deepfakes</em>,</a> sovint falsificacions malintencionades amb conseqüències preocupants. Artistes com Scarlett Johansson o Katy Perry foren víctimes d&#8217;una sèrie de vídeos pornogràfics falsos que circularen el 2019 per Internet. Però els <em>Deepfakes</em> també podrien servir per implicar algú en un crim que no ha comès, falsejar notícies o manipular l&#8217;opinió pública durant unes eleccions. La polèmica va inundar les xarxes socials quan Obama va deixar anar que “el president Trump és totalment idiota”. Una afirmació que, en realitat, mai va fer.</p>
+<p>Els GAN, en alguns casos, persegueixen fins inofensius, com rejovenir actors de cinema o fer vídeos còmics, però també poden utilitzar-se per a<a href="/arxiu/2019/11/13/equipo-e-deepfake-desinformacio/"> generar els anomenats <em>Deepfakes</em>,</a> sovint falsificacions malintencionades amb conseqüències preocupants. Artistes com Scarlett Johansson o Katy Perry foren víctimes d&#8217;una sèrie de vídeos pornogràfics falsos que circularen el 2019 per Internet. Però els <em>Deepfakes</em> també podrien servir per implicar algú en un crim que no ha comès, falsejar notícies o manipular l&#8217;opinió pública durant unes eleccions. La polèmica va inundar les xarxes socials quan Obama va deixar anar que “el president Trump és totalment idiota”. Una afirmació que, en realitat, mai va fer.</p>
 
 
 
@@ -267,7 +267,7 @@
 
 
 
-<p>Més enllà de les imatges,<a href="/2019/11/12/openai-allibera-un-generador-intelligent-de-text-que-considerava-massa-perillos/"> els generadors de textos intel·ligents també penetren al mercat</a>. El nivell de sofisticació d&#8217;alguns sistemes és tan gran que <a rel="noreferrer noopener" aria-label=" (opens in a new tab)" href="https://www.digitaltrends.com/cool-tech/japanese-ai-writes-novel-passes-first-round-nationanl-literary-prize/" target="_blank">ja hi ha hagut polèmica per l’ús d’IA en la redacció d’un text presentat a un concurs de literatura</a>. Durant la propera dècada, el futur del periodisme o la redacció de continguts -sobretot les branques menys creatives- es desdibuixa i planteja encara més dubtes.</p>
+<p>Més enllà de les imatges,<a href="/arxiu/2019/11/12/openai-allibera-un-generador-intelligent-de-text-que-considerava-massa-perillos/"> els generadors de textos intel·ligents també penetren al mercat</a>. El nivell de sofisticació d&#8217;alguns sistemes és tan gran que <a rel="noreferrer noopener" aria-label=" (opens in a new tab)" href="https://www.digitaltrends.com/cool-tech/japanese-ai-writes-novel-passes-first-round-nationanl-literary-prize/" target="_blank">ja hi ha hagut polèmica per l’ús d’IA en la redacció d’un text presentat a un concurs de literatura</a>. Durant la propera dècada, el futur del periodisme o la redacció de continguts -sobretot les branques menys creatives- es desdibuixa i planteja encara més dubtes.</p>
 
 
 
@@ -303,7 +303,7 @@
 
 
 
-<p>De moment, però, els sistemes l&#8217;IA no són perfectes i poden cometre errors. Greus. Si un ordinador s&#8217;entrena amb un conjunt de dades suficient i fiable, els resultats poden ser de gran ajuda. Però, en canvi, si s&#8217;alimenta amb informació deficient i esbiaixada, o el sistema no es programa adequadament, els resultats poden conduir a l&#8217;equívoc o, en el pitjor dels casos, a la discriminació i a la desigualtat. Algunes investigacions han destapat que certs sistemes per predir la reincidència dels presos<a href="/2019/11/11/algoritmes-esbiaixats-maquines-que-no-fan-justicia/"> tendien a assignar riscos molt més elevats a les persones de pell fosca que a les de pell blanca</a>. Quin és el problema? Si les dades que alimenten un algoritme contenen una representació esbiaixada de la realitat, les prediccions de l’algoritme predictiu reproduiran el mateix biaix.</p>
+<p>De moment, però, els sistemes l&#8217;IA no són perfectes i poden cometre errors. Greus. Si un ordinador s&#8217;entrena amb un conjunt de dades suficient i fiable, els resultats poden ser de gran ajuda. Però, en canvi, si s&#8217;alimenta amb informació deficient i esbiaixada, o el sistema no es programa adequadament, els resultats poden conduir a l&#8217;equívoc o, en el pitjor dels casos, a la discriminació i a la desigualtat. Algunes investigacions han destapat que certs sistemes per predir la reincidència dels presos<a href="/arxiu/2019/11/11/algoritmes-esbiaixats-maquines-que-no-fan-justicia/"> tendien a assignar riscos molt més elevats a les persones de pell fosca que a les de pell blanca</a>. Quin és el problema? Si les dades que alimenten un algoritme contenen una representació esbiaixada de la realitat, les prediccions de l’algoritme predictiu reproduiran el mateix biaix.</p>
 
 
 
@@ -318,15 +318,15 @@
 <p>El problema de la caixa negra és més perillós en l&#8217;àmbit de la Defensa, per exemple. Per això, correspon a les administracions públiques buscar assessorament expert independent i ser transparents en les seves polítiques i la presa de decisions, de manera que les comunitats puguin tenir confiança en què la tecnologia no oferirà resultats esbiaixiats o vulnerarà la sobirania dels professionals de carn i ossos.</p>
 ]]></content:encoded>
 					
-					<wfw:commentRss>/2020/01/03/intelligencia-artificial-els-dilemes-etics-del-2020/feed/</wfw:commentRss>
+					<wfw:commentRss>https://latecnologa.github.io/arxiu/2020/01/03/intelligencia-artificial-els-dilemes-etics-del-2020/feed/index.xml</wfw:commentRss>
 			<slash:comments>4</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">568</post-id>	</item>
 		<item>
 		<title>Immersos en la censura digital</title>
-		<link>/2019/11/30/radiografia-censura-digital-catalunya/</link>
-					<comments>/2019/11/30/radiografia-censura-digital-catalunya/#respond</comments>
+		<link>https://latecnologa.github.io/arxiu/2019/11/30/radiografia-censura-digital-catalunya/</link>
+					<comments>https://latecnologa.github.io/arxiu/2019/11/30/radiografia-censura-digital-catalunya/#respond</comments>
 		
 		<dc:creator><![CDATA[Carles Sala i Anna Schnabel]]></dc:creator>
 		<pubDate>Sat, 30 Nov 2019 21:15:14 +0000</pubDate>
@@ -360,7 +360,7 @@
 
 
 
-<p><a rel="noreferrer noopener" aria-label=" (s'obre en una nova pestanya)" href="https://freedomhouse.org/report/freedom-world/freedom-world-2019/democracy-in-retreat" target="_blank">Un estudi de la Freedom House</a> alerta que governs de tot el món han concentrat dràsticament els esforços per <a href="/2019/10/14/enxampa-les-fake-news/">manipular els mitjans de comunicació durant el 2018</a>. I al mateix temps creixen, segons l’ONG, noves fórmules de censura: el control estatal de la connectivitat mòbil, la <a href="/2019/10/23/camuflatge-digital-hong-kong/">limitació de vídeos de reproducció instantània o ‘en streaming</a>’, ciberatacs contra opositors i defensors dels drets, noves restriccions de les Xarxes Privades Virtuals (VPN), així com, directament, represàlies i detencions de crítics, activistes i periodistes. Cadascuna és més distòpica que l’anterior i, malauradament, no ens queden tan lluny. Quins mecanismes de censura digital s’han fet servir, a Catalunya i l’Estat espanyol? Quins altres mecanismes de bloqueig en línia existeixen i on s&#8217;han produït? </p>
+<p><a rel="noreferrer noopener" aria-label=" (s'obre en una nova pestanya)" href="https://freedomhouse.org/report/freedom-world/freedom-world-2019/democracy-in-retreat" target="_blank">Un estudi de la Freedom House</a> alerta que governs de tot el món han concentrat dràsticament els esforços per <a href="/arxiu/2019/10/14/enxampa-les-fake-news/">manipular els mitjans de comunicació durant el 2018</a>. I al mateix temps creixen, segons l’ONG, noves fórmules de censura: el control estatal de la connectivitat mòbil, la <a href="/arxiu/2019/10/23/camuflatge-digital-hong-kong/">limitació de vídeos de reproducció instantània o ‘en streaming</a>’, ciberatacs contra opositors i defensors dels drets, noves restriccions de les Xarxes Privades Virtuals (VPN), així com, directament, represàlies i detencions de crítics, activistes i periodistes. Cadascuna és més distòpica que l’anterior i, malauradament, no ens queden tan lluny. Quins mecanismes de censura digital s’han fet servir, a Catalunya i l’Estat espanyol? Quins altres mecanismes de bloqueig en línia existeixen i on s&#8217;han produït? </p>
 
 
 
@@ -404,7 +404,7 @@
 
 
 
-<p>El 18 d’octubre, el domini tsunamidemocratic.cat era bloquejat “gràcies a la col·laboració de les grans teleoperadores”, segons explicava el Tsunami en un comunicat. Alhora, recomanava descarregar la seva singular aplicació, <a href="/2019/10/22/tecnologia-transforma-activisme/">concebuda per esquivar la censura</a>, i animava a utilitzar una VPN. Però el servei més útil pel Tsunami ha estat sens subte Telegram, l’aplicació russa que el president Vladimir Putin va bloquejar perquè el seu director es va negar a col·laborar amb els serveis secrets. Des de Telegram, s’ha continuat permetent l’accés a l’app, que des d’aquesta setmana <a href="https://www.producthunt.com/posts/tsunami-democratic-app" target="_blank" rel="noreferrer noopener" aria-label=" (s'obre en una nova pestanya)">també és a la principal llista de noves aplicacions i serveis tecnològics, Product Hunt:</a> un nou revés a la censura.&nbsp;</p>
+<p>El 18 d’octubre, el domini tsunamidemocratic.cat era bloquejat “gràcies a la col·laboració de les grans teleoperadores”, segons explicava el Tsunami en un comunicat. Alhora, recomanava descarregar la seva singular aplicació, <a href="/arxiu/2019/10/22/tecnologia-transforma-activisme/">concebuda per esquivar la censura</a>, i animava a utilitzar una VPN. Però el servei més útil pel Tsunami ha estat sens subte Telegram, l’aplicació russa que el president Vladimir Putin va bloquejar perquè el seu director es va negar a col·laborar amb els serveis secrets. Des de Telegram, s’ha continuat permetent l’accés a l’app, que des d’aquesta setmana <a href="https://www.producthunt.com/posts/tsunami-democratic-app" target="_blank" rel="noreferrer noopener" aria-label=" (s'obre en una nova pestanya)">també és a la principal llista de noves aplicacions i serveis tecnològics, Product Hunt:</a> un nou revés a la censura.&nbsp;</p>
 
 
 
@@ -466,18 +466,18 @@
 
 
 
-<ul><li><strong>Catàlegs d’aplicacions</strong>: Alguns dels proveïdors que bloquegen els seus continguts són els catàlegs d’aplicacions com Google Play Store o Apple Store. Quan això passa, determinades aplicacions deixen d’estar-hi disponibles per descarregar. Recentment es van observar casos d’aquests quan <a rel="noreferrer noopener" aria-label=" (s'obre en una nova pestanya)" href="https://www.eldiario.es/internacional/Apple-manifestantes-Hong-Kong-Policia_0_951205117.html" target="_blank">Apple va eliminar una aplicació amb què els manifestants de Hong Kong</a> coneixien l’ubicació de la Policia, o quan, fa tres setmanes, Quarz, portal de notícies amb sis anys de vida, desapareixia de l&#8217;App Store xinesa per la seva cobertura contínua sobre les protestes. Per altre cantó, l’app del Tsunami Democràtic no va arribar ni a donar-se d’alta al Play Store perquè s’assumia que Google la podia bloquejar.<br></li><li><strong>Xarxes Socials</strong>: Una altra de les més habituals és la censura en Xarxes Socials. A vegades, les xarxes com Twitter, Instagram o Facebook retiren continguts penjats per usuaris sota l’argument de que són inapropiats. En d’altres, els comptes dels usuaris poden arribar a ser suspesos de manera temporal o definitiva. Alguns cops, fins i tot, les Xarxes Socials ofereixen la possibilitat que els propis usuaris apliquin la censura a base de denunciar massivament i de manera sincronitzada a determinats perfils per violacions de les condicions d’ús. Per exemple, aquesta mateixa setmana, la plataforma Tiktok va haver de disculpar-se per haver bloquejat el compte d’una adolescent que <a href="/2019/11/27/el-video-duna-jove-que-alerta-sobre-els-camps-de-concentracio-de-la-xina-i-esquiva-per-ara-la-censura/">denunciava la repressió dels uigurs als seus vídeotutorials de maquillatge</a>.</li></ul>
+<ul><li><strong>Catàlegs d’aplicacions</strong>: Alguns dels proveïdors que bloquegen els seus continguts són els catàlegs d’aplicacions com Google Play Store o Apple Store. Quan això passa, determinades aplicacions deixen d’estar-hi disponibles per descarregar. Recentment es van observar casos d’aquests quan <a rel="noreferrer noopener" aria-label=" (s'obre en una nova pestanya)" href="https://www.eldiario.es/internacional/Apple-manifestantes-Hong-Kong-Policia_0_951205117.html" target="_blank">Apple va eliminar una aplicació amb què els manifestants de Hong Kong</a> coneixien l’ubicació de la Policia, o quan, fa tres setmanes, Quarz, portal de notícies amb sis anys de vida, desapareixia de l&#8217;App Store xinesa per la seva cobertura contínua sobre les protestes. Per altre cantó, l’app del Tsunami Democràtic no va arribar ni a donar-se d’alta al Play Store perquè s’assumia que Google la podia bloquejar.<br></li><li><strong>Xarxes Socials</strong>: Una altra de les més habituals és la censura en Xarxes Socials. A vegades, les xarxes com Twitter, Instagram o Facebook retiren continguts penjats per usuaris sota l’argument de que són inapropiats. En d’altres, els comptes dels usuaris poden arribar a ser suspesos de manera temporal o definitiva. Alguns cops, fins i tot, les Xarxes Socials ofereixen la possibilitat que els propis usuaris apliquin la censura a base de denunciar massivament i de manera sincronitzada a determinats perfils per violacions de les condicions d’ús. Per exemple, aquesta mateixa setmana, la plataforma Tiktok va haver de disculpar-se per haver bloquejat el compte d’una adolescent que <a href="/arxiu/2019/11/27/el-video-duna-jove-que-alerta-sobre-els-camps-de-concentracio-de-la-xina-i-esquiva-per-ara-la-censura/">denunciava la repressió dels uigurs als seus vídeotutorials de maquillatge</a>.</li></ul>
 ]]></content:encoded>
 					
-					<wfw:commentRss>/2019/11/30/radiografia-censura-digital-catalunya/feed/</wfw:commentRss>
+					<wfw:commentRss>https://latecnologa.github.io/arxiu/2019/11/30/radiografia-censura-digital-catalunya/feed/index.xml</wfw:commentRss>
 			<slash:comments>0</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">450</post-id>	</item>
 		<item>
 		<title>Algoritmes esbiaixats: màquines que no fan justícia</title>
-		<link>/2019/11/11/algoritmes-esbiaixats-maquines-que-no-fan-justicia/</link>
-					<comments>/2019/11/11/algoritmes-esbiaixats-maquines-que-no-fan-justicia/#respond</comments>
+		<link>https://latecnologa.github.io/arxiu/2019/11/11/algoritmes-esbiaixats-maquines-que-no-fan-justicia/</link>
+					<comments>https://latecnologa.github.io/arxiu/2019/11/11/algoritmes-esbiaixats-maquines-que-no-fan-justicia/#respond</comments>
 		
 		<dc:creator><![CDATA[Carles Sala i Anna Schnabel]]></dc:creator>
 		<pubDate>Mon, 11 Nov 2019 12:22:37 +0000</pubDate>
@@ -578,7 +578,7 @@
 <p class="has-small-font-size">*COMPAS és l&#8217;acrònim de Correctional Offender Management Profiling for Alternative Sanctions, que en català es tradueix com a Perfilat per la Gestió Correctiva d&#8217;Infractors per Sancions Alternatives.<br></p>
 ]]></content:encoded>
 					
-					<wfw:commentRss>/2019/11/11/algoritmes-esbiaixats-maquines-que-no-fan-justicia/feed/</wfw:commentRss>
+					<wfw:commentRss>https://latecnologa.github.io/arxiu/2019/11/11/algoritmes-esbiaixats-maquines-que-no-fan-justicia/feed/index.xml</wfw:commentRss>
 			<slash:comments>0</slash:comments>
 		
 		

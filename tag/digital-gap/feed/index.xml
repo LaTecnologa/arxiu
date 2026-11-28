@@ -12,8 +12,8 @@
 
 <channel>
 	<title>Digital Gap &#8211; La Tecnòloga</title>
-	<atom:link href="/tag/digital-gap/feed/" rel="self" type="application/rss+xml" />
-	<link>/</link>
+	<atom:link href="/arxiu/tag/digital-gap/feed/index.xml" rel="self" type="application/rss+xml" />
+	<link>https://latecnologa.github.io/arxiu/</link>
 	<description>La revista tecnològica digital en català</description>
 	<lastBuildDate>Sat, 27 Nov 2021 21:24:05 +0000</lastBuildDate>
 	<language>ca</language>
@@ -24,15 +24,15 @@
 	<generator>https://wordpress.org/?v=5.8.2</generator>
 
 <image>
-	<url>/wp-content/uploads/2019/10/icona_64_fons_trans.png</url>
+	<url>https://latecnologa.github.io/arxiu/wp-content/uploads/2019/10/icona_64_fons_trans.png</url>
 	<title>Digital Gap &#8211; La Tecnòloga</title>
-	<link>/</link>
+	<link>https://latecnologa.github.io/arxiu/</link>
 	<width>32</width>
 	<height>32</height>
 </image> 
 <site xmlns="com-wordpress:feed-additions:1">177489427</site>	<item>
 		<title>Alumnes sense ordinador i ordinadors en desús: recollida solidària contra la bretxa digital</title>
-		<link>/2020/05/14/alumnes-sense-ordinador-i-ordinadors-en-desus-recollida-solidaria-contra-la-bretxa-digital/</link>
+		<link>https://latecnologa.github.io/arxiu/2020/05/14/alumnes-sense-ordinador-i-ordinadors-en-desus-recollida-solidaria-contra-la-bretxa-digital/</link>
 		
 		<dc:creator><![CDATA[Anna Schnabel]]></dc:creator>
 		<pubDate>Thu, 14 May 2020 15:34:26 +0000</pubDate>
@@ -48,7 +48,7 @@
 
 
 
-<p>Internet no és una utopia amb possibilitats il·limitades, tal com es pensava als anys 90. No és un espai lliure de vigilància, on es pot expressar qualsevol opinió, com va demostrar <a href="/2019/11/16/edward-snowden-project-tor/">Edward Snowden</a>. Més aviat sembla un lloc ple de gent enfadada i obsessionada amb la seva pròpia representació, d&#8217;acord amb la periodista <a rel="noreferrer noopener" href="http://lab.cccb.org/ca/el-jo-a-internet/" target="_blank">Jia Tolentino, que al llibre <em>Falso Espejo</em></a> descriu Internet com un &#8220;infern elèctric, febril i invivible&#8221;. </p>
+<p>Internet no és una utopia amb possibilitats il·limitades, tal com es pensava als anys 90. No és un espai lliure de vigilància, on es pot expressar qualsevol opinió, com va demostrar <a href="/arxiu/2019/11/16/edward-snowden-project-tor/">Edward Snowden</a>. Més aviat sembla un lloc ple de gent enfadada i obsessionada amb la seva pròpia representació, d&#8217;acord amb la periodista <a rel="noreferrer noopener" href="http://lab.cccb.org/ca/el-jo-a-internet/" target="_blank">Jia Tolentino, que al llibre <em>Falso Espejo</em></a> descriu Internet com un &#8220;infern elèctric, febril i invivible&#8221;. </p>
 
 
 
@@ -90,7 +90,7 @@
 
 
 
-<div class="wp-block-image"><figure class="aligncenter size-large"><img loading="lazy" width="410" height="1024" src="https://nova.tecnologa.cat/wp-content/uploads/2020/05/Infographic.cat_-410x1024.png" alt="" class="wp-image-1167" srcset="/wp-content/uploads/2020/05/Infographic.cat_-410x1024.png 410w, /wp-content/uploads/2020/05/Infographic.cat_-120x300.png 120w, /wp-content/uploads/2020/05/Infographic.cat_-768x1920.png 768w, /wp-content/uploads/2020/05/Infographic.cat_.png 800w" sizes="(max-width: 410px) 100vw, 410px" /><figcaption>Infografia de la Fundació Privada Viarany.</figcaption></figure></div>
+<div class="wp-block-image"><figure class="aligncenter size-large"><img loading="lazy" width="410" height="1024" src="https://nova.tecnologa.cat/wp-content/uploads/2020/05/Infographic.cat_-410x1024.png" alt="" class="wp-image-1167" srcset="/arxiu/wp-content/uploads/2020/05/Infographic.cat_-410x1024.png 410w, /arxiu/wp-content/uploads/2020/05/Infographic.cat_-120x300.png 120w, /arxiu/wp-content/uploads/2020/05/Infographic.cat_-768x1920.png 768w, /arxiu/wp-content/uploads/2020/05/Infographic.cat_.png 800w" sizes="(max-width: 410px) 100vw, 410px" /><figcaption>Infografia de la Fundació Privada Viarany.</figcaption></figure></div>
 
 
 

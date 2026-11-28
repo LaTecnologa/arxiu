@@ -12,8 +12,8 @@
 
 <channel>
 	<title>Dejad que las máquinas vengan a mí &#8211; La Tecnòloga</title>
-	<atom:link href="/tag/dejad-que-las-maquinas-vengan-a-mi/feed/" rel="self" type="application/rss+xml" />
-	<link>/</link>
+	<atom:link href="/arxiu/tag/dejad-que-las-maquinas-vengan-a-mi/feed/index.xml" rel="self" type="application/rss+xml" />
+	<link>https://latecnologa.github.io/arxiu/</link>
 	<description>La revista tecnològica digital en català</description>
 	<lastBuildDate>Sat, 27 Nov 2021 21:24:05 +0000</lastBuildDate>
 	<language>ca</language>
@@ -24,16 +24,16 @@
 	<generator>https://wordpress.org/?v=5.8.2</generator>
 
 <image>
-	<url>/wp-content/uploads/2019/10/icona_64_fons_trans.png</url>
+	<url>https://latecnologa.github.io/arxiu/wp-content/uploads/2019/10/icona_64_fons_trans.png</url>
 	<title>Dejad que las máquinas vengan a mí &#8211; La Tecnòloga</title>
-	<link>/</link>
+	<link>https://latecnologa.github.io/arxiu/</link>
 	<width>32</width>
 	<height>32</height>
 </image> 
 <site xmlns="com-wordpress:feed-additions:1">177489427</site>	<item>
 		<title>Una antropologia del futur</title>
-		<link>/2020/05/23/una-antropologia-del-futur/</link>
-					<comments>/2020/05/23/una-antropologia-del-futur/#comments</comments>
+		<link>https://latecnologa.github.io/arxiu/2020/05/23/una-antropologia-del-futur/</link>
+					<comments>https://latecnologa.github.io/arxiu/2020/05/23/una-antropologia-del-futur/#comments</comments>
 		
 		<dc:creator><![CDATA[La Tecnòloga]]></dc:creator>
 		<pubDate>Fri, 22 May 2020 22:53:13 +0000</pubDate>
@@ -45,7 +45,7 @@
 
 					<description><![CDATA[A Dejad que las máquinas vengan a mí, de l'Editorial Enclave, el filòsof Luis Montero es capbussa en l'imaginari simbòlic de la ciència ficció per intentar respondre què és l'ésser humà un cop les màquines ja han penetrat en tots els àmbits de la nostra existència. I per a fer-ho, se serveix del nucli dur de la Filosofia com Descartes, Leibniz, Kant, Hegel o Nietzsche. ]]></description>
 										<content:encoded><![CDATA[
-<p><strong>A <em>Dejad que las máquinas vengan a mí</em>, de l&#8217;Editorial Enclave, el filòsof Luis Montero, <a rel="noreferrer noopener" href="/2020/04/28/luis-montero-maquines-logica-occidental-masculina-domini/" target="_blank">a qui recentment hem entrevistat</a>, es capbussa en la ciència ficció per intentar respondre què és l&#8217;ésser humà un cop les màquines ja han ancorat a tots els racons de la nostra existència. I, pel camí, se serveix del nucli dur de la Filosofia com Descartes, Leibniz, Kant, Hegel o Nietzsche. </strong></p>
+<p><strong>A <em>Dejad que las máquinas vengan a mí</em>, de l&#8217;Editorial Enclave, el filòsof Luis Montero, <a rel="noreferrer noopener" href="/arxiu/2020/04/28/luis-montero-maquines-logica-occidental-masculina-domini/" target="_blank">a qui recentment hem entrevistat</a>, es capbussa en la ciència ficció per intentar respondre què és l&#8217;ésser humà un cop les màquines ja han ancorat a tots els racons de la nostra existència. I, pel camí, se serveix del nucli dur de la Filosofia com Descartes, Leibniz, Kant, Hegel o Nietzsche. </strong></p>
 
 
 
@@ -53,7 +53,7 @@
 
 
 
-<p class="has-text-align-center">En <a rel="noreferrer noopener" href="/una-antropologia-del-futuro/" target="_blank">AQUEST ENLLAÇ</a> el trobareu en castellà, versió original.</p>
+<p class="has-text-align-center">En <a rel="noreferrer noopener" href="/arxiu/una-antropologia-del-futuro/" target="_blank">AQUEST ENLLAÇ</a> el trobareu en castellà, versió original.</p>
 
 
 
@@ -128,15 +128,15 @@
 <p style="font-size:14px">Nota: La traducció és nostra.</p>
 ]]></content:encoded>
 					
-					<wfw:commentRss>/2020/05/23/una-antropologia-del-futur/feed/</wfw:commentRss>
+					<wfw:commentRss>https://latecnologa.github.io/arxiu/2020/05/23/una-antropologia-del-futur/feed/index.xml</wfw:commentRss>
 			<slash:comments>1</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">1250</post-id>	</item>
 		<item>
 		<title>Luis Montero: &#8220;Les màquines reflecteixen la nostra lògica occidental, masculina i de domini del món&#8221;</title>
-		<link>/2020/04/28/luis-montero-maquines-logica-occidental-masculina-domini/</link>
-					<comments>/2020/04/28/luis-montero-maquines-logica-occidental-masculina-domini/#comments</comments>
+		<link>https://latecnologa.github.io/arxiu/2020/04/28/luis-montero-maquines-logica-occidental-masculina-domini/</link>
+					<comments>https://latecnologa.github.io/arxiu/2020/04/28/luis-montero-maquines-logica-occidental-masculina-domini/#comments</comments>
 		
 		<dc:creator><![CDATA[Anna Schnabel]]></dc:creator>
 		<pubDate>Tue, 28 Apr 2020 15:43:13 +0000</pubDate>
@@ -251,14 +251,14 @@
 <p>Llavors, com fer que aquest marc ètic no quedi en pur blanqueig? Cal posar límits a les nostres accions, perquè potser els nostres guanys no compensen el mal que fem. És un pensament una mica&nbsp;antiutilitarista. La idea que el benefici de les majories val més que el perjudici de les minories és mentida. Si el benefici es crea matant a algú, mai podrà compensar-se el mal. Per això, com ha passat amb la pandèmia, la clau és prendre consciència que som amenaça.</p>
 ]]></content:encoded>
 					
-					<wfw:commentRss>/2020/04/28/luis-montero-maquines-logica-occidental-masculina-domini/feed/</wfw:commentRss>
+					<wfw:commentRss>https://latecnologa.github.io/arxiu/2020/04/28/luis-montero-maquines-logica-occidental-masculina-domini/feed/index.xml</wfw:commentRss>
 			<slash:comments>2</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">1011</post-id>	</item>
 		<item>
 		<title>Luis Montero: “Las máquinas reflejan nuestra lógica occidental, masculina y de dominio del mundo”</title>
-		<link>/2020/04/28/luis-montero-maquinas-logica-occidental-masculina-dominio/</link>
+		<link>https://latecnologa.github.io/arxiu/2020/04/28/luis-montero-maquinas-logica-occidental-masculina-dominio/</link>
 		
 		<dc:creator><![CDATA[Anna Schnabel]]></dc:creator>
 		<pubDate>Tue, 28 Apr 2020 14:55:00 +0000</pubDate>

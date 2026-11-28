@@ -12,8 +12,8 @@
 
 <channel>
 	<title>Tsunami Democràtic &#8211; La Tecnòloga</title>
-	<atom:link href="/tag/tsunami-democratic/feed/" rel="self" type="application/rss+xml" />
-	<link>/</link>
+	<atom:link href="/arxiu/tag/tsunami-democratic/feed/index.xml" rel="self" type="application/rss+xml" />
+	<link>https://latecnologa.github.io/arxiu/</link>
 	<description>La revista tecnològica digital en català</description>
 	<lastBuildDate>Fri, 08 May 2020 16:39:56 +0000</lastBuildDate>
 	<language>ca</language>
@@ -24,16 +24,16 @@
 	<generator>https://wordpress.org/?v=5.8.2</generator>
 
 <image>
-	<url>/wp-content/uploads/2019/10/icona_64_fons_trans.png</url>
+	<url>https://latecnologa.github.io/arxiu/wp-content/uploads/2019/10/icona_64_fons_trans.png</url>
 	<title>Tsunami Democràtic &#8211; La Tecnòloga</title>
-	<link>/</link>
+	<link>https://latecnologa.github.io/arxiu/</link>
 	<width>32</width>
 	<height>32</height>
 </image> 
 <site xmlns="com-wordpress:feed-additions:1">177489427</site>	<item>
 		<title>Immersos en la censura digital</title>
-		<link>/2019/11/30/radiografia-censura-digital-catalunya/</link>
-					<comments>/2019/11/30/radiografia-censura-digital-catalunya/#respond</comments>
+		<link>https://latecnologa.github.io/arxiu/2019/11/30/radiografia-censura-digital-catalunya/</link>
+					<comments>https://latecnologa.github.io/arxiu/2019/11/30/radiografia-censura-digital-catalunya/#respond</comments>
 		
 		<dc:creator><![CDATA[Carles Sala i Anna Schnabel]]></dc:creator>
 		<pubDate>Sat, 30 Nov 2019 21:15:14 +0000</pubDate>
@@ -67,7 +67,7 @@
 
 
 
-<p><a rel="noreferrer noopener" aria-label=" (s'obre en una nova pestanya)" href="https://freedomhouse.org/report/freedom-world/freedom-world-2019/democracy-in-retreat" target="_blank">Un estudi de la Freedom House</a> alerta que governs de tot el món han concentrat dràsticament els esforços per <a href="/2019/10/14/enxampa-les-fake-news/">manipular els mitjans de comunicació durant el 2018</a>. I al mateix temps creixen, segons l’ONG, noves fórmules de censura: el control estatal de la connectivitat mòbil, la <a href="/2019/10/23/camuflatge-digital-hong-kong/">limitació de vídeos de reproducció instantània o ‘en streaming</a>’, ciberatacs contra opositors i defensors dels drets, noves restriccions de les Xarxes Privades Virtuals (VPN), així com, directament, represàlies i detencions de crítics, activistes i periodistes. Cadascuna és més distòpica que l’anterior i, malauradament, no ens queden tan lluny. Quins mecanismes de censura digital s’han fet servir, a Catalunya i l’Estat espanyol? Quins altres mecanismes de bloqueig en línia existeixen i on s&#8217;han produït? </p>
+<p><a rel="noreferrer noopener" aria-label=" (s'obre en una nova pestanya)" href="https://freedomhouse.org/report/freedom-world/freedom-world-2019/democracy-in-retreat" target="_blank">Un estudi de la Freedom House</a> alerta que governs de tot el món han concentrat dràsticament els esforços per <a href="/arxiu/2019/10/14/enxampa-les-fake-news/">manipular els mitjans de comunicació durant el 2018</a>. I al mateix temps creixen, segons l’ONG, noves fórmules de censura: el control estatal de la connectivitat mòbil, la <a href="/arxiu/2019/10/23/camuflatge-digital-hong-kong/">limitació de vídeos de reproducció instantània o ‘en streaming</a>’, ciberatacs contra opositors i defensors dels drets, noves restriccions de les Xarxes Privades Virtuals (VPN), així com, directament, represàlies i detencions de crítics, activistes i periodistes. Cadascuna és més distòpica que l’anterior i, malauradament, no ens queden tan lluny. Quins mecanismes de censura digital s’han fet servir, a Catalunya i l’Estat espanyol? Quins altres mecanismes de bloqueig en línia existeixen i on s&#8217;han produït? </p>
 
 
 
@@ -111,7 +111,7 @@
 
 
 
-<p>El 18 d’octubre, el domini tsunamidemocratic.cat era bloquejat “gràcies a la col·laboració de les grans teleoperadores”, segons explicava el Tsunami en un comunicat. Alhora, recomanava descarregar la seva singular aplicació, <a href="/2019/10/22/tecnologia-transforma-activisme/">concebuda per esquivar la censura</a>, i animava a utilitzar una VPN. Però el servei més útil pel Tsunami ha estat sens subte Telegram, l’aplicació russa que el president Vladimir Putin va bloquejar perquè el seu director es va negar a col·laborar amb els serveis secrets. Des de Telegram, s’ha continuat permetent l’accés a l’app, que des d’aquesta setmana <a href="https://www.producthunt.com/posts/tsunami-democratic-app" target="_blank" rel="noreferrer noopener" aria-label=" (s'obre en una nova pestanya)">també és a la principal llista de noves aplicacions i serveis tecnològics, Product Hunt:</a> un nou revés a la censura.&nbsp;</p>
+<p>El 18 d’octubre, el domini tsunamidemocratic.cat era bloquejat “gràcies a la col·laboració de les grans teleoperadores”, segons explicava el Tsunami en un comunicat. Alhora, recomanava descarregar la seva singular aplicació, <a href="/arxiu/2019/10/22/tecnologia-transforma-activisme/">concebuda per esquivar la censura</a>, i animava a utilitzar una VPN. Però el servei més útil pel Tsunami ha estat sens subte Telegram, l’aplicació russa que el president Vladimir Putin va bloquejar perquè el seu director es va negar a col·laborar amb els serveis secrets. Des de Telegram, s’ha continuat permetent l’accés a l’app, que des d’aquesta setmana <a href="https://www.producthunt.com/posts/tsunami-democratic-app" target="_blank" rel="noreferrer noopener" aria-label=" (s'obre en una nova pestanya)">també és a la principal llista de noves aplicacions i serveis tecnològics, Product Hunt:</a> un nou revés a la censura.&nbsp;</p>
 
 
 
@@ -173,18 +173,18 @@
 
 
 
-<ul><li><strong>Catàlegs d’aplicacions</strong>: Alguns dels proveïdors que bloquegen els seus continguts són els catàlegs d’aplicacions com Google Play Store o Apple Store. Quan això passa, determinades aplicacions deixen d’estar-hi disponibles per descarregar. Recentment es van observar casos d’aquests quan <a rel="noreferrer noopener" aria-label=" (s'obre en una nova pestanya)" href="https://www.eldiario.es/internacional/Apple-manifestantes-Hong-Kong-Policia_0_951205117.html" target="_blank">Apple va eliminar una aplicació amb què els manifestants de Hong Kong</a> coneixien l’ubicació de la Policia, o quan, fa tres setmanes, Quarz, portal de notícies amb sis anys de vida, desapareixia de l&#8217;App Store xinesa per la seva cobertura contínua sobre les protestes. Per altre cantó, l’app del Tsunami Democràtic no va arribar ni a donar-se d’alta al Play Store perquè s’assumia que Google la podia bloquejar.<br></li><li><strong>Xarxes Socials</strong>: Una altra de les més habituals és la censura en Xarxes Socials. A vegades, les xarxes com Twitter, Instagram o Facebook retiren continguts penjats per usuaris sota l’argument de que són inapropiats. En d’altres, els comptes dels usuaris poden arribar a ser suspesos de manera temporal o definitiva. Alguns cops, fins i tot, les Xarxes Socials ofereixen la possibilitat que els propis usuaris apliquin la censura a base de denunciar massivament i de manera sincronitzada a determinats perfils per violacions de les condicions d’ús. Per exemple, aquesta mateixa setmana, la plataforma Tiktok va haver de disculpar-se per haver bloquejat el compte d’una adolescent que <a href="/2019/11/27/el-video-duna-jove-que-alerta-sobre-els-camps-de-concentracio-de-la-xina-i-esquiva-per-ara-la-censura/">denunciava la repressió dels uigurs als seus vídeotutorials de maquillatge</a>.</li></ul>
+<ul><li><strong>Catàlegs d’aplicacions</strong>: Alguns dels proveïdors que bloquegen els seus continguts són els catàlegs d’aplicacions com Google Play Store o Apple Store. Quan això passa, determinades aplicacions deixen d’estar-hi disponibles per descarregar. Recentment es van observar casos d’aquests quan <a rel="noreferrer noopener" aria-label=" (s'obre en una nova pestanya)" href="https://www.eldiario.es/internacional/Apple-manifestantes-Hong-Kong-Policia_0_951205117.html" target="_blank">Apple va eliminar una aplicació amb què els manifestants de Hong Kong</a> coneixien l’ubicació de la Policia, o quan, fa tres setmanes, Quarz, portal de notícies amb sis anys de vida, desapareixia de l&#8217;App Store xinesa per la seva cobertura contínua sobre les protestes. Per altre cantó, l’app del Tsunami Democràtic no va arribar ni a donar-se d’alta al Play Store perquè s’assumia que Google la podia bloquejar.<br></li><li><strong>Xarxes Socials</strong>: Una altra de les més habituals és la censura en Xarxes Socials. A vegades, les xarxes com Twitter, Instagram o Facebook retiren continguts penjats per usuaris sota l’argument de que són inapropiats. En d’altres, els comptes dels usuaris poden arribar a ser suspesos de manera temporal o definitiva. Alguns cops, fins i tot, les Xarxes Socials ofereixen la possibilitat que els propis usuaris apliquin la censura a base de denunciar massivament i de manera sincronitzada a determinats perfils per violacions de les condicions d’ús. Per exemple, aquesta mateixa setmana, la plataforma Tiktok va haver de disculpar-se per haver bloquejat el compte d’una adolescent que <a href="/arxiu/2019/11/27/el-video-duna-jove-que-alerta-sobre-els-camps-de-concentracio-de-la-xina-i-esquiva-per-ara-la-censura/">denunciava la repressió dels uigurs als seus vídeotutorials de maquillatge</a>.</li></ul>
 ]]></content:encoded>
 					
-					<wfw:commentRss>/2019/11/30/radiografia-censura-digital-catalunya/feed/</wfw:commentRss>
+					<wfw:commentRss>https://latecnologa.github.io/arxiu/2019/11/30/radiografia-censura-digital-catalunya/feed/index.xml</wfw:commentRss>
 			<slash:comments>0</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">450</post-id>	</item>
 		<item>
 		<title>La tecnologia que pot transformar l&#8217;activisme</title>
-		<link>/2019/10/22/tecnologia-transforma-activisme/</link>
-					<comments>/2019/10/22/tecnologia-transforma-activisme/#respond</comments>
+		<link>https://latecnologa.github.io/arxiu/2019/10/22/tecnologia-transforma-activisme/</link>
+					<comments>https://latecnologa.github.io/arxiu/2019/10/22/tecnologia-transforma-activisme/#respond</comments>
 		
 		<dc:creator><![CDATA[Anna Schnabel]]></dc:creator>
 		<pubDate>Mon, 21 Oct 2019 22:07:49 +0000</pubDate>
@@ -302,7 +302,7 @@ https://twitter.com/imGeheimen/status/1184194150167650304?s=20
 <ul><li><a rel="noreferrer noopener" aria-label="TECH CRUNCH: Catalan separatists have tooled up with a decentralized app for civil disobedience (s'obre en una nova pestanya)" href="https://techcrunch.com/2019/10/17/catalan-separatists-have-tooled-up-with-a-decentralized-app-for-civil-disobedience/" target="_blank">TECH CRUNCH: Catalan separatists have tooled up with a decentralized app for civil disobedience</a>.</li><li><a rel="noreferrer noopener" aria-label="WIRED: Catalonia has created a new kind of online activism. Everyone should pay attention (s'obre en una nova pestanya)" href="https://www.wired.co.uk/article/barcelonia-riots-catalonia-protests-news" target="_blank">WIRED: Catalonia has created a new kind of online activism. Everyone should pay attention</a>.</li><li><a rel="noreferrer noopener" aria-label="XATAKA: Tsunami Democràtic, así es la app de las protestas independentistas: con sistema 'Retroshare' y códigos QR basados en la ubicación (s'obre en una nova pestanya)" style="font-size: 1.125rem;" href="https://www.xataka.com/aplicaciones/tsunami-democratic-asi-app-protestas-independentistas-sistema-retroshare-codigos-qr-basados-ubicacion" target="_blank">XATAKA: Tsunami Democràtic, así es la app de las protestas independentistas: con sistema &#8216;Retroshare&#8217; y códigos QR basados en la ubicación</a><span style="font-size: 1.125rem;">.</span></li><li><a rel="noreferrer noopener" aria-label="REGIÓ 7: Tsunami Democràtic: què és i qui hi ha al darrere? (s'obre en una nova pestanya)" href="https://www.regio7.cat/arreu-catalunya-espanya-mon/2019/10/15/que-es-tsunami-democratic/573839.html" target="_blank">REGIÓ 7: Tsunami Democràtic: què és i qui hi ha al darrere?</a></li><li><a rel="noreferrer noopener" aria-label="CATALUNYA RÀDIO: Genís Roca: &quot;L'elit de Tsunami deuen ser menys de 10 persones. Tecnològicament no els podran trobar&quot; (s'obre en una nova pestanya)" href="https://www.ccma.cat/catradio/alacarta/el-suplement/genis-roca-lelit-de-tsunami-deuen-ser-menys-de-10-persones-tecnologicament-no-els-podran-trobar/audio/1052358/" target="_blank">CATALUNYA RÀDIO: Genís Roca: &#8220;L&#8217;elit de Tsunami deuen ser menys de 10 persones. Tecnològicament no els podran trobar&#8221;</a>.</li><li><a rel="noreferrer noopener" aria-label="VIA EMPRESA: La revolta com a motor d'innovació (s'obre en una nova pestanya)" href="https://www.viaempresa.cat/opinio/genis-roca-revolta-motor-innovacio-tsunami-democratic_2076257_102.html" target="_blank">VIA EMPRESA: La revolta com a motor d&#8217;innovació</a>.</li><li><a rel="noreferrer noopener" href="https://www.eldiario.es/tecnologia/tsunami-tecnologico_0_953655054.html" target="_blank">ELDIARIO.ES: El tsunami también es tecnológico</a>.</li></ul>
 ]]></content:encoded>
 					
-					<wfw:commentRss>/2019/10/22/tecnologia-transforma-activisme/feed/</wfw:commentRss>
+					<wfw:commentRss>https://latecnologa.github.io/arxiu/2019/10/22/tecnologia-transforma-activisme/feed/index.xml</wfw:commentRss>
 			<slash:comments>0</slash:comments>
 		
 		

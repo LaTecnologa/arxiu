@@ -12,8 +12,8 @@
 
 <channel>
 	<title>Blockchain &#8211; La Tecnòloga</title>
-	<atom:link href="/tag/blockchain/feed/" rel="self" type="application/rss+xml" />
-	<link>/</link>
+	<atom:link href="/arxiu/tag/blockchain/feed/index.xml" rel="self" type="application/rss+xml" />
+	<link>https://latecnologa.github.io/arxiu/</link>
 	<description>La revista tecnològica digital en català</description>
 	<lastBuildDate>Fri, 08 May 2020 16:26:42 +0000</lastBuildDate>
 	<language>ca</language>
@@ -24,16 +24,16 @@
 	<generator>https://wordpress.org/?v=5.8.2</generator>
 
 <image>
-	<url>/wp-content/uploads/2019/10/icona_64_fons_trans.png</url>
+	<url>https://latecnologa.github.io/arxiu/wp-content/uploads/2019/10/icona_64_fons_trans.png</url>
 	<title>Blockchain &#8211; La Tecnòloga</title>
-	<link>/</link>
+	<link>https://latecnologa.github.io/arxiu/</link>
 	<width>32</width>
 	<height>32</height>
 </image> 
 <site xmlns="com-wordpress:feed-additions:1">177489427</site>	<item>
 		<title>Blockchain per guardar secrets</title>
-		<link>/2019/12/01/blockchain-tecnologia-secret-empresarial/</link>
-					<comments>/2019/12/01/blockchain-tecnologia-secret-empresarial/#respond</comments>
+		<link>https://latecnologa.github.io/arxiu/2019/12/01/blockchain-tecnologia-secret-empresarial/</link>
+					<comments>https://latecnologa.github.io/arxiu/2019/12/01/blockchain-tecnologia-secret-empresarial/#respond</comments>
 		
 		<dc:creator><![CDATA[Anna Schnabel]]></dc:creator>
 		<pubDate>Sun, 01 Dec 2019 17:37:00 +0000</pubDate>
@@ -105,7 +105,7 @@
 <p>A Espanya encara no es disposa de jurisprudència rellevant. &#8220;Cal tenir en compte que aquesta aplicació del Blockchain és molt nova, i per tant, cal esperar les primeres sentències&#8221;, apunta Arrom que, tanmateix, es mostra convençut que els tribunals de l&#8217;Estat admetran la validesa d&#8217;aquest sistema revolucionari.</p>
 ]]></content:encoded>
 					
-					<wfw:commentRss>/2019/12/01/blockchain-tecnologia-secret-empresarial/feed/</wfw:commentRss>
+					<wfw:commentRss>https://latecnologa.github.io/arxiu/2019/12/01/blockchain-tecnologia-secret-empresarial/feed/index.xml</wfw:commentRss>
 			<slash:comments>0</slash:comments>
 		
 		

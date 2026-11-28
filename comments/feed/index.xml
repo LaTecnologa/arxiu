@@ -11,8 +11,8 @@
 <channel>
 	<title>
 	Comentaris per La Tecnòloga	</title>
-	<atom:link href="/comments/feed/" rel="self" type="application/rss+xml" />
-	<link>/</link>
+	<atom:link href="/arxiu/comments/feed/index.xml" rel="self" type="application/rss+xml" />
+	<link>https://latecnologa.github.io/arxiu/</link>
 	<description>La revista tecnològica digital en català</description>
 	<lastBuildDate>Sat, 27 Nov 2021 21:24:05 +0000</lastBuildDate>
 	<sy:updatePeriod>
@@ -23,7 +23,7 @@
 	<item>
 		<title>
 		Comentari de Document - Butlletí del COBDC a Presenten el primer observatori epidemiològic a Catalunya basat en intel·ligència artificial i dades massives		</title>
-		<link>/2020/07/16/arrenca-el-primer-observatori-epidemiologic-a-catalunya-basat-en-intelligencia-artificial-i-dades-massives/#comment-252</link>
+		<link>https://latecnologa.github.io/arxiu/2020/07/16/arrenca-el-primer-observatori-epidemiologic-a-catalunya-basat-en-intelligencia-artificial-i-dades-massives/#comment-252</link>
 
 		<dc:creator><![CDATA[Document - Butlletí del COBDC]]></dc:creator>
 		<pubDate>Wed, 11 Nov 2020 11:55:31 +0000</pubDate>
@@ -37,7 +37,7 @@
 		<item>
 		<title>
 		Comentari de Teresa López-Pellisa, ensorrant el masclisme des de la cultura digital &#8211; La Tecnòloga a “M’han arribat a dir que sóc massa guapa per ser informàtica”		</title>
-		<link>/2020/02/11/mhan-arribat-a-dir-que-som-massa-guapa-per-ser-informatica/#comment-224</link>
+		<link>https://latecnologa.github.io/arxiu/2020/02/11/mhan-arribat-a-dir-que-som-massa-guapa-per-ser-informatica/#comment-224</link>
 
 		<dc:creator><![CDATA[Teresa López-Pellisa, ensorrant el masclisme des de la cultura digital &#8211; La Tecnòloga]]></dc:creator>
 		<pubDate>Fri, 18 Sep 2020 17:40:14 +0000</pubDate>
@@ -51,7 +51,7 @@
 		<item>
 		<title>
 		Comentari de Com aprenen les màquines? &#8211; La Tecnòloga a “A CoronaWhy s’obren per a les Dades Massives nous horitzons en la recerca mèdica”		</title>
-		<link>/2020/04/01/coronawhy-big-data-nous-horitzons-recerca/#comment-215</link>
+		<link>https://latecnologa.github.io/arxiu/2020/04/01/coronawhy-big-data-nous-horitzons-recerca/#comment-215</link>
 
 		<dc:creator><![CDATA[Com aprenen les màquines? &#8211; La Tecnòloga]]></dc:creator>
 		<pubDate>Tue, 08 Sep 2020 11:36:14 +0000</pubDate>
@@ -65,7 +65,7 @@
 		<item>
 		<title>
 		Comentari de Com aprenen les màquines? &#8211; La Tecnòloga a Intel·ligència Artificial: dilemes ètics del 2020		</title>
-		<link>/2020/01/03/intelligencia-artificial-els-dilemes-etics-del-2020/#comment-214</link>
+		<link>https://latecnologa.github.io/arxiu/2020/01/03/intelligencia-artificial-els-dilemes-etics-del-2020/#comment-214</link>
 
 		<dc:creator><![CDATA[Com aprenen les màquines? &#8211; La Tecnòloga]]></dc:creator>
 		<pubDate>Tue, 08 Sep 2020 11:34:21 +0000</pubDate>
@@ -79,7 +79,7 @@
 		<item>
 		<title>
 		Comentari de Com aprenen les màquines? &#8211; La Tecnòloga a Reconeixement facial: una tecnologia que avança malgrat els emperons		</title>
-		<link>/2019/12/13/una-tecnologia-que-avanca-malgrat-els-emperons/#comment-213</link>
+		<link>https://latecnologa.github.io/arxiu/2019/12/13/una-tecnologia-que-avanca-malgrat-els-emperons/#comment-213</link>
 
 		<dc:creator><![CDATA[Com aprenen les màquines? &#8211; La Tecnòloga]]></dc:creator>
 		<pubDate>Tue, 08 Sep 2020 11:31:21 +0000</pubDate>
@@ -93,7 +93,7 @@
 		<item>
 		<title>
 		Comentari de Art i robots &#8211; La Tecnòloga a Intel·ligència Artificial: dilemes ètics del 2020		</title>
-		<link>/2020/01/03/intelligencia-artificial-els-dilemes-etics-del-2020/#comment-159</link>
+		<link>https://latecnologa.github.io/arxiu/2020/01/03/intelligencia-artificial-els-dilemes-etics-del-2020/#comment-159</link>
 
 		<dc:creator><![CDATA[Art i robots &#8211; La Tecnòloga]]></dc:creator>
 		<pubDate>Mon, 10 Aug 2020 16:26:20 +0000</pubDate>
@@ -107,7 +107,7 @@
 		<item>
 		<title>
 		Comentari de Laminar Pharma prepares its IPO, cybersecurity grants for SMEs, first ATMs with facial recognition for Caixabank a Apunts per a una ètica de la tecnologia		</title>
-		<link>/2020/07/17/apunts-etica-de-la-tecnologia-luis-montero/#comment-142</link>
+		<link>https://latecnologa.github.io/arxiu/2020/07/17/apunts-etica-de-la-tecnologia-luis-montero/#comment-142</link>
 
 		<dc:creator><![CDATA[Laminar Pharma prepares its IPO, cybersecurity grants for SMEs, first ATMs with facial recognition for Caixabank]]></dc:creator>
 		<pubDate>Tue, 21 Jul 2020 14:55:15 +0000</pubDate>
@@ -121,7 +121,7 @@
 		<item>
 		<title>
 		Comentari de Apunts per a una ètica de la tecnologia &#8211; La Tecnòloga a Luis Montero: &#8220;Les màquines reflecteixen la nostra lògica occidental, masculina i de domini del món&#8221;		</title>
-		<link>/2020/04/28/luis-montero-maquines-logica-occidental-masculina-domini/#comment-124</link>
+		<link>https://latecnologa.github.io/arxiu/2020/04/28/luis-montero-maquines-logica-occidental-masculina-domini/#comment-124</link>
 
 		<dc:creator><![CDATA[Apunts per a una ètica de la tecnologia &#8211; La Tecnòloga]]></dc:creator>
 		<pubDate>Fri, 17 Jul 2020 16:42:20 +0000</pubDate>
@@ -135,7 +135,7 @@
 		<item>
 		<title>
 		Comentari de Apunts per a una ètica de la tecnologia &#8211; La Tecnòloga a Una antropologia del futur		</title>
-		<link>/2020/05/23/una-antropologia-del-futur/#comment-123</link>
+		<link>https://latecnologa.github.io/arxiu/2020/05/23/una-antropologia-del-futur/#comment-123</link>
 
 		<dc:creator><![CDATA[Apunts per a una ètica de la tecnologia &#8211; La Tecnòloga]]></dc:creator>
 		<pubDate>Fri, 17 Jul 2020 16:41:51 +0000</pubDate>
@@ -149,7 +149,7 @@
 		<item>
 		<title>
 		Comentari de Neix l’observatori d’Ètica en Intel·ligència Artificial de Catalunya &#8211; La Tecnòloga a Distopies tecnològiques per jutjar el demà		</title>
-		<link>/2020/05/29/distopies-tecnologiques-per-jutjar-el-dema/#comment-103</link>
+		<link>https://latecnologa.github.io/arxiu/2020/05/29/distopies-tecnologiques-per-jutjar-el-dema/#comment-103</link>
 
 		<dc:creator><![CDATA[Neix l’observatori d’Ètica en Intel·ligència Artificial de Catalunya &#8211; La Tecnòloga]]></dc:creator>
 		<pubDate>Mon, 29 Jun 2020 18:05:36 +0000</pubDate>

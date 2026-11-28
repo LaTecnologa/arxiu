@@ -12,8 +12,8 @@
 
 <channel>
 	<title>Control &#8211; La Tecnòloga</title>
-	<atom:link href="/tag/control/feed/" rel="self" type="application/rss+xml" />
-	<link>/</link>
+	<atom:link href="/arxiu/tag/control/feed/index.xml" rel="self" type="application/rss+xml" />
+	<link>https://latecnologa.github.io/arxiu/</link>
 	<description>La revista tecnològica digital en català</description>
 	<lastBuildDate>Fri, 08 May 2020 16:41:41 +0000</lastBuildDate>
 	<language>ca</language>
@@ -24,16 +24,16 @@
 	<generator>https://wordpress.org/?v=5.8.2</generator>
 
 <image>
-	<url>/wp-content/uploads/2019/10/icona_64_fons_trans.png</url>
+	<url>https://latecnologa.github.io/arxiu/wp-content/uploads/2019/10/icona_64_fons_trans.png</url>
 	<title>Control &#8211; La Tecnòloga</title>
-	<link>/</link>
+	<link>https://latecnologa.github.io/arxiu/</link>
 	<width>32</width>
 	<height>32</height>
 </image> 
 <site xmlns="com-wordpress:feed-additions:1">177489427</site>	<item>
 		<title>Reconeixement facial II: la tecnologia que ens vigila</title>
-		<link>/2019/10/13/els-perills-del-reconeixement-facial/</link>
-					<comments>/2019/10/13/els-perills-del-reconeixement-facial/#respond</comments>
+		<link>https://latecnologa.github.io/arxiu/2019/10/13/els-perills-del-reconeixement-facial/</link>
+					<comments>https://latecnologa.github.io/arxiu/2019/10/13/els-perills-del-reconeixement-facial/#respond</comments>
 		
 		<dc:creator><![CDATA[Anna Schnabel]]></dc:creator>
 		<pubDate>Sun, 13 Oct 2019 15:25:01 +0000</pubDate>
@@ -53,7 +53,7 @@
 
 
 
-<p>El reconeixement facial ens pot ser molt útil. Traduir les nostres cares en dades úniques i intransferibles pot facilitar-nos la vida, permetre&#8217;ns entrar a l&#8217;avió sense mostrar el passaport, desbloquejar el mòbil sense dibuixar el patró o pagar sense introduir el PIN. I al mateix temps, ens deixa un estol d&#8217;incògnites a l&#8217;aire. A diferència del reconeixement de veu o les empremtes dactilars, dona peu a grans perills, mentre <a rel="noreferrer noopener" aria-label="el seu ús s'expandeix acceleradament (s'obre en una nova pestanya)" href="/2019/10/09/reconeixement-facial/" target="_blank">el seu ús s&#8217;estén a gran velocitat</a>, la legislació avança lentament i les empreses i els cossos de seguretat trepitgen totes les línies vermelles. El reconeixement facial fa possible, per primer cop, que ens identifiquin des de qualsevol lloc, amb o sense el nostre consentiment, o que usurpin les nostres dades biomètriques. Un problema que no resoldrem canviant la contrasenya.  </p>
+<p>El reconeixement facial ens pot ser molt útil. Traduir les nostres cares en dades úniques i intransferibles pot facilitar-nos la vida, permetre&#8217;ns entrar a l&#8217;avió sense mostrar el passaport, desbloquejar el mòbil sense dibuixar el patró o pagar sense introduir el PIN. I al mateix temps, ens deixa un estol d&#8217;incògnites a l&#8217;aire. A diferència del reconeixement de veu o les empremtes dactilars, dona peu a grans perills, mentre <a rel="noreferrer noopener" aria-label="el seu ús s'expandeix acceleradament (s'obre en una nova pestanya)" href="/arxiu/2019/10/09/reconeixement-facial/" target="_blank">el seu ús s&#8217;estén a gran velocitat</a>, la legislació avança lentament i les empreses i els cossos de seguretat trepitgen totes les línies vermelles. El reconeixement facial fa possible, per primer cop, que ens identifiquin des de qualsevol lloc, amb o sense el nostre consentiment, o que usurpin les nostres dades biomètriques. Un problema que no resoldrem canviant la contrasenya.  </p>
 
 
 
@@ -65,11 +65,11 @@
 
 
 
-<figure class="wp-block-image"><img loading="lazy" width="1088" height="726" src="/wp-content/uploads/2019/10/170518-D-DB155-006.jpg" alt="" class="wp-image-83" srcset="/wp-content/uploads/2019/10/170518-D-DB155-006.jpg 1088w, /wp-content/uploads/2019/10/170518-D-DB155-006-300x200.jpg 300w, /wp-content/uploads/2019/10/170518-D-DB155-006-1024x683.jpg 1024w, /wp-content/uploads/2019/10/170518-D-DB155-006-768x512.jpg 768w" sizes="(max-width: 1088px) 100vw, 1088px" /><figcaption>Imatge del Departament de Defensa dels EUA.</figcaption></figure>
+<figure class="wp-block-image"><img loading="lazy" width="1088" height="726" src="/arxiu/wp-content/uploads/2019/10/170518-D-DB155-006.jpg" alt="" class="wp-image-83" srcset="/arxiu/wp-content/uploads/2019/10/170518-D-DB155-006.jpg 1088w, /arxiu/wp-content/uploads/2019/10/170518-D-DB155-006-300x200.jpg 300w, /arxiu/wp-content/uploads/2019/10/170518-D-DB155-006-1024x683.jpg 1024w, /arxiu/wp-content/uploads/2019/10/170518-D-DB155-006-768x512.jpg 768w" sizes="(max-width: 1088px) 100vw, 1088px" /><figcaption>Imatge del Departament de Defensa dels EUA.</figcaption></figure>
 
 
 
-<p><a href="/2019/10/09/reconeixement-facial/">Dins les fronteres d&#8217;Europa</a>, França vol llançar enguany el seu sistema d’identificació per reconeixement facial i no en descarta el seu ús per a la vigilància. El govern alemany experimenta amb aquesta tecnologia en una concorreguda estació de tren per caçar terroristes. Les furgones policials de Gran Bretanya s&#8217;han equipat amb càmeres de reconeixement facial i, utilitzant aquest sistema, ja s&#8217;han detingut desenes de persones. Un home denuncià la Policia de Gal·les per fotografiar el seu rostre amb un sistema de reconeixement facial automàtic <a rel="noreferrer noopener" href="https://www.bbc.com/news/uk-48315979" target="_blank">mentre feia compres nadalenques</a>. </p>
+<p><a href="/arxiu/2019/10/09/reconeixement-facial/">Dins les fronteres d&#8217;Europa</a>, França vol llançar enguany el seu sistema d’identificació per reconeixement facial i no en descarta el seu ús per a la vigilància. El govern alemany experimenta amb aquesta tecnologia en una concorreguda estació de tren per caçar terroristes. Les furgones policials de Gran Bretanya s&#8217;han equipat amb càmeres de reconeixement facial i, utilitzant aquest sistema, ja s&#8217;han detingut desenes de persones. Un home denuncià la Policia de Gal·les per fotografiar el seu rostre amb un sistema de reconeixement facial automàtic <a rel="noreferrer noopener" href="https://www.bbc.com/news/uk-48315979" target="_blank">mentre feia compres nadalenques</a>. </p>
 
 
 
@@ -97,7 +97,7 @@
 
 
 
-<figure class="wp-block-gallery columns-1 is-cropped"><ul class="blocks-gallery-grid"><li class="blocks-gallery-item"><figure><img loading="lazy" width="970" height="492" src="/wp-content/uploads/2019/10/security-wall-graffiti-black-wallpaper-preview.jpg" alt="" data-id="11" data-link="/2019/10/07/reconeixement-facial/security-wall-graffiti-black-wallpaper-preview/" class="wp-image-11" srcset="/wp-content/uploads/2019/10/security-wall-graffiti-black-wallpaper-preview.jpg 970w, /wp-content/uploads/2019/10/security-wall-graffiti-black-wallpaper-preview-300x152.jpg 300w, /wp-content/uploads/2019/10/security-wall-graffiti-black-wallpaper-preview-768x390.jpg 768w" sizes="(max-width: 970px) 100vw, 970px" /><figcaption class="blocks-gallery-item__caption">Obra de Banksy.</figcaption></figure></li></ul></figure>
+<figure class="wp-block-gallery columns-1 is-cropped"><ul class="blocks-gallery-grid"><li class="blocks-gallery-item"><figure><img loading="lazy" width="970" height="492" src="/arxiu/wp-content/uploads/2019/10/security-wall-graffiti-black-wallpaper-preview.jpg" alt="" data-id="11" data-link="/2019/10/07/reconeixement-facial/security-wall-graffiti-black-wallpaper-preview/" class="wp-image-11" srcset="/arxiu/wp-content/uploads/2019/10/security-wall-graffiti-black-wallpaper-preview.jpg 970w, /arxiu/wp-content/uploads/2019/10/security-wall-graffiti-black-wallpaper-preview-300x152.jpg 300w, /arxiu/wp-content/uploads/2019/10/security-wall-graffiti-black-wallpaper-preview-768x390.jpg 768w" sizes="(max-width: 970px) 100vw, 970px" /><figcaption class="blocks-gallery-item__caption">Obra de Banksy.</figcaption></figure></li></ul></figure>
 
 
 
@@ -124,7 +124,7 @@
 <p>Davant l&#8217;imparable estesa del reconeixement facial, el desenvolupament d’una legislació específica és urgent, com ho és l&#8217;obertura d&#8217;un debat públic. Tot plegat, fa pensar que ens trobem davant d&#8217;un instrument que amenaça les llibertats civils, a banda de ser una eina policial perillosament inexacta. D&#8217;aquesta manera, és lògic que no s&#8217;utilitzi fins que no es valorin els possibles els danys i es prenguin totes les precaucions per evitar perjudicar les comunitats vulnerables o els drets civils. A més, com va apuntar Edward Snowden&nbsp;<a rel="noreferrer noopener" href="https://href.li/?https://www.eldiario.es/internacional/gobiernos-empezando-autoridad-plataformas-tecnologicas_0_942806555.html" target="_blank">en una entrevista al diario.es</a>, Apple, Amazon, Google o Facebook no tenen un país, però sí molts diners. I els governs intenten beneficiar-se del poder d’aquestes empreses i les empreses entenen que poden beneficiar-se amb menys regulació i l’habilitat d’influir directament sobre la legislació.  </p>
 ]]></content:encoded>
 					
-					<wfw:commentRss>/2019/10/13/els-perills-del-reconeixement-facial/feed/</wfw:commentRss>
+					<wfw:commentRss>https://latecnologa.github.io/arxiu/2019/10/13/els-perills-del-reconeixement-facial/feed/index.xml</wfw:commentRss>
 			<slash:comments>0</slash:comments>
 		
 		

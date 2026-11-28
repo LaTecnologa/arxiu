@@ -11,8 +11,8 @@
 <channel>
 	<title>
 	Comentaris a: Quatre dies negociant amb ciberdelinqüents	</title>
-	<atom:link href="/2019/12/20/ciberdelinquents-ransomware-empresa-catalana/feed/" rel="self" type="application/rss+xml" />
-	<link>/2019/12/20/ciberdelinquents-ransomware-empresa-catalana/</link>
+	<atom:link href="/arxiu/2019/12/20/ciberdelinquents-ransomware-empresa-catalana/feed/index.xml" rel="self" type="application/rss+xml" />
+	<link>https://latecnologa.github.io/arxiu/2019/12/20/ciberdelinquents-ransomware-empresa-catalana/</link>
 	<description>La revista tecnològica digital en català</description>
 	<lastBuildDate>Fri, 08 May 2020 16:22:57 +0000</lastBuildDate>
 	<sy:updatePeriod>
@@ -23,7 +23,7 @@
 	<item>
 		<title>
 		Per: Xavi		</title>
-		<link>/2019/12/20/ciberdelinquents-ransomware-empresa-catalana/#comment-1</link>
+		<link>https://latecnologa.github.io/arxiu/2019/12/20/ciberdelinquents-ransomware-empresa-catalana/#comment-1</link>
 
 		<dc:creator><![CDATA[Xavi]]></dc:creator>
 		<pubDate>Sat, 21 Dec 2019 13:10:29 +0000</pubDate>

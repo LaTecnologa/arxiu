@@ -12,8 +12,8 @@
 
 <channel>
 	<title>Bed and Desk &#8211; La Tecnòloga</title>
-	<atom:link href="/tag/bed-and-desk/feed/" rel="self" type="application/rss+xml" />
-	<link>/</link>
+	<atom:link href="/arxiu/tag/bed-and-desk/feed/index.xml" rel="self" type="application/rss+xml" />
+	<link>https://latecnologa.github.io/arxiu/</link>
 	<description>La revista tecnològica digital en català</description>
 	<lastBuildDate>Fri, 08 May 2020 16:31:27 +0000</lastBuildDate>
 	<language>ca</language>
@@ -24,16 +24,16 @@
 	<generator>https://wordpress.org/?v=5.8.2</generator>
 
 <image>
-	<url>/wp-content/uploads/2019/10/icona_64_fons_trans.png</url>
+	<url>https://latecnologa.github.io/arxiu/wp-content/uploads/2019/10/icona_64_fons_trans.png</url>
 	<title>Bed and Desk &#8211; La Tecnòloga</title>
-	<link>/</link>
+	<link>https://latecnologa.github.io/arxiu/</link>
 	<width>32</width>
 	<height>32</height>
 </image> 
 <site xmlns="com-wordpress:feed-additions:1">177489427</site>	<item>
 		<title>Mallorca, oficina d’estrangers que no fan turisme</title>
-		<link>/2019/11/16/mallorca-oficina-destrangers-que-no-fan-turisme/</link>
-					<comments>/2019/11/16/mallorca-oficina-destrangers-que-no-fan-turisme/#respond</comments>
+		<link>https://latecnologa.github.io/arxiu/2019/11/16/mallorca-oficina-destrangers-que-no-fan-turisme/</link>
+					<comments>https://latecnologa.github.io/arxiu/2019/11/16/mallorca-oficina-destrangers-que-no-fan-turisme/#respond</comments>
 		
 		<dc:creator><![CDATA[Anna Schnabel]]></dc:creator>
 		<pubDate>Sat, 16 Nov 2019 22:44:01 +0000</pubDate>
@@ -56,7 +56,7 @@
 <p class="has-text-align-center"><strong>Llegeix <a href="https://www.arabalears.cat/economia/Mallorca-oficina-estrangers-que-turisme_0_2345165627.html" target="_blank" rel="noreferrer noopener" aria-label="el reportatge complet a l'ARA Balears (opens in a new tab)">el reportatge complet a l&#8217;ARA Balears</a>.</strong></p>
 ]]></content:encoded>
 					
-					<wfw:commentRss>/2019/11/16/mallorca-oficina-destrangers-que-no-fan-turisme/feed/</wfw:commentRss>
+					<wfw:commentRss>https://latecnologa.github.io/arxiu/2019/11/16/mallorca-oficina-destrangers-que-no-fan-turisme/feed/index.xml</wfw:commentRss>
 			<slash:comments>0</slash:comments>
 		
 		

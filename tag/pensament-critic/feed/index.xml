@@ -12,8 +12,8 @@
 
 <channel>
 	<title>Pensament Crític &#8211; La Tecnòloga</title>
-	<atom:link href="/tag/pensament-critic/feed/" rel="self" type="application/rss+xml" />
-	<link>/</link>
+	<atom:link href="/arxiu/tag/pensament-critic/feed/index.xml" rel="self" type="application/rss+xml" />
+	<link>https://latecnologa.github.io/arxiu/</link>
 	<description>La revista tecnològica digital en català</description>
 	<lastBuildDate>Fri, 08 May 2020 16:40:52 +0000</lastBuildDate>
 	<language>ca</language>
@@ -24,16 +24,16 @@
 	<generator>https://wordpress.org/?v=5.8.2</generator>
 
 <image>
-	<url>/wp-content/uploads/2019/10/icona_64_fons_trans.png</url>
+	<url>https://latecnologa.github.io/arxiu/wp-content/uploads/2019/10/icona_64_fons_trans.png</url>
 	<title>Pensament Crític &#8211; La Tecnòloga</title>
-	<link>/</link>
+	<link>https://latecnologa.github.io/arxiu/</link>
 	<width>32</width>
 	<height>32</height>
 </image> 
 <site xmlns="com-wordpress:feed-additions:1">177489427</site>	<item>
 		<title>Decàleg per enxampar notícies falses</title>
-		<link>/2019/10/14/enxampa-les-fake-news/</link>
-					<comments>/2019/10/14/enxampa-les-fake-news/#respond</comments>
+		<link>https://latecnologa.github.io/arxiu/2019/10/14/enxampa-les-fake-news/</link>
+					<comments>https://latecnologa.github.io/arxiu/2019/10/14/enxampa-les-fake-news/#respond</comments>
 		
 		<dc:creator><![CDATA[Anna Schnabel]]></dc:creator>
 		<pubDate>Mon, 14 Oct 2019 15:02:57 +0000</pubDate>
@@ -89,7 +89,7 @@
 <p>Som, en teoria, més lliures que mai i, no obstant, en la pràctica, som blancs d&#8217;intents constants de manipulació. &#8220;L’element principal del control social és l’estratègia de distracció, desviar l’atenció del públic de les qüestions determinants per les elits polítiques i econòmiques&#8221;, sostenia <a rel="noreferrer noopener" aria-label="Noam Chomsky, que sintetitzà en un decàleg (s'obre en una nova pestanya)" href="https://noam-chomsky.tumblr.com/post/13867896307/noam-chomsky-10-strategies-of-manipulation-by" target="_blank">Noam Chomsky, que sintetitzà en un decàleg</a> les estratègies més comunes dels mitjans de comunicació per modelar l&#8217;opinió pública. Velles tècniques que, malgrat tot, continuen fent-nos caure en l&#8217;engany.</p>
 ]]></content:encoded>
 					
-					<wfw:commentRss>/2019/10/14/enxampa-les-fake-news/feed/</wfw:commentRss>
+					<wfw:commentRss>https://latecnologa.github.io/arxiu/2019/10/14/enxampa-les-fake-news/feed/index.xml</wfw:commentRss>
 			<slash:comments>0</slash:comments>
 		
 		

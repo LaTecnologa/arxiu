@@ -12,8 +12,8 @@
 
 <channel>
 	<title>La Tecnòloga</title>
-	<atom:link href="/feed/" rel="self" type="application/rss+xml" />
-	<link>/</link>
+	<atom:link href="/arxiu/feed/index.xml" rel="self" type="application/rss+xml" />
+	<link>https://latecnologa.github.io/arxiu/</link>
 	<description>La revista tecnològica digital en català</description>
 	<lastBuildDate>Sat, 27 Nov 2021 21:24:05 +0000</lastBuildDate>
 	<language>ca</language>
@@ -24,15 +24,15 @@
 	<generator>https://wordpress.org/?v=5.8.2</generator>
 
 <image>
-	<url>/wp-content/uploads/2019/10/icona_64_fons_trans.png</url>
+	<url>https://latecnologa.github.io/arxiu/wp-content/uploads/2019/10/icona_64_fons_trans.png</url>
 	<title>La Tecnòloga</title>
-	<link>/</link>
+	<link>https://latecnologa.github.io/arxiu/</link>
 	<width>32</width>
 	<height>32</height>
 </image> 
 <site xmlns="com-wordpress:feed-additions:1">177489427</site>	<item>
 		<title>Què és la mineria de dades?</title>
-		<link>/2020/09/28/que-es-la-mineria-de-dades/</link>
+		<link>https://latecnologa.github.io/arxiu/2020/09/28/que-es-la-mineria-de-dades/</link>
 		
 		<dc:creator><![CDATA[Termcat]]></dc:creator>
 		<pubDate>Mon, 28 Sep 2020 08:40:12 +0000</pubDate>
@@ -75,7 +75,7 @@
 		<post-id xmlns="com-wordpress:feed-additions:1">1615</post-id>	</item>
 		<item>
 		<title>Teresa López-Pellisa, enderrocant el masclisme des de la cibercultura</title>
-		<link>/2020/09/18/teresa-lopez-pellisa-enderrocant-masclisme-cibercultura/</link>
+		<link>https://latecnologa.github.io/arxiu/2020/09/18/teresa-lopez-pellisa-enderrocant-masclisme-cibercultura/</link>
 		
 		<dc:creator><![CDATA[Anna Schnabel]]></dc:creator>
 		<pubDate>Fri, 18 Sep 2020 17:39:52 +0000</pubDate>
@@ -187,7 +187,7 @@
 
 
 
-<p><strong>Per què hi ha encara tan poques tecnòlogues dones amb relació als homes? </strong><a href="/2020/02/11/mhan-arribat-a-dir-que-som-massa-guapa-per-ser-informatica/"><strong>A la UIB, les dones no arriben al 8,5% del total de matriculats a Enginyeria Informàtica a la Universitat de les Illes Balears i representen com a màxim el 18% dels treballadors amb perfil tècnic del sector digital</strong></a><strong>. Què cal fer per empènyer les dones a intervenir-hi, tenint en compte que la tecnologia tindrà un pes tan gran en la fabricació del futur?</strong></p>
+<p><strong>Per què hi ha encara tan poques tecnòlogues dones amb relació als homes? </strong><a href="/arxiu/2020/02/11/mhan-arribat-a-dir-que-som-massa-guapa-per-ser-informatica/"><strong>A la UIB, les dones no arriben al 8,5% del total de matriculats a Enginyeria Informàtica a la Universitat de les Illes Balears i representen com a màxim el 18% dels treballadors amb perfil tècnic del sector digital</strong></a><strong>. Què cal fer per empènyer les dones a intervenir-hi, tenint en compte que la tecnologia tindrà un pes tan gran en la fabricació del futur?</strong></p>
 
 
 
@@ -215,7 +215,7 @@
 		<post-id xmlns="com-wordpress:feed-additions:1">1601</post-id>	</item>
 		<item>
 		<title>Com aprenen les màquines?</title>
-		<link>/2020/09/08/com-aprenen-les-maquines/</link>
+		<link>https://latecnologa.github.io/arxiu/2020/09/08/com-aprenen-les-maquines/</link>
 		
 		<dc:creator><![CDATA[Termcat]]></dc:creator>
 		<pubDate>Tue, 08 Sep 2020 11:31:15 +0000</pubDate>
@@ -243,12 +243,12 @@
 
 
 
-<p>Tot i remuntar-se a la dècada dels anys 50, la intel·ligència artificial està més d’actualitat que mai per les aplicacions que tècniques com el <a href="/2019/12/13/una-tecnologia-que-avanca-malgrat-els-emperons/">reconeixement de veu i d’imatge</a>, la traducció automàtica o la mateixa predicció de paraules tenen en l’àmbit de la comunicació entre els humans i les màquines.&nbsp;</p>
+<p>Tot i remuntar-se a la dècada dels anys 50, la intel·ligència artificial està més d’actualitat que mai per les aplicacions que tècniques com el <a href="/arxiu/2019/12/13/una-tecnologia-que-avanca-malgrat-els-emperons/">reconeixement de veu i d’imatge</a>, la traducció automàtica o la mateixa predicció de paraules tenen en l’àmbit de la comunicació entre els humans i les màquines.&nbsp;</p>
 
 
 
 <figure class="wp-block-embed-wordpress wp-block-embed is-type-wp-embed is-provider-la-tecnologa"><div class="wp-block-embed__wrapper">
-<blockquote class="wp-embedded-content" data-secret="hQ7z2qwpjr"><a href="/2020/01/03/intelligencia-artificial-els-dilemes-etics-del-2020/">Intel·ligència Artificial: dilemes ètics del 2020</a></blockquote><iframe class="wp-embedded-content" sandbox="allow-scripts" security="restricted" title="&#8220;Intel·ligència Artificial: dilemes ètics del 2020&#8221; &#8212; La Tecnòloga" src="/2020/01/03/intelligencia-artificial-els-dilemes-etics-del-2020/embed/#?secret=hQ7z2qwpjr" data-secret="hQ7z2qwpjr" width="600" height="338" frameborder="0" marginwidth="0" marginheight="0" scrolling="no"></iframe>
+<blockquote class="wp-embedded-content" data-secret="hQ7z2qwpjr"><a href="/arxiu/2020/01/03/intelligencia-artificial-els-dilemes-etics-del-2020/">Intel·ligència Artificial: dilemes ètics del 2020</a></blockquote><iframe class="wp-embedded-content" sandbox="allow-scripts" security="restricted" title="&#8220;Intel·ligència Artificial: dilemes ètics del 2020&#8221; &#8212; La Tecnòloga" src="/arxiu/2020/01/03/intelligencia-artificial-els-dilemes-etics-del-2020/embed/#?secret=hQ7z2qwpjr" data-secret="hQ7z2qwpjr" width="600" height="338" frameborder="0" marginwidth="0" marginheight="0" scrolling="no"></iframe>
 </div></figure>
 
 
@@ -266,7 +266,7 @@
 
 
 <figure class="wp-block-embed-wordpress wp-block-embed is-type-wp-embed is-provider-la-tecnologa"><div class="wp-block-embed__wrapper">
-<blockquote class="wp-embedded-content" data-secret="gath1nzlhJ"><a href="/2020/04/01/coronawhy-big-data-nous-horitzons-recerca/">“A CoronaWhy s’obren per a les Dades Massives nous horitzons en la recerca mèdica”</a></blockquote><iframe class="wp-embedded-content" sandbox="allow-scripts" security="restricted" title="&#8220;“A CoronaWhy s’obren per a les Dades Massives nous horitzons en la recerca mèdica”&#8221; &#8212; La Tecnòloga" src="/2020/04/01/coronawhy-big-data-nous-horitzons-recerca/embed/#?secret=gath1nzlhJ" data-secret="gath1nzlhJ" width="600" height="338" frameborder="0" marginwidth="0" marginheight="0" scrolling="no"></iframe>
+<blockquote class="wp-embedded-content" data-secret="gath1nzlhJ"><a href="/arxiu/2020/04/01/coronawhy-big-data-nous-horitzons-recerca/">“A CoronaWhy s’obren per a les Dades Massives nous horitzons en la recerca mèdica”</a></blockquote><iframe class="wp-embedded-content" sandbox="allow-scripts" security="restricted" title="&#8220;“A CoronaWhy s’obren per a les Dades Massives nous horitzons en la recerca mèdica”&#8221; &#8212; La Tecnòloga" src="/arxiu/2020/04/01/coronawhy-big-data-nous-horitzons-recerca/embed/#?secret=gath1nzlhJ" data-secret="gath1nzlhJ" width="600" height="338" frameborder="0" marginwidth="0" marginheight="0" scrolling="no"></iframe>
 </div></figure>
 
 
@@ -283,7 +283,7 @@
 
 
 
-<div class="wp-block-image"><figure class="aligncenter size-medium is-resized"><a href="https://www.termcat.cat/en/cercaterm" target="_blank" rel="noopener noreferrer"><img loading="lazy" src="/wp-content/uploads/2020/09/Logo_TERMCAT_Color-300x75.png" alt="Termcat" class="wp-image-1588" width="300" height="75" srcset="/wp-content/uploads/2020/09/Logo_TERMCAT_Color-300x75.png 300w, /wp-content/uploads/2020/09/Logo_TERMCAT_Color.png 620w" sizes="(max-width: 300px) 100vw, 300px" /></a></figure></div>
+<div class="wp-block-image"><figure class="aligncenter size-medium is-resized"><a href="https://www.termcat.cat/en/cercaterm" target="_blank" rel="noopener noreferrer"><img loading="lazy" src="/arxiu/wp-content/uploads/2020/09/Logo_TERMCAT_Color-300x75.png" alt="Termcat" class="wp-image-1588" width="300" height="75" srcset="/arxiu/wp-content/uploads/2020/09/Logo_TERMCAT_Color-300x75.png 300w, /arxiu/wp-content/uploads/2020/09/Logo_TERMCAT_Color.png 620w" sizes="(max-width: 300px) 100vw, 300px" /></a></figure></div>
 
 
 
@@ -295,7 +295,7 @@
 		<post-id xmlns="com-wordpress:feed-additions:1">1586</post-id>	</item>
 		<item>
 		<title>Art i robots</title>
-		<link>/2020/08/10/art-i-robots/</link>
+		<link>https://latecnologa.github.io/arxiu/2020/08/10/art-i-robots/</link>
 		
 		<dc:creator><![CDATA[Peter Suechting]]></dc:creator>
 		<pubDate>Mon, 10 Aug 2020 16:26:09 +0000</pubDate>
@@ -337,7 +337,7 @@
 
 
 
-<p>Què va provocar el frenesí per apostar per part dels participants presents aquella tarda a la sala de subhastes? El fet que la tela havia estat ‘pintada’ per una màquina. La <a rel="noreferrer noopener" href="https://obvious-art.com/gallery-obvious/" target="_blank">sèrie de retrats de Belamy</a> és obra d’<a rel="noreferrer noopener" href="http://obvious-art.com/" target="_blank"><em>Obvious</em></a>, un grup de tres artistes i programadors francesos que produïren la peça utilitzant <a rel="noreferrer noopener" href="/2020/01/03/intelligencia-artificial-els-dilemes-etics-del-2020/" target="_blank">Xarxes Generatives Antagòniques</a>, o GANs, a partir d’un conjunt de dades de 15.000 retrats europeus¹. El resultat? Onze obres úniques, incloent-hi el retrat Edmond de Belamy, amb trets característics de les obres que van nodrir i entrenar el model.</p>
+<p>Què va provocar el frenesí per apostar per part dels participants presents aquella tarda a la sala de subhastes? El fet que la tela havia estat ‘pintada’ per una màquina. La <a rel="noreferrer noopener" href="https://obvious-art.com/gallery-obvious/" target="_blank">sèrie de retrats de Belamy</a> és obra d’<a rel="noreferrer noopener" href="http://obvious-art.com/" target="_blank"><em>Obvious</em></a>, un grup de tres artistes i programadors francesos que produïren la peça utilitzant <a rel="noreferrer noopener" href="/arxiu/2020/01/03/intelligencia-artificial-els-dilemes-etics-del-2020/" target="_blank">Xarxes Generatives Antagòniques</a>, o GANs, a partir d’un conjunt de dades de 15.000 retrats europeus¹. El resultat? Onze obres úniques, incloent-hi el retrat Edmond de Belamy, amb trets característics de les obres que van nodrir i entrenar el model.</p>
 
 
 
@@ -409,7 +409,7 @@
 		<post-id xmlns="com-wordpress:feed-additions:1">1554</post-id>	</item>
 		<item>
 		<title>Xnet denuncia que Educació esquiva l&#8217;acord contra la &#8216;googleització&#8217; de les aules catalanes</title>
-		<link>/2020/07/29/xnet-denuncia-que-educacio-esquiva-lacord-contra-la-googleitzacio-de-les-aules-catalanes/</link>
+		<link>https://latecnologa.github.io/arxiu/2020/07/29/xnet-denuncia-que-educacio-esquiva-lacord-contra-la-googleitzacio-de-les-aules-catalanes/</link>
 		
 		<dc:creator><![CDATA[La Tecnòloga]]></dc:creator>
 		<pubDate>Wed, 29 Jul 2020 17:48:40 +0000</pubDate>
@@ -441,8 +441,8 @@
 		<post-id xmlns="com-wordpress:feed-additions:1">1537</post-id>	</item>
 		<item>
 		<title>Apunts per a una ètica de la tecnologia</title>
-		<link>/2020/07/17/apunts-etica-de-la-tecnologia-luis-montero/</link>
-					<comments>/2020/07/17/apunts-etica-de-la-tecnologia-luis-montero/#comments</comments>
+		<link>https://latecnologa.github.io/arxiu/2020/07/17/apunts-etica-de-la-tecnologia-luis-montero/</link>
+					<comments>https://latecnologa.github.io/arxiu/2020/07/17/apunts-etica-de-la-tecnologia-luis-montero/#comments</comments>
 		
 		<dc:creator><![CDATA[Luis Montero]]></dc:creator>
 		<pubDate>Fri, 17 Jul 2020 16:41:47 +0000</pubDate>
@@ -483,11 +483,11 @@
 
 
 
-<p class="has-small-font-size">Luis Montero va néixer el 65. Va estudiar Filosofia a la UNED i Publicitat a la Complutense. Ha estat guia turístic, creatiu publicitari i consultor estratègic. Ha viscut a Madrid, Nova York, Londres, Frankfurt, Marràqueix, Benarés i ara a Palma. Ha escrit les novel·les de ciència-ficció <em>Artrópodos</em>, <em>Feliz Año Nuevo</em> i <em>Clon</em> i els assajos sobre ontotecnologia <em>Mundo-hecho</em> i <a href="/2020/05/23/una-antropologia-del-futur/"><em>Dejad que las máquinas vengan a mí</em></a>. D&#8217;aquí a dues setmanes apareix <em>El diseño de nosotros mismos</em>. Una lectura filosòfica del disseny. Llibre que complementa i aprofundeix en algunes de les notes aquí publicades. A més ha publicat en diversos mitjans, <em>La Tecnòloga</em> entre ells, on va aparèixer el diàleg <a href="/2020/04/28/luis-montero-maquines-logica-occidental-masculina-domini/">D&#8217;humans, màquines i altres éssers que senten</a>. Últimament procura gaudir de la vida i anar amb bicicleta.</p>
+<p class="has-small-font-size">Luis Montero va néixer el 65. Va estudiar Filosofia a la UNED i Publicitat a la Complutense. Ha estat guia turístic, creatiu publicitari i consultor estratègic. Ha viscut a Madrid, Nova York, Londres, Frankfurt, Marràqueix, Benarés i ara a Palma. Ha escrit les novel·les de ciència-ficció <em>Artrópodos</em>, <em>Feliz Año Nuevo</em> i <em>Clon</em> i els assajos sobre ontotecnologia <em>Mundo-hecho</em> i <a href="/arxiu/2020/05/23/una-antropologia-del-futur/"><em>Dejad que las máquinas vengan a mí</em></a>. D&#8217;aquí a dues setmanes apareix <em>El diseño de nosotros mismos</em>. Una lectura filosòfica del disseny. Llibre que complementa i aprofundeix en algunes de les notes aquí publicades. A més ha publicat en diversos mitjans, <em>La Tecnòloga</em> entre ells, on va aparèixer el diàleg <a href="/arxiu/2020/04/28/luis-montero-maquines-logica-occidental-masculina-domini/">D&#8217;humans, màquines i altres éssers que senten</a>. Últimament procura gaudir de la vida i anar amb bicicleta.</p>
 
 
 
-<p class="has-text-align-center">Podeu llegir aquest <a href="/apuntes-etica-de-la-tecnologia-luis-montero/">article en versió original (castellà) en aquest enllaç</a>.</p>
+<p class="has-text-align-center">Podeu llegir aquest <a href="/arxiu/apuntes-etica-de-la-tecnologia-luis-montero/">article en versió original (castellà) en aquest enllaç</a>.</p>
 
 
 
@@ -538,7 +538,7 @@
 
 
 <figure class="wp-block-embed-wordpress wp-block-embed is-type-wp-embed is-provider-la-tecnologa"><div class="wp-block-embed__wrapper">
-<blockquote class="wp-embedded-content" data-secret="31cXVZ5e1Z"><a href="/2020/04/28/luis-montero-maquines-logica-occidental-masculina-domini/">Luis Montero: &#8220;Les màquines reflecteixen la nostra lògica occidental, masculina i de domini del món&#8221;</a></blockquote><iframe class="wp-embedded-content" sandbox="allow-scripts" security="restricted" title="&#8220;Luis Montero: &#8220;Les màquines reflecteixen la nostra lògica occidental, masculina i de domini del món&#8221;&#8221; &#8212; La Tecnòloga" src="/2020/04/28/luis-montero-maquines-logica-occidental-masculina-domini/embed/#?secret=31cXVZ5e1Z" data-secret="31cXVZ5e1Z" width="600" height="338" frameborder="0" marginwidth="0" marginheight="0" scrolling="no"></iframe>
+<blockquote class="wp-embedded-content" data-secret="31cXVZ5e1Z"><a href="/arxiu/2020/04/28/luis-montero-maquines-logica-occidental-masculina-domini/">Luis Montero: &#8220;Les màquines reflecteixen la nostra lògica occidental, masculina i de domini del món&#8221;</a></blockquote><iframe class="wp-embedded-content" sandbox="allow-scripts" security="restricted" title="&#8220;Luis Montero: &#8220;Les màquines reflecteixen la nostra lògica occidental, masculina i de domini del món&#8221;&#8221; &#8212; La Tecnòloga" src="/arxiu/2020/04/28/luis-montero-maquines-logica-occidental-masculina-domini/embed/#?secret=31cXVZ5e1Z" data-secret="31cXVZ5e1Z" width="600" height="338" frameborder="0" marginwidth="0" marginheight="0" scrolling="no"></iframe>
 </div></figure>
 
 
@@ -664,7 +664,7 @@
 
 
 <figure class="wp-block-embed-wordpress wp-block-embed is-type-wp-embed is-provider-la-tecnologa"><div class="wp-block-embed__wrapper">
-<blockquote class="wp-embedded-content" data-secret="ZmfQy5y3la"><a href="/2020/05/23/una-antropologia-del-futur/">Una antropologia del futur</a></blockquote><iframe class="wp-embedded-content" sandbox="allow-scripts" security="restricted" title="&#8220;Una antropologia del futur&#8221; &#8212; La Tecnòloga" src="/2020/05/23/una-antropologia-del-futur/embed/#?secret=ZmfQy5y3la" data-secret="ZmfQy5y3la" width="600" height="338" frameborder="0" marginwidth="0" marginheight="0" scrolling="no"></iframe>
+<blockquote class="wp-embedded-content" data-secret="ZmfQy5y3la"><a href="/arxiu/2020/05/23/una-antropologia-del-futur/">Una antropologia del futur</a></blockquote><iframe class="wp-embedded-content" sandbox="allow-scripts" security="restricted" title="&#8220;Una antropologia del futur&#8221; &#8212; La Tecnòloga" src="/arxiu/2020/05/23/una-antropologia-del-futur/embed/#?secret=ZmfQy5y3la" data-secret="ZmfQy5y3la" width="600" height="338" frameborder="0" marginwidth="0" marginheight="0" scrolling="no"></iframe>
 </div></figure>
 
 
@@ -804,15 +804,15 @@
 <p>Per això avui toca «Deixar de fer» i començar a pensar això que fem.</p>
 ]]></content:encoded>
 					
-					<wfw:commentRss>/2020/07/17/apunts-etica-de-la-tecnologia-luis-montero/feed/</wfw:commentRss>
+					<wfw:commentRss>https://latecnologa.github.io/arxiu/2020/07/17/apunts-etica-de-la-tecnologia-luis-montero/feed/index.xml</wfw:commentRss>
 			<slash:comments>1</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">1481</post-id>	</item>
 		<item>
 		<title>Presenten el primer observatori epidemiològic a Catalunya basat en intel·ligència artificial i dades massives</title>
-		<link>/2020/07/16/arrenca-el-primer-observatori-epidemiologic-a-catalunya-basat-en-intelligencia-artificial-i-dades-massives/</link>
-					<comments>/2020/07/16/arrenca-el-primer-observatori-epidemiologic-a-catalunya-basat-en-intelligencia-artificial-i-dades-massives/#comments</comments>
+		<link>https://latecnologa.github.io/arxiu/2020/07/16/arrenca-el-primer-observatori-epidemiologic-a-catalunya-basat-en-intelligencia-artificial-i-dades-massives/</link>
+					<comments>https://latecnologa.github.io/arxiu/2020/07/16/arrenca-el-primer-observatori-epidemiologic-a-catalunya-basat-en-intelligencia-artificial-i-dades-massives/#comments</comments>
 		
 		<dc:creator><![CDATA[La Tecnòloga]]></dc:creator>
 		<pubDate>Thu, 16 Jul 2020 14:57:30 +0000</pubDate>
@@ -850,7 +850,7 @@
 
 
 
-<figure class="wp-block-image size-large"><img loading="lazy" width="1024" height="678" src="/wp-content/uploads/2020/07/Screen-Shot-2020-07-16-at-17.05.20-1024x678.png" alt="Presentació del primer observatori epidemiològic de Catalunya basat en tecnologies digitals avançades" class="wp-image-1490" srcset="/wp-content/uploads/2020/07/Screen-Shot-2020-07-16-at-17.05.20-1024x678.png 1024w, /wp-content/uploads/2020/07/Screen-Shot-2020-07-16-at-17.05.20-300x199.png 300w, /wp-content/uploads/2020/07/Screen-Shot-2020-07-16-at-17.05.20-768x508.png 768w, /wp-content/uploads/2020/07/Screen-Shot-2020-07-16-at-17.05.20.png 1213w" sizes="(max-width: 1024px) 100vw, 1024px" /><figcaption>Presentació del primer observatori epidemiològic de Catalunya basat en tecnologies digitals avançades</figcaption></figure>
+<figure class="wp-block-image size-large"><img loading="lazy" width="1024" height="678" src="/arxiu/wp-content/uploads/2020/07/Screen-Shot-2020-07-16-at-17.05.20-1024x678.png" alt="Presentació del primer observatori epidemiològic de Catalunya basat en tecnologies digitals avançades" class="wp-image-1490" srcset="/arxiu/wp-content/uploads/2020/07/Screen-Shot-2020-07-16-at-17.05.20-1024x678.png 1024w, /arxiu/wp-content/uploads/2020/07/Screen-Shot-2020-07-16-at-17.05.20-300x199.png 300w, /arxiu/wp-content/uploads/2020/07/Screen-Shot-2020-07-16-at-17.05.20-768x508.png 768w, /arxiu/wp-content/uploads/2020/07/Screen-Shot-2020-07-16-at-17.05.20.png 1213w" sizes="(max-width: 1024px) 100vw, 1024px" /><figcaption>Presentació del primer observatori epidemiològic de Catalunya basat en tecnologies digitals avançades</figcaption></figure>
 
 
 
@@ -861,14 +861,14 @@
 <p>Aquesta iniciativa publicoprivada suma els esforços de la Generalitat de Catalunya, a través del Departament de Polítiques Digitals i Administració Pública i el Departament de Salut; institucions mèdiques i de salut (Hospital Germans Trias i Pujol i Fundació Lluita contra la Sida); centres d’innovació i investigació tecnològica i grups de recerca (CIDAI, Eurecat, Barcelona Supercomputing Center, Universitat Rovira i Virgili i Universitat de Girona) i el Mobile World Capital Barcelona. A més, el projecte compta amb la col·laboració de la iniciativa GSMA AI for Impact.</p>
 ]]></content:encoded>
 					
-					<wfw:commentRss>/2020/07/16/arrenca-el-primer-observatori-epidemiologic-a-catalunya-basat-en-intelligencia-artificial-i-dades-massives/feed/</wfw:commentRss>
+					<wfw:commentRss>https://latecnologa.github.io/arxiu/2020/07/16/arrenca-el-primer-observatori-epidemiologic-a-catalunya-basat-en-intelligencia-artificial-i-dades-massives/feed/index.xml</wfw:commentRss>
 			<slash:comments>1</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">1484</post-id>	</item>
 		<item>
 		<title>Neix l’Observatori d’ètica en intel·ligència artificial de Catalunya</title>
-		<link>/2020/06/29/observatori-etica-intelligencia-artificial-catalunya/</link>
+		<link>https://latecnologa.github.io/arxiu/2020/06/29/observatori-etica-intelligencia-artificial-catalunya/</link>
 		
 		<dc:creator><![CDATA[La Tecnòloga]]></dc:creator>
 		<pubDate>Mon, 29 Jun 2020 16:44:41 +0000</pubDate>
@@ -885,7 +885,7 @@
 
 					<description><![CDATA[“L’evolució tecnològica és tan àmplia, profunda i veloç que els éssers humans no som capaços d’anticipar com s&#8217;incorporarà a les nostres vides”, afirmava Maria Àngels&#8230;]]></description>
 										<content:encoded><![CDATA[
-<p>“L’evolució tecnològica és tan àmplia, profunda i veloç que els éssers humans no som capaços d’anticipar com s&#8217;incorporarà a les nostres vides”, afirmava Maria Àngels Barbarà, directora de l’Autoritat Catalana de Protecció de Dades, a l’informe <a rel="noreferrer noopener" href="https://apdcat.gencat.cat/web/.content/04-actualitat/noticies/documents/INFORME-INTELLIGENCIA-ARTIFICIAL-FINAL-WEB-OK.pdf" target="_blank"><em>Intel·ligència Artificial. Decisions Automatitzades a Catalunya</em></a>. La periodista Karma Peiró recull a l’estudi més de cinquanta exemples d’usos d’algorismes de decisió automatitzada (ADA) a Catalunya i que, <a href="/2020/02/14/inteligencia-artificial-catalunya-algoritmes-invisibles/">en molts casos, han passat desapercebuts per a la majoria de la població tot i intervenir en decisions sovint sensibles</a>: per exemple, extradir migrants, concedir ajuts socials, predir el risc de reincidència d’un pres o advertir què ha après i què no ha après un alumne a l’escola. El que passa és que si les màquines s’entrenen amb prou dades fiables, els ADA poden facilitar-nos enormement la vida; però si es nodreixen amb informació deficient i esbiaixada, <a href="/2020/01/03/intelligencia-artificial-els-dilemes-etics-del-2020/">els resultats poden conduir a errors o a decisions discriminatòries</a>. Per això el naixement, aquest dilluns, de l&#8217;Observatori d&#8217;Ètica en Intel·ligència Artificial de Catalunya és una bona notícia.</p>
+<p>“L’evolució tecnològica és tan àmplia, profunda i veloç que els éssers humans no som capaços d’anticipar com s&#8217;incorporarà a les nostres vides”, afirmava Maria Àngels Barbarà, directora de l’Autoritat Catalana de Protecció de Dades, a l’informe <a rel="noreferrer noopener" href="https://apdcat.gencat.cat/web/.content/04-actualitat/noticies/documents/INFORME-INTELLIGENCIA-ARTIFICIAL-FINAL-WEB-OK.pdf" target="_blank"><em>Intel·ligència Artificial. Decisions Automatitzades a Catalunya</em></a>. La periodista Karma Peiró recull a l’estudi més de cinquanta exemples d’usos d’algorismes de decisió automatitzada (ADA) a Catalunya i que, <a href="/arxiu/2020/02/14/inteligencia-artificial-catalunya-algoritmes-invisibles/">en molts casos, han passat desapercebuts per a la majoria de la població tot i intervenir en decisions sovint sensibles</a>: per exemple, extradir migrants, concedir ajuts socials, predir el risc de reincidència d’un pres o advertir què ha après i què no ha après un alumne a l’escola. El que passa és que si les màquines s’entrenen amb prou dades fiables, els ADA poden facilitar-nos enormement la vida; però si es nodreixen amb informació deficient i esbiaixada, <a href="/arxiu/2020/01/03/intelligencia-artificial-els-dilemes-etics-del-2020/">els resultats poden conduir a errors o a decisions discriminatòries</a>. Per això el naixement, aquest dilluns, de l&#8217;Observatori d&#8217;Ètica en Intel·ligència Artificial de Catalunya és una bona notícia.</p>
 
 
 
@@ -897,7 +897,7 @@
 
 
 
-<p>El tret de sortida de l’Observatori l’han donat aquest matí el conseller de Polítiques Digitals, Jordi Puigneró, i el rector de la UdG, Quim Salvi, entre altres representants del Govern i la universitat, que han presentat el nou organisme en un acte telemàtic amb la intervenció de Karma Peiró i de la <a href="/2020/05/29/distopies-tecnologiques-per-jutjar-el-dema/">professora d’Investigació de l’Institut de Robòtica (CSIC-UPC) i escriptora Carme Torras</a>.</p>
+<p>El tret de sortida de l’Observatori l’han donat aquest matí el conseller de Polítiques Digitals, Jordi Puigneró, i el rector de la UdG, Quim Salvi, entre altres representants del Govern i la universitat, que han presentat el nou organisme en un acte telemàtic amb la intervenció de Karma Peiró i de la <a href="/arxiu/2020/05/29/distopies-tecnologiques-per-jutjar-el-dema/">professora d’Investigació de l’Institut de Robòtica (CSIC-UPC) i escriptora Carme Torras</a>.</p>
 
 
 
@@ -905,7 +905,7 @@
 
 
 
-<p>Els intents de regular la intel·ligència artificial des d’una mirada ètica persegueixen l’evolució tecnològica, però de moment no l’atrapen. El febrer, la presidenta de la Comissió Europea (CE), Ursula Von der Leyen, va presentar un pla per regular la IA i recuperar la sobirania digital davant els gegants tecnològics, tot i que les veus crítiques li van retreure poca concreció. A l’abril del 2019, un grup d’experts d’alt nivell de la CE havia fet públiques unes Directrius Ètiques per a una IA Confiable (<em>Ethics Guidelines for Trustworthy AI</em>). Poc després, el professor de filosofia de la Universitat de Mainz (Alemanya) Thomas Metzinger, que va formar part del grup d’experts, va denunciar al diari <em>Der Tagesspiegel</em> que “<a href="/2020/02/15/etica-inteligencia-artificial-maquillatge/">el relat de la Intel·ligència Artificial confiable pretén eixamplar els mercats futurs</a> i utilitzar els debats sobre Ètica com un bell decorat públic per a una estratègia d’inversió a gran escala”. Per això, cal prendre consciència que la revisió ètica de la IA necessita molt més que una declaració de bones intencions.</p>
+<p>Els intents de regular la intel·ligència artificial des d’una mirada ètica persegueixen l’evolució tecnològica, però de moment no l’atrapen. El febrer, la presidenta de la Comissió Europea (CE), Ursula Von der Leyen, va presentar un pla per regular la IA i recuperar la sobirania digital davant els gegants tecnològics, tot i que les veus crítiques li van retreure poca concreció. A l’abril del 2019, un grup d’experts d’alt nivell de la CE havia fet públiques unes Directrius Ètiques per a una IA Confiable (<em>Ethics Guidelines for Trustworthy AI</em>). Poc després, el professor de filosofia de la Universitat de Mainz (Alemanya) Thomas Metzinger, que va formar part del grup d’experts, va denunciar al diari <em>Der Tagesspiegel</em> que “<a href="/arxiu/2020/02/15/etica-inteligencia-artificial-maquillatge/">el relat de la Intel·ligència Artificial confiable pretén eixamplar els mercats futurs</a> i utilitzar els debats sobre Ètica com un bell decorat públic per a una estratègia d’inversió a gran escala”. Per això, cal prendre consciència que la revisió ètica de la IA necessita molt més que una declaració de bones intencions.</p>
 ]]></content:encoded>
 					
 		
@@ -913,8 +913,8 @@
 		<post-id xmlns="com-wordpress:feed-additions:1">1463</post-id>	</item>
 		<item>
 		<title>La pandèmia dispara l’activitat il·legal al web fosc</title>
-		<link>/2020/06/25/pandemia-dispara-activitat-ilegal-web-fosc/</link>
-					<comments>/2020/06/25/pandemia-dispara-activitat-ilegal-web-fosc/#comments</comments>
+		<link>https://latecnologa.github.io/arxiu/2020/06/25/pandemia-dispara-activitat-ilegal-web-fosc/</link>
+					<comments>https://latecnologa.github.io/arxiu/2020/06/25/pandemia-dispara-activitat-ilegal-web-fosc/#comments</comments>
 		
 		<dc:creator><![CDATA[Anna Schnabel]]></dc:creator>
 		<pubDate>Thu, 25 Jun 2020 16:10:16 +0000</pubDate>
@@ -950,7 +950,7 @@
 
 
 
-<figure class="wp-block-image size-large"><img loading="lazy" width="615" height="327" src="/wp-content/uploads/2020/06/image.png" alt="" class="wp-image-1447" srcset="/wp-content/uploads/2020/06/image.png 615w, /wp-content/uploads/2020/06/image-300x160.png 300w" sizes="(max-width: 615px) 100vw, 615px" /><figcaption>The Tor Project.</figcaption></figure>
+<figure class="wp-block-image size-large"><img loading="lazy" width="615" height="327" src="/arxiu/wp-content/uploads/2020/06/image.png" alt="" class="wp-image-1447" srcset="/arxiu/wp-content/uploads/2020/06/image.png 615w, /arxiu/wp-content/uploads/2020/06/image-300x160.png 300w" sizes="(max-width: 615px) 100vw, 615px" /><figcaption>The Tor Project.</figcaption></figure>
 
 
 
@@ -982,26 +982,26 @@
 
 
 
-<p>Perseguir els delinqüents del web fosc és una cursa d’obstacles quan l’anonimat s’interposa entre aquests i la policia, que normalment disposa de pocs recursos si no compta amb l’ajuda d’organismes internacionals com l’Europol o empreses privades de seguretat. Per això, governs de tot el món han intentat prohibir els servidors xifrats; un fet al qual s’hi oposen activistes, alertadors, periodistes o persones que, simplement, volen evitar que les dades de navegació caiguin en mans dels governs o les grans corporacions: &#8220;La privacitat sempre és prioritària. És un dret que ens permet desenvolupar les nostres idees, saber qui som i com volem presentar-nos al món&#8221;, <a href="/2020/06/14/silvia-puglisi-the-tor-project/">remarcava l&#8217;enginyera informàtica Silvia Puglisi, de <em>The Tor Project</em>, en una entrevista recent a <em>La Tecnòloga</em></a>.</p>
+<p>Perseguir els delinqüents del web fosc és una cursa d’obstacles quan l’anonimat s’interposa entre aquests i la policia, que normalment disposa de pocs recursos si no compta amb l’ajuda d’organismes internacionals com l’Europol o empreses privades de seguretat. Per això, governs de tot el món han intentat prohibir els servidors xifrats; un fet al qual s’hi oposen activistes, alertadors, periodistes o persones que, simplement, volen evitar que les dades de navegació caiguin en mans dels governs o les grans corporacions: &#8220;La privacitat sempre és prioritària. És un dret que ens permet desenvolupar les nostres idees, saber qui som i com volem presentar-nos al món&#8221;, <a href="/arxiu/2020/06/14/silvia-puglisi-the-tor-project/">remarcava l&#8217;enginyera informàtica Silvia Puglisi, de <em>The Tor Project</em>, en una entrevista recent a <em>La Tecnòloga</em></a>.</p>
 
 
 
-<p>Així, en un país amb llibertats restringides, utilitzar el web fosc permet esquivar la censura, tot i que, segons l’investigador especialitzat en aquest àmbit Eric Jardine, els navegadors anònims també s’han popularitzat a les democràcies liberals arran d’una creixent preocupació per la privacitat. De fet, el pic més alt d’usuaris de Tor va coincidir amb l’inici de les revelacions sobre l&#8217;<a href="/2019/11/16/edward-snowden-project-tor/">espionatge massiu de l&#8217;Agència de Seguretat Nacional (NSA) d’Edward Snowden</a>, passant en tan sols un mes d’<a rel="noreferrer noopener" href="https://metrics.torproject.org/userstats-relay-country.html?start=2013-01-01&amp;end=2014-06-08&amp;country=all&amp;events=off" target="_blank">uns 800 mil usuaris a gairebé sis milions, el 18 de setembre del 2013</a>.&nbsp;</p>
+<p>Així, en un país amb llibertats restringides, utilitzar el web fosc permet esquivar la censura, tot i que, segons l’investigador especialitzat en aquest àmbit Eric Jardine, els navegadors anònims també s’han popularitzat a les democràcies liberals arran d’una creixent preocupació per la privacitat. De fet, el pic més alt d’usuaris de Tor va coincidir amb l’inici de les revelacions sobre l&#8217;<a href="/arxiu/2019/11/16/edward-snowden-project-tor/">espionatge massiu de l&#8217;Agència de Seguretat Nacional (NSA) d’Edward Snowden</a>, passant en tan sols un mes d’<a rel="noreferrer noopener" href="https://metrics.torproject.org/userstats-relay-country.html?start=2013-01-01&amp;end=2014-06-08&amp;country=all&amp;events=off" target="_blank">uns 800 mil usuaris a gairebé sis milions, el 18 de setembre del 2013</a>.&nbsp;</p>
 
 
 
-<figure class="wp-block-image size-large"><img loading="lazy" width="608" height="325" src="/wp-content/uploads/2020/06/image-1.png" alt="" class="wp-image-1448" srcset="/wp-content/uploads/2020/06/image-1.png 608w, /wp-content/uploads/2020/06/image-1-300x160.png 300w" sizes="(max-width: 608px) 100vw, 608px" /><figcaption>The Tor Project.</figcaption></figure>
+<figure class="wp-block-image size-large"><img loading="lazy" width="608" height="325" src="/arxiu/wp-content/uploads/2020/06/image-1.png" alt="" class="wp-image-1448" srcset="/arxiu/wp-content/uploads/2020/06/image-1.png 608w, /arxiu/wp-content/uploads/2020/06/image-1-300x160.png 300w" sizes="(max-width: 608px) 100vw, 608px" /><figcaption>The Tor Project.</figcaption></figure>
 ]]></content:encoded>
 					
-					<wfw:commentRss>/2020/06/25/pandemia-dispara-activitat-ilegal-web-fosc/feed/</wfw:commentRss>
+					<wfw:commentRss>https://latecnologa.github.io/arxiu/2020/06/25/pandemia-dispara-activitat-ilegal-web-fosc/feed/index.xml</wfw:commentRss>
 			<slash:comments>1</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">1446</post-id>	</item>
 		<item>
 		<title>Silvia Puglisi, de The Tor Project: “El principal paper de Tor és ajudar a persones en risc de censura per fer alguna cosa tan simple com llegir el diari”</title>
-		<link>/2020/06/14/silvia-puglisi-the-tor-project/</link>
-					<comments>/2020/06/14/silvia-puglisi-the-tor-project/#comments</comments>
+		<link>https://latecnologa.github.io/arxiu/2020/06/14/silvia-puglisi-the-tor-project/</link>
+					<comments>https://latecnologa.github.io/arxiu/2020/06/14/silvia-puglisi-the-tor-project/#comments</comments>
 		
 		<dc:creator><![CDATA[Anna Schnabel]]></dc:creator>
 		<pubDate>Sat, 13 Jun 2020 23:37:49 +0000</pubDate>
@@ -1080,7 +1080,7 @@
 
 
 <figure class="wp-block-embed-wordpress wp-block-embed is-type-wp-embed is-provider-la-tecnologa"><div class="wp-block-embed__wrapper">
-<blockquote class="wp-embedded-content" data-secret="oW2fvqmDJi"><a href="/2019/11/16/edward-snowden-project-tor/">Snowden: &#8220;Tor [The Onion Router] feia plorar els espies&#8221;</a></blockquote><iframe class="wp-embedded-content" sandbox="allow-scripts" security="restricted" title="&#8220;Snowden: &#8220;Tor [The Onion Router] feia plorar els espies&#8221;&#8221; &#8212; La Tecnòloga" src="/2019/11/16/edward-snowden-project-tor/embed/#?secret=oW2fvqmDJi" data-secret="oW2fvqmDJi" width="600" height="338" frameborder="0" marginwidth="0" marginheight="0" scrolling="no"></iframe>
+<blockquote class="wp-embedded-content" data-secret="oW2fvqmDJi"><a href="/arxiu/2019/11/16/edward-snowden-project-tor/">Snowden: &#8220;Tor [The Onion Router] feia plorar els espies&#8221;</a></blockquote><iframe class="wp-embedded-content" sandbox="allow-scripts" security="restricted" title="&#8220;Snowden: &#8220;Tor [The Onion Router] feia plorar els espies&#8221;&#8221; &#8212; La Tecnòloga" src="/arxiu/2019/11/16/edward-snowden-project-tor/embed/#?secret=oW2fvqmDJi" data-secret="oW2fvqmDJi" width="600" height="338" frameborder="0" marginwidth="0" marginheight="0" scrolling="no"></iframe>
 </div></figure>
 
 
@@ -1150,11 +1150,11 @@
 
 
 <figure class="wp-block-embed-wordpress wp-block-embed is-type-wp-embed is-provider-la-tecnologa"><div class="wp-block-embed__wrapper">
-<blockquote class="wp-embedded-content" data-secret="JukvFXNqFg"><a href="/2020/02/19/10-motius-resistencia-digital/">10 motius per practicar la &#8216;Resistència Digital&#8217;</a></blockquote><iframe class="wp-embedded-content" sandbox="allow-scripts" security="restricted" title="&#8220;10 motius per practicar la &#8216;Resistència Digital&#8217;&#8221; &#8212; La Tecnòloga" src="/2020/02/19/10-motius-resistencia-digital/embed/#?secret=JukvFXNqFg" data-secret="JukvFXNqFg" width="600" height="338" frameborder="0" marginwidth="0" marginheight="0" scrolling="no"></iframe>
+<blockquote class="wp-embedded-content" data-secret="JukvFXNqFg"><a href="/arxiu/2020/02/19/10-motius-resistencia-digital/">10 motius per practicar la &#8216;Resistència Digital&#8217;</a></blockquote><iframe class="wp-embedded-content" sandbox="allow-scripts" security="restricted" title="&#8220;10 motius per practicar la &#8216;Resistència Digital&#8217;&#8221; &#8212; La Tecnòloga" src="/arxiu/2020/02/19/10-motius-resistencia-digital/embed/#?secret=JukvFXNqFg" data-secret="JukvFXNqFg" width="600" height="338" frameborder="0" marginwidth="0" marginheight="0" scrolling="no"></iframe>
 </div></figure>
 ]]></content:encoded>
 					
-					<wfw:commentRss>/2020/06/14/silvia-puglisi-the-tor-project/feed/</wfw:commentRss>
+					<wfw:commentRss>https://latecnologa.github.io/arxiu/2020/06/14/silvia-puglisi-the-tor-project/feed/index.xml</wfw:commentRss>
 			<slash:comments>2</slash:comments>
 		
 		

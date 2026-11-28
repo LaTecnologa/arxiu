@@ -12,8 +12,8 @@
 
 <channel>
 	<title>Codi Obert &#8211; La Tecnòloga</title>
-	<atom:link href="/tag/codi-obert/feed/" rel="self" type="application/rss+xml" />
-	<link>/</link>
+	<atom:link href="/arxiu/tag/codi-obert/feed/index.xml" rel="self" type="application/rss+xml" />
+	<link>https://latecnologa.github.io/arxiu/</link>
 	<description>La revista tecnològica digital en català</description>
 	<lastBuildDate>Fri, 08 May 2020 16:14:49 +0000</lastBuildDate>
 	<language>ca</language>
@@ -24,16 +24,16 @@
 	<generator>https://wordpress.org/?v=5.8.2</generator>
 
 <image>
-	<url>/wp-content/uploads/2019/10/icona_64_fons_trans.png</url>
+	<url>https://latecnologa.github.io/arxiu/wp-content/uploads/2019/10/icona_64_fons_trans.png</url>
 	<title>Codi Obert &#8211; La Tecnòloga</title>
-	<link>/</link>
+	<link>https://latecnologa.github.io/arxiu/</link>
 	<width>32</width>
 	<height>32</height>
 </image> 
 <site xmlns="com-wordpress:feed-additions:1">177489427</site>	<item>
 		<title>PyData: La comunitat que impulsa el Software Científic Lliure també es reuneix a Mallorca</title>
-		<link>/2020/01/23/pydata-mallorca-2020-software-lliure-cientific/</link>
-					<comments>/2020/01/23/pydata-mallorca-2020-software-lliure-cientific/#comments</comments>
+		<link>https://latecnologa.github.io/arxiu/2020/01/23/pydata-mallorca-2020-software-lliure-cientific/</link>
+					<comments>https://latecnologa.github.io/arxiu/2020/01/23/pydata-mallorca-2020-software-lliure-cientific/#comments</comments>
 		
 		<dc:creator><![CDATA[Carles Sala i Anna Schnabel]]></dc:creator>
 		<pubDate>Thu, 23 Jan 2020 13:07:23 +0000</pubDate>
@@ -55,7 +55,7 @@
 
 
 
-<figure class="wp-block-image size-large"><img loading="lazy" width="1019" height="619" src="/wp-content/uploads/2020/01/image.png" alt="" class="wp-image-676" srcset="/wp-content/uploads/2020/01/image.png 1019w, /wp-content/uploads/2020/01/image-300x182.png 300w, /wp-content/uploads/2020/01/image-768x467.png 768w" sizes="(max-width: 1019px) 100vw, 1019px" /></figure>
+<figure class="wp-block-image size-large"><img loading="lazy" width="1019" height="619" src="/arxiu/wp-content/uploads/2020/01/image.png" alt="" class="wp-image-676" srcset="/arxiu/wp-content/uploads/2020/01/image.png 1019w, /arxiu/wp-content/uploads/2020/01/image-300x182.png 300w, /arxiu/wp-content/uploads/2020/01/image-768x467.png 768w" sizes="(max-width: 1019px) 100vw, 1019px" /></figure>
 
 
 
@@ -70,7 +70,7 @@
 <p>El terme de &#8216;Programari Lliure&#8217; (que prové de l&#8217;anglès <em>Free Software</em>) va ser encunyat el 1985 per Richard Stallman, aleshores investigador del MIT, que potseriorment va crear l&#8217;ONG <a rel="noreferrer noopener" aria-label=" (opens in a new tab)" href="https://www.fsf.org/" target="_blank">Free Software Foundation</a>. L&#8217;organització té l&#8217;objectiu de garantir la llibertat d&#8217;executar el programari, estudiar-lo i modificar-lo sense impediments. Independentment de la llicència i el llenguatge, els desenvolupadors de programari lliure creen, comparteixen i modifiquen el codi font junts. I treballar un codi de manera conjunta significa moltes coses: transparència, franquesa i cooperació són paraules que sovint esmenten els desenvolupadors. A diferència de les aplicacions privades, que impedeixen verificar si el seu funcionament real es correspon de manera exacta amb allò exposat en la descripció, el codi obert permet la seva revisió per part de la comunitat.</p>
 ]]></content:encoded>
 					
-					<wfw:commentRss>/2020/01/23/pydata-mallorca-2020-software-lliure-cientific/feed/</wfw:commentRss>
+					<wfw:commentRss>https://latecnologa.github.io/arxiu/2020/01/23/pydata-mallorca-2020-software-lliure-cientific/feed/index.xml</wfw:commentRss>
 			<slash:comments>1</slash:comments>
 		
 		

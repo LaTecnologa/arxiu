@@ -12,8 +12,8 @@
 
 <channel>
 	<title>Text generator &#8211; La Tecnòloga</title>
-	<atom:link href="/tag/text-generator/feed/" rel="self" type="application/rss+xml" />
-	<link>/</link>
+	<atom:link href="/arxiu/tag/text-generator/feed/index.xml" rel="self" type="application/rss+xml" />
+	<link>https://latecnologa.github.io/arxiu/</link>
 	<description>La revista tecnològica digital en català</description>
 	<lastBuildDate>Fri, 08 May 2020 16:34:08 +0000</lastBuildDate>
 	<language>ca</language>
@@ -24,16 +24,16 @@
 	<generator>https://wordpress.org/?v=5.8.2</generator>
 
 <image>
-	<url>/wp-content/uploads/2019/10/icona_64_fons_trans.png</url>
+	<url>https://latecnologa.github.io/arxiu/wp-content/uploads/2019/10/icona_64_fons_trans.png</url>
 	<title>Text generator &#8211; La Tecnòloga</title>
-	<link>/</link>
+	<link>https://latecnologa.github.io/arxiu/</link>
 	<width>32</width>
 	<height>32</height>
 </image> 
 <site xmlns="com-wordpress:feed-additions:1">177489427</site>	<item>
 		<title>OpenAI allibera un generador intel·ligent de text que considerava massa perillós</title>
-		<link>/2019/11/12/openai-allibera-un-generador-intelligent-de-text-que-considerava-massa-perillos/</link>
-					<comments>/2019/11/12/openai-allibera-un-generador-intelligent-de-text-que-considerava-massa-perillos/#comments</comments>
+		<link>https://latecnologa.github.io/arxiu/2019/11/12/openai-allibera-un-generador-intelligent-de-text-que-considerava-massa-perillos/</link>
+					<comments>https://latecnologa.github.io/arxiu/2019/11/12/openai-allibera-un-generador-intelligent-de-text-que-considerava-massa-perillos/#comments</comments>
 		
 		<dc:creator><![CDATA[Carles Sala]]></dc:creator>
 		<pubDate>Tue, 12 Nov 2019 12:13:44 +0000</pubDate>
@@ -73,7 +73,7 @@
 
 
 
-<div class="wp-block-image"><figure class="aligncenter is-resized"><img loading="lazy" src="/wp-content/uploads/2019/11/image-2.png" alt="" class="wp-image-318" width="557" height="497" srcset="/wp-content/uploads/2019/11/image-2.png 626w, /wp-content/uploads/2019/11/image-2-300x268.png 300w" sizes="(max-width: 557px) 100vw, 557px" /><figcaption>GPT-2 és capaç d&#8217;entendre el context i fins i tot continuar el diàleg entre personatges</figcaption></figure></div>
+<div class="wp-block-image"><figure class="aligncenter is-resized"><img loading="lazy" src="/arxiu/wp-content/uploads/2019/11/image-2.png" alt="" class="wp-image-318" width="557" height="497" srcset="/arxiu/wp-content/uploads/2019/11/image-2.png 626w, /arxiu/wp-content/uploads/2019/11/image-2-300x268.png 300w" sizes="(max-width: 557px) 100vw, 557px" /><figcaption>GPT-2 és capaç d&#8217;entendre el context i fins i tot continuar el diàleg entre personatges</figcaption></figure></div>
 
 
 
@@ -81,7 +81,7 @@
 
 
 
-<div class="wp-block-image"><figure class="aligncenter is-resized"><img loading="lazy" src="/wp-content/uploads/2019/11/image-1.png" alt="" class="wp-image-315" width="496" height="383" srcset="/wp-content/uploads/2019/11/image-1.png 605w, /wp-content/uploads/2019/11/image-1-300x232.png 300w, /wp-content/uploads/2019/11/image-1-520x400.png 520w" sizes="(max-width: 496px) 100vw, 496px" /><figcaption>GPT-2 és fins i tot capaç de generar codi font amb una certa coherència, però sense cap utilitat real.</figcaption></figure></div>
+<div class="wp-block-image"><figure class="aligncenter is-resized"><img loading="lazy" src="/arxiu/wp-content/uploads/2019/11/image-1.png" alt="" class="wp-image-315" width="496" height="383" srcset="/arxiu/wp-content/uploads/2019/11/image-1.png 605w, /arxiu/wp-content/uploads/2019/11/image-1-300x232.png 300w, /arxiu/wp-content/uploads/2019/11/image-1-520x400.png 520w" sizes="(max-width: 496px) 100vw, 496px" /><figcaption>GPT-2 és fins i tot capaç de generar codi font amb una certa coherència, però sense cap utilitat real.</figcaption></figure></div>
 
 
 
@@ -111,7 +111,7 @@
 
 
 
-<ol><li><strong>GPT-2 produeix resultats convincents.</strong> A mida que s’alliberaven les versions, la Universitat de Cornell feia enquestes per comprovar si els textos generats resultaven prou convincents. El model complet té una credibilitat de 6.91 sobre 10, mentre que les versions anteriors, més reduïdes, van tenir puntuacions d’entre 6.07 i 6.72.</li><li><strong>GPT-2 pot ser modificat per fer-ne un mal ús.</strong> Investigadors del Middlebury Institute of International Studies’ Center on Terrorism, Extremism, and Counterterrorism (CTEC) han demostrat que el sistema es pot modificar per tal de generar massivament propaganda sintètica convincent enfocada a ideologies extremistes, com la supremacia blanca o el gihadisme islàmic. Tot i així, malgrat que els sistemes de detecció automàtics encara no són prou robustos, asseguren que el desenvolupament d&#8217;eines que assisteixin als humans a detectar textos sintètics és viable.</li><li><strong>És difícil de detectar.</strong> OpenAI ha desenvolupat un altre model especialitzat en la detecció de textos generats per GPT-2. Aquest assoleix un encert del 95%, però els investigadors consideren que aquest resultat encara no és prou bo com per considerar que té prous garanties. Per aquest motiu, també <a rel="noreferrer noopener" aria-label=" (s'obre en una nova pestanya)" href="https://github.com/openai/gpt-2-output-dataset/tree/master/detector" target="_blank">han publicat el model de detecció</a>, així com les dades que han fet servir per al seu desenvolupament, amb l’esperança que altres investigadors puguin millorar els seus resultats.</li><li><strong>Encara no han detectat cap mal ús.</strong> Tot i que consideren que el sistema podria utilitzar-se amb males intencions, encara no han observat cap cas. A més, admeten que, tot i no fer públic el model complet, qualsevol interessat en fer-ne un mal ús podria reproduir els seus passos i generar la seva pròpia versió.</li><li><strong>Cal estandaritzar l’estudi del biaix.</strong> OpenAI ha estat intentant avaluar si el model està esbiaixat i, per tant, pot generar <a href="/2019/11/11/algoritmes-esbiaixats-maquines-que-no-fan-justicia/">textos amb desviacions ètiques per raons de gènere, raça o religió</a>. Els investigadors han fet públics els resultats d’aquesta anàlisi, però també subratllen que és insuficient degut a l’absència de metodologies i marcs de treball estandarditzats per fer aquest tipus d’avaluacions.</li></ol>
+<ol><li><strong>GPT-2 produeix resultats convincents.</strong> A mida que s’alliberaven les versions, la Universitat de Cornell feia enquestes per comprovar si els textos generats resultaven prou convincents. El model complet té una credibilitat de 6.91 sobre 10, mentre que les versions anteriors, més reduïdes, van tenir puntuacions d’entre 6.07 i 6.72.</li><li><strong>GPT-2 pot ser modificat per fer-ne un mal ús.</strong> Investigadors del Middlebury Institute of International Studies’ Center on Terrorism, Extremism, and Counterterrorism (CTEC) han demostrat que el sistema es pot modificar per tal de generar massivament propaganda sintètica convincent enfocada a ideologies extremistes, com la supremacia blanca o el gihadisme islàmic. Tot i així, malgrat que els sistemes de detecció automàtics encara no són prou robustos, asseguren que el desenvolupament d&#8217;eines que assisteixin als humans a detectar textos sintètics és viable.</li><li><strong>És difícil de detectar.</strong> OpenAI ha desenvolupat un altre model especialitzat en la detecció de textos generats per GPT-2. Aquest assoleix un encert del 95%, però els investigadors consideren que aquest resultat encara no és prou bo com per considerar que té prous garanties. Per aquest motiu, també <a rel="noreferrer noopener" aria-label=" (s'obre en una nova pestanya)" href="https://github.com/openai/gpt-2-output-dataset/tree/master/detector" target="_blank">han publicat el model de detecció</a>, així com les dades que han fet servir per al seu desenvolupament, amb l’esperança que altres investigadors puguin millorar els seus resultats.</li><li><strong>Encara no han detectat cap mal ús.</strong> Tot i que consideren que el sistema podria utilitzar-se amb males intencions, encara no han observat cap cas. A més, admeten que, tot i no fer públic el model complet, qualsevol interessat en fer-ne un mal ús podria reproduir els seus passos i generar la seva pròpia versió.</li><li><strong>Cal estandaritzar l’estudi del biaix.</strong> OpenAI ha estat intentant avaluar si el model està esbiaixat i, per tant, pot generar <a href="/arxiu/2019/11/11/algoritmes-esbiaixats-maquines-que-no-fan-justicia/">textos amb desviacions ètiques per raons de gènere, raça o religió</a>. Els investigadors han fet públics els resultats d’aquesta anàlisi, però també subratllen que és insuficient degut a l’absència de metodologies i marcs de treball estandarditzats per fer aquest tipus d’avaluacions.</li></ol>
 
 
 
@@ -130,7 +130,7 @@
 <p><br></p>
 ]]></content:encoded>
 					
-					<wfw:commentRss>/2019/11/12/openai-allibera-un-generador-intelligent-de-text-que-considerava-massa-perillos/feed/</wfw:commentRss>
+					<wfw:commentRss>https://latecnologa.github.io/arxiu/2019/11/12/openai-allibera-un-generador-intelligent-de-text-que-considerava-massa-perillos/feed/index.xml</wfw:commentRss>
 			<slash:comments>1</slash:comments>
 		
 		

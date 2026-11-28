@@ -12,8 +12,8 @@
 
 <channel>
 	<title>Mineria de Dades &#8211; La Tecnòloga</title>
-	<atom:link href="/tag/mineria-de-dades/feed/" rel="self" type="application/rss+xml" />
-	<link>/</link>
+	<atom:link href="/arxiu/tag/mineria-de-dades/feed/index.xml" rel="self" type="application/rss+xml" />
+	<link>https://latecnologa.github.io/arxiu/</link>
 	<description>La revista tecnològica digital en català</description>
 	<lastBuildDate>Sat, 27 Nov 2021 21:24:04 +0000</lastBuildDate>
 	<language>ca</language>
@@ -24,15 +24,15 @@
 	<generator>https://wordpress.org/?v=5.8.2</generator>
 
 <image>
-	<url>/wp-content/uploads/2019/10/icona_64_fons_trans.png</url>
+	<url>https://latecnologa.github.io/arxiu/wp-content/uploads/2019/10/icona_64_fons_trans.png</url>
 	<title>Mineria de Dades &#8211; La Tecnòloga</title>
-	<link>/</link>
+	<link>https://latecnologa.github.io/arxiu/</link>
 	<width>32</width>
 	<height>32</height>
 </image> 
 <site xmlns="com-wordpress:feed-additions:1">177489427</site>	<item>
 		<title>Què és la mineria de dades?</title>
-		<link>/2020/09/28/que-es-la-mineria-de-dades/</link>
+		<link>https://latecnologa.github.io/arxiu/2020/09/28/que-es-la-mineria-de-dades/</link>
 		
 		<dc:creator><![CDATA[Termcat]]></dc:creator>
 		<pubDate>Mon, 28 Sep 2020 08:40:12 +0000</pubDate>

@@ -12,8 +12,8 @@
 
 <channel>
 	<title>Disseny &#8211; La Tecnòloga</title>
-	<atom:link href="/tag/disseny/feed/" rel="self" type="application/rss+xml" />
-	<link>/</link>
+	<atom:link href="/arxiu/tag/disseny/feed/index.xml" rel="self" type="application/rss+xml" />
+	<link>https://latecnologa.github.io/arxiu/</link>
 	<description>La revista tecnològica digital en català</description>
 	<lastBuildDate>Sat, 27 Nov 2021 21:24:05 +0000</lastBuildDate>
 	<language>ca</language>
@@ -24,16 +24,16 @@
 	<generator>https://wordpress.org/?v=5.8.2</generator>
 
 <image>
-	<url>/wp-content/uploads/2019/10/icona_64_fons_trans.png</url>
+	<url>https://latecnologa.github.io/arxiu/wp-content/uploads/2019/10/icona_64_fons_trans.png</url>
 	<title>Disseny &#8211; La Tecnòloga</title>
-	<link>/</link>
+	<link>https://latecnologa.github.io/arxiu/</link>
 	<width>32</width>
 	<height>32</height>
 </image> 
 <site xmlns="com-wordpress:feed-additions:1">177489427</site>	<item>
 		<title>Apunts per a una ètica de la tecnologia</title>
-		<link>/2020/07/17/apunts-etica-de-la-tecnologia-luis-montero/</link>
-					<comments>/2020/07/17/apunts-etica-de-la-tecnologia-luis-montero/#comments</comments>
+		<link>https://latecnologa.github.io/arxiu/2020/07/17/apunts-etica-de-la-tecnologia-luis-montero/</link>
+					<comments>https://latecnologa.github.io/arxiu/2020/07/17/apunts-etica-de-la-tecnologia-luis-montero/#comments</comments>
 		
 		<dc:creator><![CDATA[Luis Montero]]></dc:creator>
 		<pubDate>Fri, 17 Jul 2020 16:41:47 +0000</pubDate>
@@ -74,11 +74,11 @@
 
 
 
-<p class="has-small-font-size">Luis Montero va néixer el 65. Va estudiar Filosofia a la UNED i Publicitat a la Complutense. Ha estat guia turístic, creatiu publicitari i consultor estratègic. Ha viscut a Madrid, Nova York, Londres, Frankfurt, Marràqueix, Benarés i ara a Palma. Ha escrit les novel·les de ciència-ficció <em>Artrópodos</em>, <em>Feliz Año Nuevo</em> i <em>Clon</em> i els assajos sobre ontotecnologia <em>Mundo-hecho</em> i <a href="/2020/05/23/una-antropologia-del-futur/"><em>Dejad que las máquinas vengan a mí</em></a>. D&#8217;aquí a dues setmanes apareix <em>El diseño de nosotros mismos</em>. Una lectura filosòfica del disseny. Llibre que complementa i aprofundeix en algunes de les notes aquí publicades. A més ha publicat en diversos mitjans, <em>La Tecnòloga</em> entre ells, on va aparèixer el diàleg <a href="/2020/04/28/luis-montero-maquines-logica-occidental-masculina-domini/">D&#8217;humans, màquines i altres éssers que senten</a>. Últimament procura gaudir de la vida i anar amb bicicleta.</p>
+<p class="has-small-font-size">Luis Montero va néixer el 65. Va estudiar Filosofia a la UNED i Publicitat a la Complutense. Ha estat guia turístic, creatiu publicitari i consultor estratègic. Ha viscut a Madrid, Nova York, Londres, Frankfurt, Marràqueix, Benarés i ara a Palma. Ha escrit les novel·les de ciència-ficció <em>Artrópodos</em>, <em>Feliz Año Nuevo</em> i <em>Clon</em> i els assajos sobre ontotecnologia <em>Mundo-hecho</em> i <a href="/arxiu/2020/05/23/una-antropologia-del-futur/"><em>Dejad que las máquinas vengan a mí</em></a>. D&#8217;aquí a dues setmanes apareix <em>El diseño de nosotros mismos</em>. Una lectura filosòfica del disseny. Llibre que complementa i aprofundeix en algunes de les notes aquí publicades. A més ha publicat en diversos mitjans, <em>La Tecnòloga</em> entre ells, on va aparèixer el diàleg <a href="/arxiu/2020/04/28/luis-montero-maquines-logica-occidental-masculina-domini/">D&#8217;humans, màquines i altres éssers que senten</a>. Últimament procura gaudir de la vida i anar amb bicicleta.</p>
 
 
 
-<p class="has-text-align-center">Podeu llegir aquest <a href="/apuntes-etica-de-la-tecnologia-luis-montero/">article en versió original (castellà) en aquest enllaç</a>.</p>
+<p class="has-text-align-center">Podeu llegir aquest <a href="/arxiu/apuntes-etica-de-la-tecnologia-luis-montero/">article en versió original (castellà) en aquest enllaç</a>.</p>
 
 
 
@@ -129,7 +129,7 @@
 
 
 <figure class="wp-block-embed-wordpress wp-block-embed is-type-wp-embed is-provider-la-tecnologa"><div class="wp-block-embed__wrapper">
-<blockquote class="wp-embedded-content" data-secret="31cXVZ5e1Z"><a href="/2020/04/28/luis-montero-maquines-logica-occidental-masculina-domini/">Luis Montero: &#8220;Les màquines reflecteixen la nostra lògica occidental, masculina i de domini del món&#8221;</a></blockquote><iframe class="wp-embedded-content" sandbox="allow-scripts" security="restricted" title="&#8220;Luis Montero: &#8220;Les màquines reflecteixen la nostra lògica occidental, masculina i de domini del món&#8221;&#8221; &#8212; La Tecnòloga" src="/2020/04/28/luis-montero-maquines-logica-occidental-masculina-domini/embed/#?secret=31cXVZ5e1Z" data-secret="31cXVZ5e1Z" width="600" height="338" frameborder="0" marginwidth="0" marginheight="0" scrolling="no"></iframe>
+<blockquote class="wp-embedded-content" data-secret="31cXVZ5e1Z"><a href="/arxiu/2020/04/28/luis-montero-maquines-logica-occidental-masculina-domini/">Luis Montero: &#8220;Les màquines reflecteixen la nostra lògica occidental, masculina i de domini del món&#8221;</a></blockquote><iframe class="wp-embedded-content" sandbox="allow-scripts" security="restricted" title="&#8220;Luis Montero: &#8220;Les màquines reflecteixen la nostra lògica occidental, masculina i de domini del món&#8221;&#8221; &#8212; La Tecnòloga" src="/arxiu/2020/04/28/luis-montero-maquines-logica-occidental-masculina-domini/embed/#?secret=31cXVZ5e1Z" data-secret="31cXVZ5e1Z" width="600" height="338" frameborder="0" marginwidth="0" marginheight="0" scrolling="no"></iframe>
 </div></figure>
 
 
@@ -255,7 +255,7 @@
 
 
 <figure class="wp-block-embed-wordpress wp-block-embed is-type-wp-embed is-provider-la-tecnologa"><div class="wp-block-embed__wrapper">
-<blockquote class="wp-embedded-content" data-secret="ZmfQy5y3la"><a href="/2020/05/23/una-antropologia-del-futur/">Una antropologia del futur</a></blockquote><iframe class="wp-embedded-content" sandbox="allow-scripts" security="restricted" title="&#8220;Una antropologia del futur&#8221; &#8212; La Tecnòloga" src="/2020/05/23/una-antropologia-del-futur/embed/#?secret=ZmfQy5y3la" data-secret="ZmfQy5y3la" width="600" height="338" frameborder="0" marginwidth="0" marginheight="0" scrolling="no"></iframe>
+<blockquote class="wp-embedded-content" data-secret="ZmfQy5y3la"><a href="/arxiu/2020/05/23/una-antropologia-del-futur/">Una antropologia del futur</a></blockquote><iframe class="wp-embedded-content" sandbox="allow-scripts" security="restricted" title="&#8220;Una antropologia del futur&#8221; &#8212; La Tecnòloga" src="/arxiu/2020/05/23/una-antropologia-del-futur/embed/#?secret=ZmfQy5y3la" data-secret="ZmfQy5y3la" width="600" height="338" frameborder="0" marginwidth="0" marginheight="0" scrolling="no"></iframe>
 </div></figure>
 
 
@@ -395,7 +395,7 @@
 <p>Per això avui toca «Deixar de fer» i començar a pensar això que fem.</p>
 ]]></content:encoded>
 					
-					<wfw:commentRss>/2020/07/17/apunts-etica-de-la-tecnologia-luis-montero/feed/</wfw:commentRss>
+					<wfw:commentRss>https://latecnologa.github.io/arxiu/2020/07/17/apunts-etica-de-la-tecnologia-luis-montero/feed/index.xml</wfw:commentRss>
 			<slash:comments>1</slash:comments>
 		
 		

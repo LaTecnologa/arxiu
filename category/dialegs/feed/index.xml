@@ -12,8 +12,8 @@
 
 <channel>
 	<title>Diàlegs &#8211; La Tecnòloga</title>
-	<atom:link href="/category/dialegs/feed/" rel="self" type="application/rss+xml" />
-	<link>/</link>
+	<atom:link href="/arxiu/category/dialegs/feed/index.xml" rel="self" type="application/rss+xml" />
+	<link>https://latecnologa.github.io/arxiu/</link>
 	<description>La revista tecnològica digital en català</description>
 	<lastBuildDate>Sat, 27 Nov 2021 21:24:05 +0000</lastBuildDate>
 	<language>ca</language>
@@ -24,15 +24,15 @@
 	<generator>https://wordpress.org/?v=5.8.2</generator>
 
 <image>
-	<url>/wp-content/uploads/2019/10/icona_64_fons_trans.png</url>
+	<url>https://latecnologa.github.io/arxiu/wp-content/uploads/2019/10/icona_64_fons_trans.png</url>
 	<title>Diàlegs &#8211; La Tecnòloga</title>
-	<link>/</link>
+	<link>https://latecnologa.github.io/arxiu/</link>
 	<width>32</width>
 	<height>32</height>
 </image> 
 <site xmlns="com-wordpress:feed-additions:1">177489427</site>	<item>
 		<title>Teresa López-Pellisa, enderrocant el masclisme des de la cibercultura</title>
-		<link>/2020/09/18/teresa-lopez-pellisa-enderrocant-masclisme-cibercultura/</link>
+		<link>https://latecnologa.github.io/arxiu/2020/09/18/teresa-lopez-pellisa-enderrocant-masclisme-cibercultura/</link>
 		
 		<dc:creator><![CDATA[Anna Schnabel]]></dc:creator>
 		<pubDate>Fri, 18 Sep 2020 17:39:52 +0000</pubDate>
@@ -144,7 +144,7 @@
 
 
 
-<p><strong>Per què hi ha encara tan poques tecnòlogues dones amb relació als homes? </strong><a href="/2020/02/11/mhan-arribat-a-dir-que-som-massa-guapa-per-ser-informatica/"><strong>A la UIB, les dones no arriben al 8,5% del total de matriculats a Enginyeria Informàtica a la Universitat de les Illes Balears i representen com a màxim el 18% dels treballadors amb perfil tècnic del sector digital</strong></a><strong>. Què cal fer per empènyer les dones a intervenir-hi, tenint en compte que la tecnologia tindrà un pes tan gran en la fabricació del futur?</strong></p>
+<p><strong>Per què hi ha encara tan poques tecnòlogues dones amb relació als homes? </strong><a href="/arxiu/2020/02/11/mhan-arribat-a-dir-que-som-massa-guapa-per-ser-informatica/"><strong>A la UIB, les dones no arriben al 8,5% del total de matriculats a Enginyeria Informàtica a la Universitat de les Illes Balears i representen com a màxim el 18% dels treballadors amb perfil tècnic del sector digital</strong></a><strong>. Què cal fer per empènyer les dones a intervenir-hi, tenint en compte que la tecnologia tindrà un pes tan gran en la fabricació del futur?</strong></p>
 
 
 
@@ -172,8 +172,8 @@
 		<post-id xmlns="com-wordpress:feed-additions:1">1601</post-id>	</item>
 		<item>
 		<title>Silvia Puglisi, de The Tor Project: “El principal paper de Tor és ajudar a persones en risc de censura per fer alguna cosa tan simple com llegir el diari”</title>
-		<link>/2020/06/14/silvia-puglisi-the-tor-project/</link>
-					<comments>/2020/06/14/silvia-puglisi-the-tor-project/#comments</comments>
+		<link>https://latecnologa.github.io/arxiu/2020/06/14/silvia-puglisi-the-tor-project/</link>
+					<comments>https://latecnologa.github.io/arxiu/2020/06/14/silvia-puglisi-the-tor-project/#comments</comments>
 		
 		<dc:creator><![CDATA[Anna Schnabel]]></dc:creator>
 		<pubDate>Sat, 13 Jun 2020 23:37:49 +0000</pubDate>
@@ -252,7 +252,7 @@
 
 
 <figure class="wp-block-embed-wordpress wp-block-embed is-type-wp-embed is-provider-la-tecnologa"><div class="wp-block-embed__wrapper">
-<blockquote class="wp-embedded-content" data-secret="oW2fvqmDJi"><a href="/2019/11/16/edward-snowden-project-tor/">Snowden: &#8220;Tor [The Onion Router] feia plorar els espies&#8221;</a></blockquote><iframe class="wp-embedded-content" sandbox="allow-scripts" security="restricted" title="&#8220;Snowden: &#8220;Tor [The Onion Router] feia plorar els espies&#8221;&#8221; &#8212; La Tecnòloga" src="/2019/11/16/edward-snowden-project-tor/embed/#?secret=oW2fvqmDJi" data-secret="oW2fvqmDJi" width="600" height="338" frameborder="0" marginwidth="0" marginheight="0" scrolling="no"></iframe>
+<blockquote class="wp-embedded-content" data-secret="oW2fvqmDJi"><a href="/arxiu/2019/11/16/edward-snowden-project-tor/">Snowden: &#8220;Tor [The Onion Router] feia plorar els espies&#8221;</a></blockquote><iframe class="wp-embedded-content" sandbox="allow-scripts" security="restricted" title="&#8220;Snowden: &#8220;Tor [The Onion Router] feia plorar els espies&#8221;&#8221; &#8212; La Tecnòloga" src="/arxiu/2019/11/16/edward-snowden-project-tor/embed/#?secret=oW2fvqmDJi" data-secret="oW2fvqmDJi" width="600" height="338" frameborder="0" marginwidth="0" marginheight="0" scrolling="no"></iframe>
 </div></figure>
 
 
@@ -322,19 +322,19 @@
 
 
 <figure class="wp-block-embed-wordpress wp-block-embed is-type-wp-embed is-provider-la-tecnologa"><div class="wp-block-embed__wrapper">
-<blockquote class="wp-embedded-content" data-secret="JukvFXNqFg"><a href="/2020/02/19/10-motius-resistencia-digital/">10 motius per practicar la &#8216;Resistència Digital&#8217;</a></blockquote><iframe class="wp-embedded-content" sandbox="allow-scripts" security="restricted" title="&#8220;10 motius per practicar la &#8216;Resistència Digital&#8217;&#8221; &#8212; La Tecnòloga" src="/2020/02/19/10-motius-resistencia-digital/embed/#?secret=JukvFXNqFg" data-secret="JukvFXNqFg" width="600" height="338" frameborder="0" marginwidth="0" marginheight="0" scrolling="no"></iframe>
+<blockquote class="wp-embedded-content" data-secret="JukvFXNqFg"><a href="/arxiu/2020/02/19/10-motius-resistencia-digital/">10 motius per practicar la &#8216;Resistència Digital&#8217;</a></blockquote><iframe class="wp-embedded-content" sandbox="allow-scripts" security="restricted" title="&#8220;10 motius per practicar la &#8216;Resistència Digital&#8217;&#8221; &#8212; La Tecnòloga" src="/arxiu/2020/02/19/10-motius-resistencia-digital/embed/#?secret=JukvFXNqFg" data-secret="JukvFXNqFg" width="600" height="338" frameborder="0" marginwidth="0" marginheight="0" scrolling="no"></iframe>
 </div></figure>
 ]]></content:encoded>
 					
-					<wfw:commentRss>/2020/06/14/silvia-puglisi-the-tor-project/feed/</wfw:commentRss>
+					<wfw:commentRss>https://latecnologa.github.io/arxiu/2020/06/14/silvia-puglisi-the-tor-project/feed/index.xml</wfw:commentRss>
 			<slash:comments>2</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">1422</post-id>	</item>
 		<item>
 		<title>Luis Montero: &#8220;Les màquines reflecteixen la nostra lògica occidental, masculina i de domini del món&#8221;</title>
-		<link>/2020/04/28/luis-montero-maquines-logica-occidental-masculina-domini/</link>
-					<comments>/2020/04/28/luis-montero-maquines-logica-occidental-masculina-domini/#comments</comments>
+		<link>https://latecnologa.github.io/arxiu/2020/04/28/luis-montero-maquines-logica-occidental-masculina-domini/</link>
+					<comments>https://latecnologa.github.io/arxiu/2020/04/28/luis-montero-maquines-logica-occidental-masculina-domini/#comments</comments>
 		
 		<dc:creator><![CDATA[Anna Schnabel]]></dc:creator>
 		<pubDate>Tue, 28 Apr 2020 15:43:13 +0000</pubDate>
@@ -449,15 +449,15 @@
 <p>Llavors, com fer que aquest marc ètic no quedi en pur blanqueig? Cal posar límits a les nostres accions, perquè potser els nostres guanys no compensen el mal que fem. És un pensament una mica&nbsp;antiutilitarista. La idea que el benefici de les majories val més que el perjudici de les minories és mentida. Si el benefici es crea matant a algú, mai podrà compensar-se el mal. Per això, com ha passat amb la pandèmia, la clau és prendre consciència que som amenaça.</p>
 ]]></content:encoded>
 					
-					<wfw:commentRss>/2020/04/28/luis-montero-maquines-logica-occidental-masculina-domini/feed/</wfw:commentRss>
+					<wfw:commentRss>https://latecnologa.github.io/arxiu/2020/04/28/luis-montero-maquines-logica-occidental-masculina-domini/feed/index.xml</wfw:commentRss>
 			<slash:comments>2</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">1011</post-id>	</item>
 		<item>
 		<title>“A CoronaWhy s’obren per a les Dades Massives nous horitzons en la recerca mèdica”</title>
-		<link>/2020/04/01/coronawhy-big-data-nous-horitzons-recerca/</link>
-					<comments>/2020/04/01/coronawhy-big-data-nous-horitzons-recerca/#comments</comments>
+		<link>https://latecnologa.github.io/arxiu/2020/04/01/coronawhy-big-data-nous-horitzons-recerca/</link>
+					<comments>https://latecnologa.github.io/arxiu/2020/04/01/coronawhy-big-data-nous-horitzons-recerca/#comments</comments>
 		
 		<dc:creator><![CDATA[Anna Schnabel]]></dc:creator>
 		<pubDate>Wed, 01 Apr 2020 20:05:16 +0000</pubDate>
@@ -523,7 +523,7 @@
 
 
 
-<figure class="wp-block-image size-large"><img loading="lazy" width="1024" height="683" src="/wp-content/uploads/2020/04/DSC_0054-1024x683.jpg" alt="" class="wp-image-904" srcset="/wp-content/uploads/2020/04/DSC_0054-1024x683.jpg 1024w, /wp-content/uploads/2020/04/DSC_0054-300x200.jpg 300w, /wp-content/uploads/2020/04/DSC_0054-768x512.jpg 768w, /wp-content/uploads/2020/04/DSC_0054-1536x1024.jpg 1536w, /wp-content/uploads/2020/04/DSC_0054-2048x1365.jpg 2048w" sizes="(max-width: 1024px) 100vw, 1024px" /><figcaption>Manuel Álvarez és científic de dades i voluntari de CoronaWhy.</figcaption></figure>
+<figure class="wp-block-image size-large"><img loading="lazy" width="1024" height="683" src="/arxiu/wp-content/uploads/2020/04/DSC_0054-1024x683.jpg" alt="" class="wp-image-904" srcset="/arxiu/wp-content/uploads/2020/04/DSC_0054-1024x683.jpg 1024w, /arxiu/wp-content/uploads/2020/04/DSC_0054-300x200.jpg 300w, /arxiu/wp-content/uploads/2020/04/DSC_0054-768x512.jpg 768w, /arxiu/wp-content/uploads/2020/04/DSC_0054-1536x1024.jpg 1536w, /arxiu/wp-content/uploads/2020/04/DSC_0054-2048x1365.jpg 2048w" sizes="(max-width: 1024px) 100vw, 1024px" /><figcaption>Manuel Álvarez és científic de dades i voluntari de CoronaWhy.</figcaption></figure>
 
 
 
@@ -547,7 +547,7 @@
 
 
 
-<p>Aquest esforç no seria possible sense <a href="/2020/01/23/pydata-mallorca-2020-software-lliure-cientific/">el pes de la comunitat del Software Lliure</a> i plataformes com <a href="https://www.kaggle.com/allen-institute-for-ai/CORD-19-research-challenge/tasks"><em>Kaggle</em></a>, que canalitzen aquesta iniciativa. Desconec si això tindrà una influència en el món acadèmic i canviarà la manera d’investigar, però sí que s’obren per a les Dades Massives (en anglès, <em>Big Data</em>) nous horitzons en la recerca mèdica. És a dir, sobre el coronavirus s’ha fet recerca, i nosaltres fem recerca sobre la recerca. Dit d’una altra manera: busquem quins resultats de la investigació són més o menys influents. Molts equips científics s’han adonat que els mateixos estudis no arriben als mateixos resultats o, directament, són difícils o impossibles de replicar o reproduir. La ciència de dades també pot ajudar a resoldre aquesta mena de problemes que s’han convertit en sistemàtics en el món de la recerca.</p>
+<p>Aquest esforç no seria possible sense <a href="/arxiu/2020/01/23/pydata-mallorca-2020-software-lliure-cientific/">el pes de la comunitat del Software Lliure</a> i plataformes com <a href="https://www.kaggle.com/allen-institute-for-ai/CORD-19-research-challenge/tasks"><em>Kaggle</em></a>, que canalitzen aquesta iniciativa. Desconec si això tindrà una influència en el món acadèmic i canviarà la manera d’investigar, però sí que s’obren per a les Dades Massives (en anglès, <em>Big Data</em>) nous horitzons en la recerca mèdica. És a dir, sobre el coronavirus s’ha fet recerca, i nosaltres fem recerca sobre la recerca. Dit d’una altra manera: busquem quins resultats de la investigació són més o menys influents. Molts equips científics s’han adonat que els mateixos estudis no arriben als mateixos resultats o, directament, són difícils o impossibles de replicar o reproduir. La ciència de dades també pot ajudar a resoldre aquesta mena de problemes que s’han convertit en sistemàtics en el món de la recerca.</p>
 
 
 
@@ -559,14 +559,14 @@
 
 
 
-<p><a href="/2020/03/23/el-govern-espanyol-utilitzara-els-nostres-mobils-per-monitoritzar-la-quarentena/"><strong>L’Estat utilitzarà les dades de les teleoperadores per rastrejar els moviments anonimitzats dels ciutadans</strong></a><strong> amb la finalitat de monitoritzar l’avanç de la Covid-19. Què n’opines?&nbsp;</strong></p>
+<p><a href="/arxiu/2020/03/23/el-govern-espanyol-utilitzara-els-nostres-mobils-per-monitoritzar-la-quarentena/"><strong>L’Estat utilitzarà les dades de les teleoperadores per rastrejar els moviments anonimitzats dels ciutadans</strong></a><strong> amb la finalitat de monitoritzar l’avanç de la Covid-19. Què n’opines?&nbsp;</strong></p>
 
 
 
 <p>Fa uns dies vaig llegir en algun lloc que, abans d’una tragèdia, totes les prevencions semblen innecessàries i, després, totes les mesures pal·liatives semblen insuficients. Al gener, ningú podia saber que això explotaria d’aquesta manera. També és cert que l’Estat ha badat i ha flaquejat a l’hora d’implementar determinades mesures. No tenia sentit mantenir el transport públic i la indústria en funcionament mentre es tancaven tots els bars. Opino que la mesura de monitoritzar els moviments de la població arriba tard i és insuficient, perquè ja hi ha hospitals col·lapsats i falta material. Tot i així, com a mesura em sembla vàlida. Una llei que no és capaç de forçar el seu compliment no serveix per a res. Aquesta sembla una mica orwelliana, però té sentit que es controli la quarentena perquè és una situació molt extremada. També espero que quan tot això passi, el control s’aturi. I això sospito que no passarà, perquè lamentablement trobaran nous motius per fer-ho. </p>
 ]]></content:encoded>
 					
-					<wfw:commentRss>/2020/04/01/coronawhy-big-data-nous-horitzons-recerca/feed/</wfw:commentRss>
+					<wfw:commentRss>https://latecnologa.github.io/arxiu/2020/04/01/coronawhy-big-data-nous-horitzons-recerca/feed/index.xml</wfw:commentRss>
 			<slash:comments>1</slash:comments>
 		
 		

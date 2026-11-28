@@ -12,8 +12,8 @@
 
 <channel>
 	<title>Simona Levi &#8211; La Tecnòloga</title>
-	<atom:link href="/tag/simona-levi/feed/" rel="self" type="application/rss+xml" />
-	<link>/</link>
+	<atom:link href="/arxiu/tag/simona-levi/feed/index.xml" rel="self" type="application/rss+xml" />
+	<link>https://latecnologa.github.io/arxiu/</link>
 	<description>La revista tecnològica digital en català</description>
 	<lastBuildDate>Fri, 08 May 2020 16:30:33 +0000</lastBuildDate>
 	<language>ca</language>
@@ -24,16 +24,16 @@
 	<generator>https://wordpress.org/?v=5.8.2</generator>
 
 <image>
-	<url>/wp-content/uploads/2019/10/icona_64_fons_trans.png</url>
+	<url>https://latecnologa.github.io/arxiu/wp-content/uploads/2019/10/icona_64_fons_trans.png</url>
 	<title>Simona Levi &#8211; La Tecnòloga</title>
-	<link>/</link>
+	<link>https://latecnologa.github.io/arxiu/</link>
 	<width>32</width>
 	<height>32</height>
 </image> 
 <site xmlns="com-wordpress:feed-additions:1">177489427</site>	<item>
 		<title>La majoria de nord-americans se senten constantment vigilats</title>
-		<link>/2019/11/20/estats-units-vigilancia-ine-espanya/</link>
-					<comments>/2019/11/20/estats-units-vigilancia-ine-espanya/#respond</comments>
+		<link>https://latecnologa.github.io/arxiu/2019/11/20/estats-units-vigilancia-ine-espanya/</link>
+					<comments>https://latecnologa.github.io/arxiu/2019/11/20/estats-units-vigilancia-ine-espanya/#respond</comments>
 		
 		<dc:creator><![CDATA[La Tecnòloga]]></dc:creator>
 		<pubDate>Wed, 20 Nov 2019 11:08:48 +0000</pubDate>
@@ -66,7 +66,7 @@
 
 
 
-<figure class="wp-block-image"><img loading="lazy" width="324" height="446" src="/wp-content/uploads/2019/11/image-4.png" alt="" class="wp-image-417" srcset="/wp-content/uploads/2019/11/image-4.png 324w, /wp-content/uploads/2019/11/image-4-218x300.png 218w" sizes="(max-width: 324px) 100vw, 324px" /></figure>
+<figure class="wp-block-image"><img loading="lazy" width="324" height="446" src="/arxiu/wp-content/uploads/2019/11/image-4.png" alt="" class="wp-image-417" srcset="/arxiu/wp-content/uploads/2019/11/image-4.png 324w, /arxiu/wp-content/uploads/2019/11/image-4-218x300.png 218w" sizes="(max-width: 324px) 100vw, 324px" /></figure>
 
 
 
@@ -82,7 +82,7 @@
 
 
 
-<figure class="wp-block-image"><img loading="lazy" width="436" height="463" src="/wp-content/uploads/2019/11/image-5.png" alt="" class="wp-image-418" srcset="/wp-content/uploads/2019/11/image-5.png 436w, /wp-content/uploads/2019/11/image-5-283x300.png 283w" sizes="(max-width: 436px) 100vw, 436px" /></figure>
+<figure class="wp-block-image"><img loading="lazy" width="436" height="463" src="/arxiu/wp-content/uploads/2019/11/image-5.png" alt="" class="wp-image-418" srcset="/arxiu/wp-content/uploads/2019/11/image-5.png 436w, /arxiu/wp-content/uploads/2019/11/image-5-283x300.png 283w" sizes="(max-width: 436px) 100vw, 436px" /></figure>
 
 
 
@@ -94,11 +94,11 @@
 
 
 
-<p>Als Estats Units, les alarmes van saltar amb l&#8217;escàndol de <a rel="noreferrer noopener" aria-label="Cambridge Analytica, que va accedir a les dades de milions d’usuaris de Facebook (s'obre en una nova pestanya)" href="https://www.netflix.com/es-en/title/80117542" target="_blank">Cambridge Analytica, que va accedir a les dades de milions d’usuaris de Facebook</a> i les va utilitzar per crear continguts a mida per manipular els votants. La setmana passada, <a rel="noreferrer noopener" href="https://www.ccma.cat/catradio/alacarta/popap/google-te-acces-a-les-dades-mediques-de-milions-de-nord-americans/audio/1054666/" target="_blank">Google va accedir a les dades mèdiques de milions de nord-americans</a>. Però aquí també passa. Les nostres aplicacions coneixen la nostra ubicació i no la mantenen en secret. Recullen dades sobre el pes, <a aria-label="els cicles menstruals i l'estat de l'embaràs i comparteixen informació sensible (s'obre en una nova pestanya)" rel="noreferrer noopener" href="https://www.eldiario.es/tecnologia/Hola-app-menstruacion-vendiendo_0_940706659.html" target="_blank">els cicles menstruals i l&#8217;estat de l&#8217;embaràs i comparteixen informació sensible</a> a empreses. La tecnologia del reconeixement facial ja ha entrat als <a aria-label="Google va accedir a les dades mèdiques de milions de nord-americans (s'obre en una nova pestanya)" href="/2019/10/07/reconeixement-facial/">aeroports de tot el món i a les escoles catalanes</a>. I aquests són només alguns exemples.  </p>
+<p>Als Estats Units, les alarmes van saltar amb l&#8217;escàndol de <a rel="noreferrer noopener" aria-label="Cambridge Analytica, que va accedir a les dades de milions d’usuaris de Facebook (s'obre en una nova pestanya)" href="https://www.netflix.com/es-en/title/80117542" target="_blank">Cambridge Analytica, que va accedir a les dades de milions d’usuaris de Facebook</a> i les va utilitzar per crear continguts a mida per manipular els votants. La setmana passada, <a rel="noreferrer noopener" href="https://www.ccma.cat/catradio/alacarta/popap/google-te-acces-a-les-dades-mediques-de-milions-de-nord-americans/audio/1054666/" target="_blank">Google va accedir a les dades mèdiques de milions de nord-americans</a>. Però aquí també passa. Les nostres aplicacions coneixen la nostra ubicació i no la mantenen en secret. Recullen dades sobre el pes, <a aria-label="els cicles menstruals i l'estat de l'embaràs i comparteixen informació sensible (s'obre en una nova pestanya)" rel="noreferrer noopener" href="https://www.eldiario.es/tecnologia/Hola-app-menstruacion-vendiendo_0_940706659.html" target="_blank">els cicles menstruals i l&#8217;estat de l&#8217;embaràs i comparteixen informació sensible</a> a empreses. La tecnologia del reconeixement facial ja ha entrat als <a aria-label="Google va accedir a les dades mèdiques de milions de nord-americans (s'obre en una nova pestanya)" href="/arxiu/2019/10/07/reconeixement-facial/">aeroports de tot el món i a les escoles catalanes</a>. I aquests són només alguns exemples.  </p>
 
 
 
-<figure class="wp-block-image"><img loading="lazy" width="419" height="403" src="/wp-content/uploads/2019/11/image-6.png" alt="" class="wp-image-420" srcset="/wp-content/uploads/2019/11/image-6.png 419w, /wp-content/uploads/2019/11/image-6-300x289.png 300w" sizes="(max-width: 419px) 100vw, 419px" /></figure>
+<figure class="wp-block-image"><img loading="lazy" width="419" height="403" src="/arxiu/wp-content/uploads/2019/11/image-6.png" alt="" class="wp-image-420" srcset="/arxiu/wp-content/uploads/2019/11/image-6.png 419w, /arxiu/wp-content/uploads/2019/11/image-6-300x289.png 300w" sizes="(max-width: 419px) 100vw, 419px" /></figure>
 
 
 
@@ -109,7 +109,7 @@
 <p>Més a prop, activistes com Simona Levi, fundadora d&#8217;Xnet, treballen per <a rel="noreferrer noopener" aria-label="evitar que s'utilitzi a la gent com a conillets d'Índies (s'obre en una nova pestanya)" href="https://www.vilaweb.cat/noticies/moviments-rastrejats-opinio-simona-levi/" target="_blank">evitar que s&#8217;utilitzi a la gent &#8220;com a conillets d&#8217;Índies</a>&#8221; en allò que consideren experiments de vigilància massiva. La privadesa de les nostres dades és més que mai sobre la taula. Tot i així, és cert que el consumidor mitjà no pot actuar sobre la recollida d&#8217;informació personal i tot fa pensar que passarà un temps abans que això no canviï. </p>
 ]]></content:encoded>
 					
-					<wfw:commentRss>/2019/11/20/estats-units-vigilancia-ine-espanya/feed/</wfw:commentRss>
+					<wfw:commentRss>https://latecnologa.github.io/arxiu/2019/11/20/estats-units-vigilancia-ine-espanya/feed/index.xml</wfw:commentRss>
 			<slash:comments>0</slash:comments>
 		
 		

@@ -12,8 +12,8 @@
 
 <channel>
 	<title>Llibres &#8211; La Tecnòloga</title>
-	<atom:link href="/category/llibres/feed/" rel="self" type="application/rss+xml" />
-	<link>/</link>
+	<atom:link href="/arxiu/category/llibres/feed/index.xml" rel="self" type="application/rss+xml" />
+	<link>https://latecnologa.github.io/arxiu/</link>
 	<description>La revista tecnològica digital en català</description>
 	<lastBuildDate>Sat, 27 Nov 2021 21:24:05 +0000</lastBuildDate>
 	<language>ca</language>
@@ -24,16 +24,16 @@
 	<generator>https://wordpress.org/?v=5.8.2</generator>
 
 <image>
-	<url>/wp-content/uploads/2019/10/icona_64_fons_trans.png</url>
+	<url>https://latecnologa.github.io/arxiu/wp-content/uploads/2019/10/icona_64_fons_trans.png</url>
 	<title>Llibres &#8211; La Tecnòloga</title>
-	<link>/</link>
+	<link>https://latecnologa.github.io/arxiu/</link>
 	<width>32</width>
 	<height>32</height>
 </image> 
 <site xmlns="com-wordpress:feed-additions:1">177489427</site>	<item>
 		<title>Apunts per a una ètica de la tecnologia</title>
-		<link>/2020/07/17/apunts-etica-de-la-tecnologia-luis-montero/</link>
-					<comments>/2020/07/17/apunts-etica-de-la-tecnologia-luis-montero/#comments</comments>
+		<link>https://latecnologa.github.io/arxiu/2020/07/17/apunts-etica-de-la-tecnologia-luis-montero/</link>
+					<comments>https://latecnologa.github.io/arxiu/2020/07/17/apunts-etica-de-la-tecnologia-luis-montero/#comments</comments>
 		
 		<dc:creator><![CDATA[Luis Montero]]></dc:creator>
 		<pubDate>Fri, 17 Jul 2020 16:41:47 +0000</pubDate>
@@ -74,11 +74,11 @@
 
 
 
-<p class="has-small-font-size">Luis Montero va néixer el 65. Va estudiar Filosofia a la UNED i Publicitat a la Complutense. Ha estat guia turístic, creatiu publicitari i consultor estratègic. Ha viscut a Madrid, Nova York, Londres, Frankfurt, Marràqueix, Benarés i ara a Palma. Ha escrit les novel·les de ciència-ficció <em>Artrópodos</em>, <em>Feliz Año Nuevo</em> i <em>Clon</em> i els assajos sobre ontotecnologia <em>Mundo-hecho</em> i <a href="/2020/05/23/una-antropologia-del-futur/"><em>Dejad que las máquinas vengan a mí</em></a>. D&#8217;aquí a dues setmanes apareix <em>El diseño de nosotros mismos</em>. Una lectura filosòfica del disseny. Llibre que complementa i aprofundeix en algunes de les notes aquí publicades. A més ha publicat en diversos mitjans, <em>La Tecnòloga</em> entre ells, on va aparèixer el diàleg <a href="/2020/04/28/luis-montero-maquines-logica-occidental-masculina-domini/">D&#8217;humans, màquines i altres éssers que senten</a>. Últimament procura gaudir de la vida i anar amb bicicleta.</p>
+<p class="has-small-font-size">Luis Montero va néixer el 65. Va estudiar Filosofia a la UNED i Publicitat a la Complutense. Ha estat guia turístic, creatiu publicitari i consultor estratègic. Ha viscut a Madrid, Nova York, Londres, Frankfurt, Marràqueix, Benarés i ara a Palma. Ha escrit les novel·les de ciència-ficció <em>Artrópodos</em>, <em>Feliz Año Nuevo</em> i <em>Clon</em> i els assajos sobre ontotecnologia <em>Mundo-hecho</em> i <a href="/arxiu/2020/05/23/una-antropologia-del-futur/"><em>Dejad que las máquinas vengan a mí</em></a>. D&#8217;aquí a dues setmanes apareix <em>El diseño de nosotros mismos</em>. Una lectura filosòfica del disseny. Llibre que complementa i aprofundeix en algunes de les notes aquí publicades. A més ha publicat en diversos mitjans, <em>La Tecnòloga</em> entre ells, on va aparèixer el diàleg <a href="/arxiu/2020/04/28/luis-montero-maquines-logica-occidental-masculina-domini/">D&#8217;humans, màquines i altres éssers que senten</a>. Últimament procura gaudir de la vida i anar amb bicicleta.</p>
 
 
 
-<p class="has-text-align-center">Podeu llegir aquest <a href="/apuntes-etica-de-la-tecnologia-luis-montero/">article en versió original (castellà) en aquest enllaç</a>.</p>
+<p class="has-text-align-center">Podeu llegir aquest <a href="/arxiu/apuntes-etica-de-la-tecnologia-luis-montero/">article en versió original (castellà) en aquest enllaç</a>.</p>
 
 
 
@@ -129,7 +129,7 @@
 
 
 <figure class="wp-block-embed-wordpress wp-block-embed is-type-wp-embed is-provider-la-tecnologa"><div class="wp-block-embed__wrapper">
-<blockquote class="wp-embedded-content" data-secret="31cXVZ5e1Z"><a href="/2020/04/28/luis-montero-maquines-logica-occidental-masculina-domini/">Luis Montero: &#8220;Les màquines reflecteixen la nostra lògica occidental, masculina i de domini del món&#8221;</a></blockquote><iframe class="wp-embedded-content" sandbox="allow-scripts" security="restricted" title="&#8220;Luis Montero: &#8220;Les màquines reflecteixen la nostra lògica occidental, masculina i de domini del món&#8221;&#8221; &#8212; La Tecnòloga" src="/2020/04/28/luis-montero-maquines-logica-occidental-masculina-domini/embed/#?secret=31cXVZ5e1Z" data-secret="31cXVZ5e1Z" width="600" height="338" frameborder="0" marginwidth="0" marginheight="0" scrolling="no"></iframe>
+<blockquote class="wp-embedded-content" data-secret="31cXVZ5e1Z"><a href="/arxiu/2020/04/28/luis-montero-maquines-logica-occidental-masculina-domini/">Luis Montero: &#8220;Les màquines reflecteixen la nostra lògica occidental, masculina i de domini del món&#8221;</a></blockquote><iframe class="wp-embedded-content" sandbox="allow-scripts" security="restricted" title="&#8220;Luis Montero: &#8220;Les màquines reflecteixen la nostra lògica occidental, masculina i de domini del món&#8221;&#8221; &#8212; La Tecnòloga" src="/arxiu/2020/04/28/luis-montero-maquines-logica-occidental-masculina-domini/embed/#?secret=31cXVZ5e1Z" data-secret="31cXVZ5e1Z" width="600" height="338" frameborder="0" marginwidth="0" marginheight="0" scrolling="no"></iframe>
 </div></figure>
 
 
@@ -255,7 +255,7 @@
 
 
 <figure class="wp-block-embed-wordpress wp-block-embed is-type-wp-embed is-provider-la-tecnologa"><div class="wp-block-embed__wrapper">
-<blockquote class="wp-embedded-content" data-secret="ZmfQy5y3la"><a href="/2020/05/23/una-antropologia-del-futur/">Una antropologia del futur</a></blockquote><iframe class="wp-embedded-content" sandbox="allow-scripts" security="restricted" title="&#8220;Una antropologia del futur&#8221; &#8212; La Tecnòloga" src="/2020/05/23/una-antropologia-del-futur/embed/#?secret=ZmfQy5y3la" data-secret="ZmfQy5y3la" width="600" height="338" frameborder="0" marginwidth="0" marginheight="0" scrolling="no"></iframe>
+<blockquote class="wp-embedded-content" data-secret="ZmfQy5y3la"><a href="/arxiu/2020/05/23/una-antropologia-del-futur/">Una antropologia del futur</a></blockquote><iframe class="wp-embedded-content" sandbox="allow-scripts" security="restricted" title="&#8220;Una antropologia del futur&#8221; &#8212; La Tecnòloga" src="/arxiu/2020/05/23/una-antropologia-del-futur/embed/#?secret=ZmfQy5y3la" data-secret="ZmfQy5y3la" width="600" height="338" frameborder="0" marginwidth="0" marginheight="0" scrolling="no"></iframe>
 </div></figure>
 
 
@@ -395,15 +395,15 @@
 <p>Per això avui toca «Deixar de fer» i començar a pensar això que fem.</p>
 ]]></content:encoded>
 					
-					<wfw:commentRss>/2020/07/17/apunts-etica-de-la-tecnologia-luis-montero/feed/</wfw:commentRss>
+					<wfw:commentRss>https://latecnologa.github.io/arxiu/2020/07/17/apunts-etica-de-la-tecnologia-luis-montero/feed/index.xml</wfw:commentRss>
 			<slash:comments>1</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">1481</post-id>	</item>
 		<item>
 		<title>Una antropologia del futur</title>
-		<link>/2020/05/23/una-antropologia-del-futur/</link>
-					<comments>/2020/05/23/una-antropologia-del-futur/#comments</comments>
+		<link>https://latecnologa.github.io/arxiu/2020/05/23/una-antropologia-del-futur/</link>
+					<comments>https://latecnologa.github.io/arxiu/2020/05/23/una-antropologia-del-futur/#comments</comments>
 		
 		<dc:creator><![CDATA[La Tecnòloga]]></dc:creator>
 		<pubDate>Fri, 22 May 2020 22:53:13 +0000</pubDate>
@@ -415,7 +415,7 @@
 
 					<description><![CDATA[A Dejad que las máquinas vengan a mí, de l'Editorial Enclave, el filòsof Luis Montero es capbussa en l'imaginari simbòlic de la ciència ficció per intentar respondre què és l'ésser humà un cop les màquines ja han penetrat en tots els àmbits de la nostra existència. I per a fer-ho, se serveix del nucli dur de la Filosofia com Descartes, Leibniz, Kant, Hegel o Nietzsche. ]]></description>
 										<content:encoded><![CDATA[
-<p><strong>A <em>Dejad que las máquinas vengan a mí</em>, de l&#8217;Editorial Enclave, el filòsof Luis Montero, <a rel="noreferrer noopener" href="/2020/04/28/luis-montero-maquines-logica-occidental-masculina-domini/" target="_blank">a qui recentment hem entrevistat</a>, es capbussa en la ciència ficció per intentar respondre què és l&#8217;ésser humà un cop les màquines ja han ancorat a tots els racons de la nostra existència. I, pel camí, se serveix del nucli dur de la Filosofia com Descartes, Leibniz, Kant, Hegel o Nietzsche. </strong></p>
+<p><strong>A <em>Dejad que las máquinas vengan a mí</em>, de l&#8217;Editorial Enclave, el filòsof Luis Montero, <a rel="noreferrer noopener" href="/arxiu/2020/04/28/luis-montero-maquines-logica-occidental-masculina-domini/" target="_blank">a qui recentment hem entrevistat</a>, es capbussa en la ciència ficció per intentar respondre què és l&#8217;ésser humà un cop les màquines ja han ancorat a tots els racons de la nostra existència. I, pel camí, se serveix del nucli dur de la Filosofia com Descartes, Leibniz, Kant, Hegel o Nietzsche. </strong></p>
 
 
 
@@ -423,7 +423,7 @@
 
 
 
-<p class="has-text-align-center">En <a rel="noreferrer noopener" href="/una-antropologia-del-futuro/" target="_blank">AQUEST ENLLAÇ</a> el trobareu en castellà, versió original.</p>
+<p class="has-text-align-center">En <a rel="noreferrer noopener" href="/arxiu/una-antropologia-del-futuro/" target="_blank">AQUEST ENLLAÇ</a> el trobareu en castellà, versió original.</p>
 
 
 
@@ -498,15 +498,15 @@
 <p style="font-size:14px">Nota: La traducció és nostra.</p>
 ]]></content:encoded>
 					
-					<wfw:commentRss>/2020/05/23/una-antropologia-del-futur/feed/</wfw:commentRss>
+					<wfw:commentRss>https://latecnologa.github.io/arxiu/2020/05/23/una-antropologia-del-futur/feed/index.xml</wfw:commentRss>
 			<slash:comments>1</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">1250</post-id>	</item>
 		<item>
 		<title>10 motius per practicar la &#8216;Resistència Digital&#8217;</title>
-		<link>/2020/02/19/10-motius-resistencia-digital/</link>
-					<comments>/2020/02/19/10-motius-resistencia-digital/#comments</comments>
+		<link>https://latecnologa.github.io/arxiu/2020/02/19/10-motius-resistencia-digital/</link>
+					<comments>https://latecnologa.github.io/arxiu/2020/02/19/10-motius-resistencia-digital/#comments</comments>
 		
 		<dc:creator><![CDATA[La Tecnòloga]]></dc:creator>
 		<pubDate>Wed, 19 Feb 2020 20:48:33 +0000</pubDate>
@@ -543,14 +543,14 @@
 
 
 
-<ol><li>&#8220;Els mitjans de comunicació, <em>Wikileaks</em> i les xarxes socials&nbsp;van començar a escampar informació sobre les tècniques d&#8217;<strong>espionatge</strong> dels Estats Units i els seus aliats. Aquell degoteig de filtracions encara dura, fins al punt que gairebé s&#8217;han normalitzat les notícies sobre la <strong>vigilància massiva</strong>. Però ningú ha anat a la presó i l&#8217;espionatge continua.&#8221;</li><li>&#8220;Allò rellevant del <strong>telèfon intel·ligent</strong> no és la seva dimensió tecnològica, sinó el seu ús social: es tracta d&#8217;un aparell que portem a tot arreu amb nosaltres, que sol integrar totes les facetes de la persona (treball,&nbsp;amistats, hàbits de consum, activitat política), que serveix com a arxiu de les seves vivències i que concentra gran part (si no la totalitat) del seu <strong>historial relacional</strong>. A hores d&#8217;ara, qualsevol&nbsp;adversari sap que n&#8217;hi ha prou amb fer-se amb el control del telèfon per a accedir a un riu d&#8217;informació rellevant de manera immediata.&#8221;</li><li>&#8220;Seguint la regla d&#8217;or «no existeix una&nbsp;informació més ben protegida que aquella que no arriba a generar-se», has de desenvolupar l&#8217;art de saber quan no produir cap informació.&#8221;</li><li>&#8220;Atrapats com estem en aquest nou paradigma,&nbsp;irremeiablement&nbsp;hem d&#8217;aprendre a moure&#8217;ns en un mitjà que ens és hostil. Se&#8217;ns ha llançat al <strong>tatami&nbsp;cibernètic</strong>&nbsp;sense rebre cap instrucció prèvia, i això ens fa summament vulnerables davant d&#8217;adversaris que són més poderosos, més perseverants i més experimentats que nosaltres.&#8221;</li><li>L&#8217;<strong>anonimat</strong>, com a necessitat diferent de la seguretat o la privacitat, ha estat un recurs necessari en moltes ocasions històriques, actuant com a mesura de&nbsp;prevenció&nbsp;per limitar la superfície d&#8217;atac de l&#8217;adversari: sabut és que no pots colpejar allò que no pots veure. Ho il·lustren&nbsp;a la perfecció les filtracions d&#8217;<a href="/2019/11/16/edward-snowden-project-tor/">Edward&nbsp;Snowden, que va haver de mantenir la seva identitat real en secret</a> per a establir&nbsp;contacte amb la premsa sense cridar l&#8217;atenció de la&nbsp;NSA&nbsp;americana. (&#8230;) Més que «seguretat», l&#8217;anonimat ofereix una protecció similar a la del <strong>camuflatge</strong>, que serveix per allargar la fase d&#8217;identificació prèvia a l&#8217;atac&#8221;.</li><li><span style="font-family: &quot;Nunito Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Helvetica, Arial, sans-serif; font-size: 1.125rem;">&#8220;L&#8217;ús d&#8217;un terminal mòbil comporta la&nbsp;monitorizació&nbsp;de la localització física aproximada per part del proveïdor i d&#8217;aquells tercers a qui el proveïdor proporcioni accés</span>. Aquesta circumstància ha d&#8217;avaluar-se també des d&#8217;un <strong>punt de vista col·lectiu</strong>. Es pot deduir que dos o més persones es desplacen juntes si els seus telèfons es van connectant a les mateixes antenes al mateix temps quan es mouen.&#8221;</li><li>&#8220;<span style="font-family: &quot;Nunito Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Helvetica, Arial, sans-serif; font-size: 1.125rem;">Cada any som testimonis de com diversos proveïdors pateixen <strong>atacs i bretxes de seguretat</strong> en què es veuen&nbsp;compromeses centenars de milers de contrasenyes: <strong>Adobe,&nbsp;LinkedIn, PlayStation</strong>&#8230; No reutilitzar claus et protegeix fins i tot en cas que un atacant arribi a descobrir quina és la teva contrasenya en un servei, de manera que no pugui utilitzar-la per a accedir als teus altres comptes. Si, per contra, tens una mateixa clau que utilitzes per a tot, en cas que algú l&#8217;aconseguís guanyaria un accés integral a la teva </span><strong><span style="font-family: &quot;Nunito Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Helvetica, Arial, sans-serif; font-size: 1.125rem;">identitat <em>online</em></span>.</strong>&#8220;</li><li>&#8220;Una aplicació pot arribar a accedir a pràcticament tota la informació i sensors del nostre telèfon si té els <strong>permisos adequats</strong>: identitat, contactes, informació del wifi, localització GPS, SMS, trucades i fins i tot micròfon o càmera. La informació que recopila una aplicació és per tant molt major, i com a usuaris hem de decidir amb cura quines aplicacions tenen accés a quines dades en el nostre&nbsp;telèfon.&#8221; </li><li>&#8220;Existeixen diverses eines que relacionen els teus «m&#8217;agrada» o&nbsp;retuits&nbsp;amb moviments socials o ideologies&nbsp;polítiques&nbsp;afines, i això li concedeix un poder més gran al teu adversari. Com més informació generes, més fàcil és situar-te en una <strong>base de dades ideològica</strong> ben detallada, tenint en compte el teu rang d&#8217;edat, ciutat i cercle social. O pitjor encara, també existeixen eines <em>online</em> que es dediquen a classificar tota la informació que hagis generat en els teus perfils perquè amb un sol clic quedi exposada per categories.&#8221;</li><li>En la&nbsp;missatgeria&nbsp;instantània, &#8220;si algú pren la decisió personal de no protegir-se, la seva decisió individual repercuteix <em>ipso facto</em> en la seguretat i&nbsp;privadesa&nbsp;del conjunt de comunitats de les quals forma part. <strong>La seguretat és un esport d&#8217;equip</strong>: intentem que tot el nostre entorn habiliti un codi de desbloqueig i xifri l&#8217;aparell per evitar que terceres persones puguin accedir al seu contingut, que en bona part serà contingut que pot exposar la seva xarxa de contactes.&#8221;</li></ol>
+<ol><li>&#8220;Els mitjans de comunicació, <em>Wikileaks</em> i les xarxes socials&nbsp;van començar a escampar informació sobre les tècniques d&#8217;<strong>espionatge</strong> dels Estats Units i els seus aliats. Aquell degoteig de filtracions encara dura, fins al punt que gairebé s&#8217;han normalitzat les notícies sobre la <strong>vigilància massiva</strong>. Però ningú ha anat a la presó i l&#8217;espionatge continua.&#8221;</li><li>&#8220;Allò rellevant del <strong>telèfon intel·ligent</strong> no és la seva dimensió tecnològica, sinó el seu ús social: es tracta d&#8217;un aparell que portem a tot arreu amb nosaltres, que sol integrar totes les facetes de la persona (treball,&nbsp;amistats, hàbits de consum, activitat política), que serveix com a arxiu de les seves vivències i que concentra gran part (si no la totalitat) del seu <strong>historial relacional</strong>. A hores d&#8217;ara, qualsevol&nbsp;adversari sap que n&#8217;hi ha prou amb fer-se amb el control del telèfon per a accedir a un riu d&#8217;informació rellevant de manera immediata.&#8221;</li><li>&#8220;Seguint la regla d&#8217;or «no existeix una&nbsp;informació més ben protegida que aquella que no arriba a generar-se», has de desenvolupar l&#8217;art de saber quan no produir cap informació.&#8221;</li><li>&#8220;Atrapats com estem en aquest nou paradigma,&nbsp;irremeiablement&nbsp;hem d&#8217;aprendre a moure&#8217;ns en un mitjà que ens és hostil. Se&#8217;ns ha llançat al <strong>tatami&nbsp;cibernètic</strong>&nbsp;sense rebre cap instrucció prèvia, i això ens fa summament vulnerables davant d&#8217;adversaris que són més poderosos, més perseverants i més experimentats que nosaltres.&#8221;</li><li>L&#8217;<strong>anonimat</strong>, com a necessitat diferent de la seguretat o la privacitat, ha estat un recurs necessari en moltes ocasions històriques, actuant com a mesura de&nbsp;prevenció&nbsp;per limitar la superfície d&#8217;atac de l&#8217;adversari: sabut és que no pots colpejar allò que no pots veure. Ho il·lustren&nbsp;a la perfecció les filtracions d&#8217;<a href="/arxiu/2019/11/16/edward-snowden-project-tor/">Edward&nbsp;Snowden, que va haver de mantenir la seva identitat real en secret</a> per a establir&nbsp;contacte amb la premsa sense cridar l&#8217;atenció de la&nbsp;NSA&nbsp;americana. (&#8230;) Més que «seguretat», l&#8217;anonimat ofereix una protecció similar a la del <strong>camuflatge</strong>, que serveix per allargar la fase d&#8217;identificació prèvia a l&#8217;atac&#8221;.</li><li><span style="font-family: &quot;Nunito Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Helvetica, Arial, sans-serif; font-size: 1.125rem;">&#8220;L&#8217;ús d&#8217;un terminal mòbil comporta la&nbsp;monitorizació&nbsp;de la localització física aproximada per part del proveïdor i d&#8217;aquells tercers a qui el proveïdor proporcioni accés</span>. Aquesta circumstància ha d&#8217;avaluar-se també des d&#8217;un <strong>punt de vista col·lectiu</strong>. Es pot deduir que dos o més persones es desplacen juntes si els seus telèfons es van connectant a les mateixes antenes al mateix temps quan es mouen.&#8221;</li><li>&#8220;<span style="font-family: &quot;Nunito Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Helvetica, Arial, sans-serif; font-size: 1.125rem;">Cada any som testimonis de com diversos proveïdors pateixen <strong>atacs i bretxes de seguretat</strong> en què es veuen&nbsp;compromeses centenars de milers de contrasenyes: <strong>Adobe,&nbsp;LinkedIn, PlayStation</strong>&#8230; No reutilitzar claus et protegeix fins i tot en cas que un atacant arribi a descobrir quina és la teva contrasenya en un servei, de manera que no pugui utilitzar-la per a accedir als teus altres comptes. Si, per contra, tens una mateixa clau que utilitzes per a tot, en cas que algú l&#8217;aconseguís guanyaria un accés integral a la teva </span><strong><span style="font-family: &quot;Nunito Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Helvetica, Arial, sans-serif; font-size: 1.125rem;">identitat <em>online</em></span>.</strong>&#8220;</li><li>&#8220;Una aplicació pot arribar a accedir a pràcticament tota la informació i sensors del nostre telèfon si té els <strong>permisos adequats</strong>: identitat, contactes, informació del wifi, localització GPS, SMS, trucades i fins i tot micròfon o càmera. La informació que recopila una aplicació és per tant molt major, i com a usuaris hem de decidir amb cura quines aplicacions tenen accés a quines dades en el nostre&nbsp;telèfon.&#8221; </li><li>&#8220;Existeixen diverses eines que relacionen els teus «m&#8217;agrada» o&nbsp;retuits&nbsp;amb moviments socials o ideologies&nbsp;polítiques&nbsp;afines, i això li concedeix un poder més gran al teu adversari. Com més informació generes, més fàcil és situar-te en una <strong>base de dades ideològica</strong> ben detallada, tenint en compte el teu rang d&#8217;edat, ciutat i cercle social. O pitjor encara, també existeixen eines <em>online</em> que es dediquen a classificar tota la informació que hagis generat en els teus perfils perquè amb un sol clic quedi exposada per categories.&#8221;</li><li>En la&nbsp;missatgeria&nbsp;instantània, &#8220;si algú pren la decisió personal de no protegir-se, la seva decisió individual repercuteix <em>ipso facto</em> en la seguretat i&nbsp;privadesa&nbsp;del conjunt de comunitats de les quals forma part. <strong>La seguretat és un esport d&#8217;equip</strong>: intentem que tot el nostre entorn habiliti un codi de desbloqueig i xifri l&#8217;aparell per evitar que terceres persones puguin accedir al seu contingut, que en bona part serà contingut que pot exposar la seva xarxa de contactes.&#8221;</li></ol>
 
 
 
 <p class="has-small-font-size">Nota: La traducció és nostra.</p>
 ]]></content:encoded>
 					
-					<wfw:commentRss>/2020/02/19/10-motius-resistencia-digital/feed/</wfw:commentRss>
+					<wfw:commentRss>https://latecnologa.github.io/arxiu/2020/02/19/10-motius-resistencia-digital/feed/index.xml</wfw:commentRss>
 			<slash:comments>1</slash:comments>
 		
 		

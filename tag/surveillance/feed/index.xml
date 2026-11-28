@@ -12,8 +12,8 @@
 
 <channel>
 	<title>Surveillance &#8211; La Tecnòloga</title>
-	<atom:link href="/tag/surveillance/feed/" rel="self" type="application/rss+xml" />
-	<link>/</link>
+	<atom:link href="/arxiu/tag/surveillance/feed/index.xml" rel="self" type="application/rss+xml" />
+	<link>https://latecnologa.github.io/arxiu/</link>
 	<description>La revista tecnològica digital en català</description>
 	<lastBuildDate>Fri, 12 Jun 2020 18:40:59 +0000</lastBuildDate>
 	<language>ca</language>
@@ -24,16 +24,16 @@
 	<generator>https://wordpress.org/?v=5.8.2</generator>
 
 <image>
-	<url>/wp-content/uploads/2019/10/icona_64_fons_trans.png</url>
+	<url>https://latecnologa.github.io/arxiu/wp-content/uploads/2019/10/icona_64_fons_trans.png</url>
 	<title>Surveillance &#8211; La Tecnòloga</title>
-	<link>/</link>
+	<link>https://latecnologa.github.io/arxiu/</link>
 	<width>32</width>
 	<height>32</height>
 </image> 
 <site xmlns="com-wordpress:feed-additions:1">177489427</site>	<item>
 		<title>10 motius per practicar la &#8216;Resistència Digital&#8217;</title>
-		<link>/2020/02/19/10-motius-resistencia-digital/</link>
-					<comments>/2020/02/19/10-motius-resistencia-digital/#comments</comments>
+		<link>https://latecnologa.github.io/arxiu/2020/02/19/10-motius-resistencia-digital/</link>
+					<comments>https://latecnologa.github.io/arxiu/2020/02/19/10-motius-resistencia-digital/#comments</comments>
 		
 		<dc:creator><![CDATA[La Tecnòloga]]></dc:creator>
 		<pubDate>Wed, 19 Feb 2020 20:48:33 +0000</pubDate>
@@ -70,22 +70,22 @@
 
 
 
-<ol><li>&#8220;Els mitjans de comunicació, <em>Wikileaks</em> i les xarxes socials&nbsp;van començar a escampar informació sobre les tècniques d&#8217;<strong>espionatge</strong> dels Estats Units i els seus aliats. Aquell degoteig de filtracions encara dura, fins al punt que gairebé s&#8217;han normalitzat les notícies sobre la <strong>vigilància massiva</strong>. Però ningú ha anat a la presó i l&#8217;espionatge continua.&#8221;</li><li>&#8220;Allò rellevant del <strong>telèfon intel·ligent</strong> no és la seva dimensió tecnològica, sinó el seu ús social: es tracta d&#8217;un aparell que portem a tot arreu amb nosaltres, que sol integrar totes les facetes de la persona (treball,&nbsp;amistats, hàbits de consum, activitat política), que serveix com a arxiu de les seves vivències i que concentra gran part (si no la totalitat) del seu <strong>historial relacional</strong>. A hores d&#8217;ara, qualsevol&nbsp;adversari sap que n&#8217;hi ha prou amb fer-se amb el control del telèfon per a accedir a un riu d&#8217;informació rellevant de manera immediata.&#8221;</li><li>&#8220;Seguint la regla d&#8217;or «no existeix una&nbsp;informació més ben protegida que aquella que no arriba a generar-se», has de desenvolupar l&#8217;art de saber quan no produir cap informació.&#8221;</li><li>&#8220;Atrapats com estem en aquest nou paradigma,&nbsp;irremeiablement&nbsp;hem d&#8217;aprendre a moure&#8217;ns en un mitjà que ens és hostil. Se&#8217;ns ha llançat al <strong>tatami&nbsp;cibernètic</strong>&nbsp;sense rebre cap instrucció prèvia, i això ens fa summament vulnerables davant d&#8217;adversaris que són més poderosos, més perseverants i més experimentats que nosaltres.&#8221;</li><li>L&#8217;<strong>anonimat</strong>, com a necessitat diferent de la seguretat o la privacitat, ha estat un recurs necessari en moltes ocasions històriques, actuant com a mesura de&nbsp;prevenció&nbsp;per limitar la superfície d&#8217;atac de l&#8217;adversari: sabut és que no pots colpejar allò que no pots veure. Ho il·lustren&nbsp;a la perfecció les filtracions d&#8217;<a href="/2019/11/16/edward-snowden-project-tor/">Edward&nbsp;Snowden, que va haver de mantenir la seva identitat real en secret</a> per a establir&nbsp;contacte amb la premsa sense cridar l&#8217;atenció de la&nbsp;NSA&nbsp;americana. (&#8230;) Més que «seguretat», l&#8217;anonimat ofereix una protecció similar a la del <strong>camuflatge</strong>, que serveix per allargar la fase d&#8217;identificació prèvia a l&#8217;atac&#8221;.</li><li><span style="font-family: &quot;Nunito Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Helvetica, Arial, sans-serif; font-size: 1.125rem;">&#8220;L&#8217;ús d&#8217;un terminal mòbil comporta la&nbsp;monitorizació&nbsp;de la localització física aproximada per part del proveïdor i d&#8217;aquells tercers a qui el proveïdor proporcioni accés</span>. Aquesta circumstància ha d&#8217;avaluar-se també des d&#8217;un <strong>punt de vista col·lectiu</strong>. Es pot deduir que dos o més persones es desplacen juntes si els seus telèfons es van connectant a les mateixes antenes al mateix temps quan es mouen.&#8221;</li><li>&#8220;<span style="font-family: &quot;Nunito Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Helvetica, Arial, sans-serif; font-size: 1.125rem;">Cada any som testimonis de com diversos proveïdors pateixen <strong>atacs i bretxes de seguretat</strong> en què es veuen&nbsp;compromeses centenars de milers de contrasenyes: <strong>Adobe,&nbsp;LinkedIn, PlayStation</strong>&#8230; No reutilitzar claus et protegeix fins i tot en cas que un atacant arribi a descobrir quina és la teva contrasenya en un servei, de manera que no pugui utilitzar-la per a accedir als teus altres comptes. Si, per contra, tens una mateixa clau que utilitzes per a tot, en cas que algú l&#8217;aconseguís guanyaria un accés integral a la teva </span><strong><span style="font-family: &quot;Nunito Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Helvetica, Arial, sans-serif; font-size: 1.125rem;">identitat <em>online</em></span>.</strong>&#8220;</li><li>&#8220;Una aplicació pot arribar a accedir a pràcticament tota la informació i sensors del nostre telèfon si té els <strong>permisos adequats</strong>: identitat, contactes, informació del wifi, localització GPS, SMS, trucades i fins i tot micròfon o càmera. La informació que recopila una aplicació és per tant molt major, i com a usuaris hem de decidir amb cura quines aplicacions tenen accés a quines dades en el nostre&nbsp;telèfon.&#8221; </li><li>&#8220;Existeixen diverses eines que relacionen els teus «m&#8217;agrada» o&nbsp;retuits&nbsp;amb moviments socials o ideologies&nbsp;polítiques&nbsp;afines, i això li concedeix un poder més gran al teu adversari. Com més informació generes, més fàcil és situar-te en una <strong>base de dades ideològica</strong> ben detallada, tenint en compte el teu rang d&#8217;edat, ciutat i cercle social. O pitjor encara, també existeixen eines <em>online</em> que es dediquen a classificar tota la informació que hagis generat en els teus perfils perquè amb un sol clic quedi exposada per categories.&#8221;</li><li>En la&nbsp;missatgeria&nbsp;instantània, &#8220;si algú pren la decisió personal de no protegir-se, la seva decisió individual repercuteix <em>ipso facto</em> en la seguretat i&nbsp;privadesa&nbsp;del conjunt de comunitats de les quals forma part. <strong>La seguretat és un esport d&#8217;equip</strong>: intentem que tot el nostre entorn habiliti un codi de desbloqueig i xifri l&#8217;aparell per evitar que terceres persones puguin accedir al seu contingut, que en bona part serà contingut que pot exposar la seva xarxa de contactes.&#8221;</li></ol>
+<ol><li>&#8220;Els mitjans de comunicació, <em>Wikileaks</em> i les xarxes socials&nbsp;van començar a escampar informació sobre les tècniques d&#8217;<strong>espionatge</strong> dels Estats Units i els seus aliats. Aquell degoteig de filtracions encara dura, fins al punt que gairebé s&#8217;han normalitzat les notícies sobre la <strong>vigilància massiva</strong>. Però ningú ha anat a la presó i l&#8217;espionatge continua.&#8221;</li><li>&#8220;Allò rellevant del <strong>telèfon intel·ligent</strong> no és la seva dimensió tecnològica, sinó el seu ús social: es tracta d&#8217;un aparell que portem a tot arreu amb nosaltres, que sol integrar totes les facetes de la persona (treball,&nbsp;amistats, hàbits de consum, activitat política), que serveix com a arxiu de les seves vivències i que concentra gran part (si no la totalitat) del seu <strong>historial relacional</strong>. A hores d&#8217;ara, qualsevol&nbsp;adversari sap que n&#8217;hi ha prou amb fer-se amb el control del telèfon per a accedir a un riu d&#8217;informació rellevant de manera immediata.&#8221;</li><li>&#8220;Seguint la regla d&#8217;or «no existeix una&nbsp;informació més ben protegida que aquella que no arriba a generar-se», has de desenvolupar l&#8217;art de saber quan no produir cap informació.&#8221;</li><li>&#8220;Atrapats com estem en aquest nou paradigma,&nbsp;irremeiablement&nbsp;hem d&#8217;aprendre a moure&#8217;ns en un mitjà que ens és hostil. Se&#8217;ns ha llançat al <strong>tatami&nbsp;cibernètic</strong>&nbsp;sense rebre cap instrucció prèvia, i això ens fa summament vulnerables davant d&#8217;adversaris que són més poderosos, més perseverants i més experimentats que nosaltres.&#8221;</li><li>L&#8217;<strong>anonimat</strong>, com a necessitat diferent de la seguretat o la privacitat, ha estat un recurs necessari en moltes ocasions històriques, actuant com a mesura de&nbsp;prevenció&nbsp;per limitar la superfície d&#8217;atac de l&#8217;adversari: sabut és que no pots colpejar allò que no pots veure. Ho il·lustren&nbsp;a la perfecció les filtracions d&#8217;<a href="/arxiu/2019/11/16/edward-snowden-project-tor/">Edward&nbsp;Snowden, que va haver de mantenir la seva identitat real en secret</a> per a establir&nbsp;contacte amb la premsa sense cridar l&#8217;atenció de la&nbsp;NSA&nbsp;americana. (&#8230;) Més que «seguretat», l&#8217;anonimat ofereix una protecció similar a la del <strong>camuflatge</strong>, que serveix per allargar la fase d&#8217;identificació prèvia a l&#8217;atac&#8221;.</li><li><span style="font-family: &quot;Nunito Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Helvetica, Arial, sans-serif; font-size: 1.125rem;">&#8220;L&#8217;ús d&#8217;un terminal mòbil comporta la&nbsp;monitorizació&nbsp;de la localització física aproximada per part del proveïdor i d&#8217;aquells tercers a qui el proveïdor proporcioni accés</span>. Aquesta circumstància ha d&#8217;avaluar-se també des d&#8217;un <strong>punt de vista col·lectiu</strong>. Es pot deduir que dos o més persones es desplacen juntes si els seus telèfons es van connectant a les mateixes antenes al mateix temps quan es mouen.&#8221;</li><li>&#8220;<span style="font-family: &quot;Nunito Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Helvetica, Arial, sans-serif; font-size: 1.125rem;">Cada any som testimonis de com diversos proveïdors pateixen <strong>atacs i bretxes de seguretat</strong> en què es veuen&nbsp;compromeses centenars de milers de contrasenyes: <strong>Adobe,&nbsp;LinkedIn, PlayStation</strong>&#8230; No reutilitzar claus et protegeix fins i tot en cas que un atacant arribi a descobrir quina és la teva contrasenya en un servei, de manera que no pugui utilitzar-la per a accedir als teus altres comptes. Si, per contra, tens una mateixa clau que utilitzes per a tot, en cas que algú l&#8217;aconseguís guanyaria un accés integral a la teva </span><strong><span style="font-family: &quot;Nunito Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Roboto, Helvetica, Arial, sans-serif; font-size: 1.125rem;">identitat <em>online</em></span>.</strong>&#8220;</li><li>&#8220;Una aplicació pot arribar a accedir a pràcticament tota la informació i sensors del nostre telèfon si té els <strong>permisos adequats</strong>: identitat, contactes, informació del wifi, localització GPS, SMS, trucades i fins i tot micròfon o càmera. La informació que recopila una aplicació és per tant molt major, i com a usuaris hem de decidir amb cura quines aplicacions tenen accés a quines dades en el nostre&nbsp;telèfon.&#8221; </li><li>&#8220;Existeixen diverses eines que relacionen els teus «m&#8217;agrada» o&nbsp;retuits&nbsp;amb moviments socials o ideologies&nbsp;polítiques&nbsp;afines, i això li concedeix un poder més gran al teu adversari. Com més informació generes, més fàcil és situar-te en una <strong>base de dades ideològica</strong> ben detallada, tenint en compte el teu rang d&#8217;edat, ciutat i cercle social. O pitjor encara, també existeixen eines <em>online</em> que es dediquen a classificar tota la informació que hagis generat en els teus perfils perquè amb un sol clic quedi exposada per categories.&#8221;</li><li>En la&nbsp;missatgeria&nbsp;instantània, &#8220;si algú pren la decisió personal de no protegir-se, la seva decisió individual repercuteix <em>ipso facto</em> en la seguretat i&nbsp;privadesa&nbsp;del conjunt de comunitats de les quals forma part. <strong>La seguretat és un esport d&#8217;equip</strong>: intentem que tot el nostre entorn habiliti un codi de desbloqueig i xifri l&#8217;aparell per evitar que terceres persones puguin accedir al seu contingut, que en bona part serà contingut que pot exposar la seva xarxa de contactes.&#8221;</li></ol>
 
 
 
 <p class="has-small-font-size">Nota: La traducció és nostra.</p>
 ]]></content:encoded>
 					
-					<wfw:commentRss>/2020/02/19/10-motius-resistencia-digital/feed/</wfw:commentRss>
+					<wfw:commentRss>https://latecnologa.github.io/arxiu/2020/02/19/10-motius-resistencia-digital/feed/index.xml</wfw:commentRss>
 			<slash:comments>1</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">787</post-id>	</item>
 		<item>
 		<title>Immersos en la censura digital</title>
-		<link>/2019/11/30/radiografia-censura-digital-catalunya/</link>
-					<comments>/2019/11/30/radiografia-censura-digital-catalunya/#respond</comments>
+		<link>https://latecnologa.github.io/arxiu/2019/11/30/radiografia-censura-digital-catalunya/</link>
+					<comments>https://latecnologa.github.io/arxiu/2019/11/30/radiografia-censura-digital-catalunya/#respond</comments>
 		
 		<dc:creator><![CDATA[Carles Sala i Anna Schnabel]]></dc:creator>
 		<pubDate>Sat, 30 Nov 2019 21:15:14 +0000</pubDate>
@@ -119,7 +119,7 @@
 
 
 
-<p><a rel="noreferrer noopener" aria-label=" (s'obre en una nova pestanya)" href="https://freedomhouse.org/report/freedom-world/freedom-world-2019/democracy-in-retreat" target="_blank">Un estudi de la Freedom House</a> alerta que governs de tot el món han concentrat dràsticament els esforços per <a href="/2019/10/14/enxampa-les-fake-news/">manipular els mitjans de comunicació durant el 2018</a>. I al mateix temps creixen, segons l’ONG, noves fórmules de censura: el control estatal de la connectivitat mòbil, la <a href="/2019/10/23/camuflatge-digital-hong-kong/">limitació de vídeos de reproducció instantània o ‘en streaming</a>’, ciberatacs contra opositors i defensors dels drets, noves restriccions de les Xarxes Privades Virtuals (VPN), així com, directament, represàlies i detencions de crítics, activistes i periodistes. Cadascuna és més distòpica que l’anterior i, malauradament, no ens queden tan lluny. Quins mecanismes de censura digital s’han fet servir, a Catalunya i l’Estat espanyol? Quins altres mecanismes de bloqueig en línia existeixen i on s&#8217;han produït? </p>
+<p><a rel="noreferrer noopener" aria-label=" (s'obre en una nova pestanya)" href="https://freedomhouse.org/report/freedom-world/freedom-world-2019/democracy-in-retreat" target="_blank">Un estudi de la Freedom House</a> alerta que governs de tot el món han concentrat dràsticament els esforços per <a href="/arxiu/2019/10/14/enxampa-les-fake-news/">manipular els mitjans de comunicació durant el 2018</a>. I al mateix temps creixen, segons l’ONG, noves fórmules de censura: el control estatal de la connectivitat mòbil, la <a href="/arxiu/2019/10/23/camuflatge-digital-hong-kong/">limitació de vídeos de reproducció instantània o ‘en streaming</a>’, ciberatacs contra opositors i defensors dels drets, noves restriccions de les Xarxes Privades Virtuals (VPN), així com, directament, represàlies i detencions de crítics, activistes i periodistes. Cadascuna és més distòpica que l’anterior i, malauradament, no ens queden tan lluny. Quins mecanismes de censura digital s’han fet servir, a Catalunya i l’Estat espanyol? Quins altres mecanismes de bloqueig en línia existeixen i on s&#8217;han produït? </p>
 
 
 
@@ -163,7 +163,7 @@
 
 
 
-<p>El 18 d’octubre, el domini tsunamidemocratic.cat era bloquejat “gràcies a la col·laboració de les grans teleoperadores”, segons explicava el Tsunami en un comunicat. Alhora, recomanava descarregar la seva singular aplicació, <a href="/2019/10/22/tecnologia-transforma-activisme/">concebuda per esquivar la censura</a>, i animava a utilitzar una VPN. Però el servei més útil pel Tsunami ha estat sens subte Telegram, l’aplicació russa que el president Vladimir Putin va bloquejar perquè el seu director es va negar a col·laborar amb els serveis secrets. Des de Telegram, s’ha continuat permetent l’accés a l’app, que des d’aquesta setmana <a href="https://www.producthunt.com/posts/tsunami-democratic-app" target="_blank" rel="noreferrer noopener" aria-label=" (s'obre en una nova pestanya)">també és a la principal llista de noves aplicacions i serveis tecnològics, Product Hunt:</a> un nou revés a la censura.&nbsp;</p>
+<p>El 18 d’octubre, el domini tsunamidemocratic.cat era bloquejat “gràcies a la col·laboració de les grans teleoperadores”, segons explicava el Tsunami en un comunicat. Alhora, recomanava descarregar la seva singular aplicació, <a href="/arxiu/2019/10/22/tecnologia-transforma-activisme/">concebuda per esquivar la censura</a>, i animava a utilitzar una VPN. Però el servei més útil pel Tsunami ha estat sens subte Telegram, l’aplicació russa que el president Vladimir Putin va bloquejar perquè el seu director es va negar a col·laborar amb els serveis secrets. Des de Telegram, s’ha continuat permetent l’accés a l’app, que des d’aquesta setmana <a href="https://www.producthunt.com/posts/tsunami-democratic-app" target="_blank" rel="noreferrer noopener" aria-label=" (s'obre en una nova pestanya)">també és a la principal llista de noves aplicacions i serveis tecnològics, Product Hunt:</a> un nou revés a la censura.&nbsp;</p>
 
 
 
@@ -225,18 +225,18 @@
 
 
 
-<ul><li><strong>Catàlegs d’aplicacions</strong>: Alguns dels proveïdors que bloquegen els seus continguts són els catàlegs d’aplicacions com Google Play Store o Apple Store. Quan això passa, determinades aplicacions deixen d’estar-hi disponibles per descarregar. Recentment es van observar casos d’aquests quan <a rel="noreferrer noopener" aria-label=" (s'obre en una nova pestanya)" href="https://www.eldiario.es/internacional/Apple-manifestantes-Hong-Kong-Policia_0_951205117.html" target="_blank">Apple va eliminar una aplicació amb què els manifestants de Hong Kong</a> coneixien l’ubicació de la Policia, o quan, fa tres setmanes, Quarz, portal de notícies amb sis anys de vida, desapareixia de l&#8217;App Store xinesa per la seva cobertura contínua sobre les protestes. Per altre cantó, l’app del Tsunami Democràtic no va arribar ni a donar-se d’alta al Play Store perquè s’assumia que Google la podia bloquejar.<br></li><li><strong>Xarxes Socials</strong>: Una altra de les més habituals és la censura en Xarxes Socials. A vegades, les xarxes com Twitter, Instagram o Facebook retiren continguts penjats per usuaris sota l’argument de que són inapropiats. En d’altres, els comptes dels usuaris poden arribar a ser suspesos de manera temporal o definitiva. Alguns cops, fins i tot, les Xarxes Socials ofereixen la possibilitat que els propis usuaris apliquin la censura a base de denunciar massivament i de manera sincronitzada a determinats perfils per violacions de les condicions d’ús. Per exemple, aquesta mateixa setmana, la plataforma Tiktok va haver de disculpar-se per haver bloquejat el compte d’una adolescent que <a href="/2019/11/27/el-video-duna-jove-que-alerta-sobre-els-camps-de-concentracio-de-la-xina-i-esquiva-per-ara-la-censura/">denunciava la repressió dels uigurs als seus vídeotutorials de maquillatge</a>.</li></ul>
+<ul><li><strong>Catàlegs d’aplicacions</strong>: Alguns dels proveïdors que bloquegen els seus continguts són els catàlegs d’aplicacions com Google Play Store o Apple Store. Quan això passa, determinades aplicacions deixen d’estar-hi disponibles per descarregar. Recentment es van observar casos d’aquests quan <a rel="noreferrer noopener" aria-label=" (s'obre en una nova pestanya)" href="https://www.eldiario.es/internacional/Apple-manifestantes-Hong-Kong-Policia_0_951205117.html" target="_blank">Apple va eliminar una aplicació amb què els manifestants de Hong Kong</a> coneixien l’ubicació de la Policia, o quan, fa tres setmanes, Quarz, portal de notícies amb sis anys de vida, desapareixia de l&#8217;App Store xinesa per la seva cobertura contínua sobre les protestes. Per altre cantó, l’app del Tsunami Democràtic no va arribar ni a donar-se d’alta al Play Store perquè s’assumia que Google la podia bloquejar.<br></li><li><strong>Xarxes Socials</strong>: Una altra de les més habituals és la censura en Xarxes Socials. A vegades, les xarxes com Twitter, Instagram o Facebook retiren continguts penjats per usuaris sota l’argument de que són inapropiats. En d’altres, els comptes dels usuaris poden arribar a ser suspesos de manera temporal o definitiva. Alguns cops, fins i tot, les Xarxes Socials ofereixen la possibilitat que els propis usuaris apliquin la censura a base de denunciar massivament i de manera sincronitzada a determinats perfils per violacions de les condicions d’ús. Per exemple, aquesta mateixa setmana, la plataforma Tiktok va haver de disculpar-se per haver bloquejat el compte d’una adolescent que <a href="/arxiu/2019/11/27/el-video-duna-jove-que-alerta-sobre-els-camps-de-concentracio-de-la-xina-i-esquiva-per-ara-la-censura/">denunciava la repressió dels uigurs als seus vídeotutorials de maquillatge</a>.</li></ul>
 ]]></content:encoded>
 					
-					<wfw:commentRss>/2019/11/30/radiografia-censura-digital-catalunya/feed/</wfw:commentRss>
+					<wfw:commentRss>https://latecnologa.github.io/arxiu/2019/11/30/radiografia-censura-digital-catalunya/feed/index.xml</wfw:commentRss>
 			<slash:comments>0</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">450</post-id>	</item>
 		<item>
 		<title>El vídeo sobre maquillatge que alerta dels &#8220;camps de concentració&#8221; de la Xina</title>
-		<link>/2019/11/27/el-video-duna-jove-que-alerta-sobre-els-camps-de-concentracio-de-la-xina-i-esquiva-per-ara-la-censura/</link>
-					<comments>/2019/11/27/el-video-duna-jove-que-alerta-sobre-els-camps-de-concentracio-de-la-xina-i-esquiva-per-ara-la-censura/#respond</comments>
+		<link>https://latecnologa.github.io/arxiu/2019/11/27/el-video-duna-jove-que-alerta-sobre-els-camps-de-concentracio-de-la-xina-i-esquiva-per-ara-la-censura/</link>
+					<comments>https://latecnologa.github.io/arxiu/2019/11/27/el-video-duna-jove-que-alerta-sobre-els-camps-de-concentracio-de-la-xina-i-esquiva-per-ara-la-censura/#respond</comments>
 		
 		<dc:creator><![CDATA[Anna Schnabel]]></dc:creator>
 		<pubDate>Wed, 27 Nov 2019 14:43:27 +0000</pubDate>
@@ -294,15 +294,15 @@ https://twitter.com/soIardan/status/1198664176304037890?s=20
 <p>Segons <a rel="noreferrer noopener" aria-label="El País, una de les aplicacions és Zapya (s'obre en una nova pestanya)" href="https://elpais.com/internacional/2019/11/24/actualidad/1574587603_671331.html" target="_blank">el mateix mitjà de comunicació, una de les aplicacions és Zapya</a>, creada a Pequín però desenvolupada majoritàriament a Califòrnia, que permet compartir arxius de text, fotografies i vídeos sense necessitat de connexió a Internet. Els creadors de l&#8217;aplicació es dirigeixen sovint als usuaris musulmans i els animen a celebrar festes islàmiques o a compartir l&#8217;Alcorà, mentre el sistema de vigilància xinès afegeix els qui difonen aquest tipus d&#8217;esdeveniments a la llista de sospitosos. El testimoni d&#8217;un usuari, recollit en el mateix reportatge, encara va més enllà: &#8220;Si et descarregues Zapya, la policia t&#8217;arresta&#8221;. </p>
 ]]></content:encoded>
 					
-					<wfw:commentRss>/2019/11/27/el-video-duna-jove-que-alerta-sobre-els-camps-de-concentracio-de-la-xina-i-esquiva-per-ara-la-censura/feed/</wfw:commentRss>
+					<wfw:commentRss>https://latecnologa.github.io/arxiu/2019/11/27/el-video-duna-jove-que-alerta-sobre-els-camps-de-concentracio-de-la-xina-i-esquiva-per-ara-la-censura/feed/index.xml</wfw:commentRss>
 			<slash:comments>0</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">423</post-id>	</item>
 		<item>
 		<title>La majoria de nord-americans se senten constantment vigilats</title>
-		<link>/2019/11/20/estats-units-vigilancia-ine-espanya/</link>
-					<comments>/2019/11/20/estats-units-vigilancia-ine-espanya/#respond</comments>
+		<link>https://latecnologa.github.io/arxiu/2019/11/20/estats-units-vigilancia-ine-espanya/</link>
+					<comments>https://latecnologa.github.io/arxiu/2019/11/20/estats-units-vigilancia-ine-espanya/#respond</comments>
 		
 		<dc:creator><![CDATA[La Tecnòloga]]></dc:creator>
 		<pubDate>Wed, 20 Nov 2019 11:08:48 +0000</pubDate>
@@ -335,7 +335,7 @@ https://twitter.com/soIardan/status/1198664176304037890?s=20
 
 
 
-<figure class="wp-block-image"><img loading="lazy" width="324" height="446" src="/wp-content/uploads/2019/11/image-4.png" alt="" class="wp-image-417" srcset="/wp-content/uploads/2019/11/image-4.png 324w, /wp-content/uploads/2019/11/image-4-218x300.png 218w" sizes="(max-width: 324px) 100vw, 324px" /></figure>
+<figure class="wp-block-image"><img loading="lazy" width="324" height="446" src="/arxiu/wp-content/uploads/2019/11/image-4.png" alt="" class="wp-image-417" srcset="/arxiu/wp-content/uploads/2019/11/image-4.png 324w, /arxiu/wp-content/uploads/2019/11/image-4-218x300.png 218w" sizes="(max-width: 324px) 100vw, 324px" /></figure>
 
 
 
@@ -351,7 +351,7 @@ https://twitter.com/soIardan/status/1198664176304037890?s=20
 
 
 
-<figure class="wp-block-image"><img loading="lazy" width="436" height="463" src="/wp-content/uploads/2019/11/image-5.png" alt="" class="wp-image-418" srcset="/wp-content/uploads/2019/11/image-5.png 436w, /wp-content/uploads/2019/11/image-5-283x300.png 283w" sizes="(max-width: 436px) 100vw, 436px" /></figure>
+<figure class="wp-block-image"><img loading="lazy" width="436" height="463" src="/arxiu/wp-content/uploads/2019/11/image-5.png" alt="" class="wp-image-418" srcset="/arxiu/wp-content/uploads/2019/11/image-5.png 436w, /arxiu/wp-content/uploads/2019/11/image-5-283x300.png 283w" sizes="(max-width: 436px) 100vw, 436px" /></figure>
 
 
 
@@ -363,11 +363,11 @@ https://twitter.com/soIardan/status/1198664176304037890?s=20
 
 
 
-<p>Als Estats Units, les alarmes van saltar amb l&#8217;escàndol de <a rel="noreferrer noopener" aria-label="Cambridge Analytica, que va accedir a les dades de milions d’usuaris de Facebook (s'obre en una nova pestanya)" href="https://www.netflix.com/es-en/title/80117542" target="_blank">Cambridge Analytica, que va accedir a les dades de milions d’usuaris de Facebook</a> i les va utilitzar per crear continguts a mida per manipular els votants. La setmana passada, <a rel="noreferrer noopener" href="https://www.ccma.cat/catradio/alacarta/popap/google-te-acces-a-les-dades-mediques-de-milions-de-nord-americans/audio/1054666/" target="_blank">Google va accedir a les dades mèdiques de milions de nord-americans</a>. Però aquí també passa. Les nostres aplicacions coneixen la nostra ubicació i no la mantenen en secret. Recullen dades sobre el pes, <a aria-label="els cicles menstruals i l'estat de l'embaràs i comparteixen informació sensible (s'obre en una nova pestanya)" rel="noreferrer noopener" href="https://www.eldiario.es/tecnologia/Hola-app-menstruacion-vendiendo_0_940706659.html" target="_blank">els cicles menstruals i l&#8217;estat de l&#8217;embaràs i comparteixen informació sensible</a> a empreses. La tecnologia del reconeixement facial ja ha entrat als <a aria-label="Google va accedir a les dades mèdiques de milions de nord-americans (s'obre en una nova pestanya)" href="/2019/10/07/reconeixement-facial/">aeroports de tot el món i a les escoles catalanes</a>. I aquests són només alguns exemples.  </p>
+<p>Als Estats Units, les alarmes van saltar amb l&#8217;escàndol de <a rel="noreferrer noopener" aria-label="Cambridge Analytica, que va accedir a les dades de milions d’usuaris de Facebook (s'obre en una nova pestanya)" href="https://www.netflix.com/es-en/title/80117542" target="_blank">Cambridge Analytica, que va accedir a les dades de milions d’usuaris de Facebook</a> i les va utilitzar per crear continguts a mida per manipular els votants. La setmana passada, <a rel="noreferrer noopener" href="https://www.ccma.cat/catradio/alacarta/popap/google-te-acces-a-les-dades-mediques-de-milions-de-nord-americans/audio/1054666/" target="_blank">Google va accedir a les dades mèdiques de milions de nord-americans</a>. Però aquí també passa. Les nostres aplicacions coneixen la nostra ubicació i no la mantenen en secret. Recullen dades sobre el pes, <a aria-label="els cicles menstruals i l'estat de l'embaràs i comparteixen informació sensible (s'obre en una nova pestanya)" rel="noreferrer noopener" href="https://www.eldiario.es/tecnologia/Hola-app-menstruacion-vendiendo_0_940706659.html" target="_blank">els cicles menstruals i l&#8217;estat de l&#8217;embaràs i comparteixen informació sensible</a> a empreses. La tecnologia del reconeixement facial ja ha entrat als <a aria-label="Google va accedir a les dades mèdiques de milions de nord-americans (s'obre en una nova pestanya)" href="/arxiu/2019/10/07/reconeixement-facial/">aeroports de tot el món i a les escoles catalanes</a>. I aquests són només alguns exemples.  </p>
 
 
 
-<figure class="wp-block-image"><img loading="lazy" width="419" height="403" src="/wp-content/uploads/2019/11/image-6.png" alt="" class="wp-image-420" srcset="/wp-content/uploads/2019/11/image-6.png 419w, /wp-content/uploads/2019/11/image-6-300x289.png 300w" sizes="(max-width: 419px) 100vw, 419px" /></figure>
+<figure class="wp-block-image"><img loading="lazy" width="419" height="403" src="/arxiu/wp-content/uploads/2019/11/image-6.png" alt="" class="wp-image-420" srcset="/arxiu/wp-content/uploads/2019/11/image-6.png 419w, /arxiu/wp-content/uploads/2019/11/image-6-300x289.png 300w" sizes="(max-width: 419px) 100vw, 419px" /></figure>
 
 
 
@@ -378,15 +378,15 @@ https://twitter.com/soIardan/status/1198664176304037890?s=20
 <p>Més a prop, activistes com Simona Levi, fundadora d&#8217;Xnet, treballen per <a rel="noreferrer noopener" aria-label="evitar que s'utilitzi a la gent com a conillets d'Índies (s'obre en una nova pestanya)" href="https://www.vilaweb.cat/noticies/moviments-rastrejats-opinio-simona-levi/" target="_blank">evitar que s&#8217;utilitzi a la gent &#8220;com a conillets d&#8217;Índies</a>&#8221; en allò que consideren experiments de vigilància massiva. La privadesa de les nostres dades és més que mai sobre la taula. Tot i així, és cert que el consumidor mitjà no pot actuar sobre la recollida d&#8217;informació personal i tot fa pensar que passarà un temps abans que això no canviï. </p>
 ]]></content:encoded>
 					
-					<wfw:commentRss>/2019/11/20/estats-units-vigilancia-ine-espanya/feed/</wfw:commentRss>
+					<wfw:commentRss>https://latecnologa.github.io/arxiu/2019/11/20/estats-units-vigilancia-ine-espanya/feed/index.xml</wfw:commentRss>
 			<slash:comments>0</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">391</post-id>	</item>
 		<item>
 		<title>Snowden: &#8220;Tor [The Onion Router] feia plorar els espies&#8221;</title>
-		<link>/2019/11/16/edward-snowden-project-tor/</link>
-					<comments>/2019/11/16/edward-snowden-project-tor/#comments</comments>
+		<link>https://latecnologa.github.io/arxiu/2019/11/16/edward-snowden-project-tor/</link>
+					<comments>https://latecnologa.github.io/arxiu/2019/11/16/edward-snowden-project-tor/#comments</comments>
 		
 		<dc:creator><![CDATA[Anna Schnabel]]></dc:creator>
 		<pubDate>Sat, 16 Nov 2019 12:09:16 +0000</pubDate>
@@ -437,15 +437,15 @@ https://twitter.com/soIardan/status/1198664176304037890?s=20
 <p><em>Aquest mètode de capes s&#8217;anomena &#8220;enrutament de ceba&#8221;, i d&#8217;aquí rep Tor el seu nom: les sigles en anglès d&#8217;aquest concepte, <strong>The Onion Router; l&#8217;acudit confidencial era que intentar vigilar la xarxa Tor feia plorar els espies</strong>. I aquí rau la ironia de tot el projecte: una tecnologia desenvolupada per l&#8217;Exèrcit dels Estats Units va fer al mateix temps més fàcil i més difícil la ciberintel·ligència, quan va aplicar coneixements de hacker per a protegir l&#8217;anonimat dels agents de la Intelligence Community, però només a força de garantir el mateix anonimat als adversaris, i als usuaris de tot el món. En aquest sentit, Tor és gairebé més neutral que Suïssa. A mi, personalment, <strong>Tor em canvià la vida, ja que em va tornar l&#8217;Internet de la meva infància, en permetre&#8217;m tastar lleugerament la llibertat de no sentir-me observat</strong>.</em></p>
 ]]></content:encoded>
 					
-					<wfw:commentRss>/2019/11/16/edward-snowden-project-tor/feed/</wfw:commentRss>
+					<wfw:commentRss>https://latecnologa.github.io/arxiu/2019/11/16/edward-snowden-project-tor/feed/index.xml</wfw:commentRss>
 			<slash:comments>3</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">378</post-id>	</item>
 		<item>
 		<title>Reconeixement facial II: la tecnologia que ens vigila</title>
-		<link>/2019/10/13/els-perills-del-reconeixement-facial/</link>
-					<comments>/2019/10/13/els-perills-del-reconeixement-facial/#respond</comments>
+		<link>https://latecnologa.github.io/arxiu/2019/10/13/els-perills-del-reconeixement-facial/</link>
+					<comments>https://latecnologa.github.io/arxiu/2019/10/13/els-perills-del-reconeixement-facial/#respond</comments>
 		
 		<dc:creator><![CDATA[Anna Schnabel]]></dc:creator>
 		<pubDate>Sun, 13 Oct 2019 15:25:01 +0000</pubDate>
@@ -465,7 +465,7 @@ https://twitter.com/soIardan/status/1198664176304037890?s=20
 
 
 
-<p>El reconeixement facial ens pot ser molt útil. Traduir les nostres cares en dades úniques i intransferibles pot facilitar-nos la vida, permetre&#8217;ns entrar a l&#8217;avió sense mostrar el passaport, desbloquejar el mòbil sense dibuixar el patró o pagar sense introduir el PIN. I al mateix temps, ens deixa un estol d&#8217;incògnites a l&#8217;aire. A diferència del reconeixement de veu o les empremtes dactilars, dona peu a grans perills, mentre <a rel="noreferrer noopener" aria-label="el seu ús s'expandeix acceleradament (s'obre en una nova pestanya)" href="/2019/10/09/reconeixement-facial/" target="_blank">el seu ús s&#8217;estén a gran velocitat</a>, la legislació avança lentament i les empreses i els cossos de seguretat trepitgen totes les línies vermelles. El reconeixement facial fa possible, per primer cop, que ens identifiquin des de qualsevol lloc, amb o sense el nostre consentiment, o que usurpin les nostres dades biomètriques. Un problema que no resoldrem canviant la contrasenya.  </p>
+<p>El reconeixement facial ens pot ser molt útil. Traduir les nostres cares en dades úniques i intransferibles pot facilitar-nos la vida, permetre&#8217;ns entrar a l&#8217;avió sense mostrar el passaport, desbloquejar el mòbil sense dibuixar el patró o pagar sense introduir el PIN. I al mateix temps, ens deixa un estol d&#8217;incògnites a l&#8217;aire. A diferència del reconeixement de veu o les empremtes dactilars, dona peu a grans perills, mentre <a rel="noreferrer noopener" aria-label="el seu ús s'expandeix acceleradament (s'obre en una nova pestanya)" href="/arxiu/2019/10/09/reconeixement-facial/" target="_blank">el seu ús s&#8217;estén a gran velocitat</a>, la legislació avança lentament i les empreses i els cossos de seguretat trepitgen totes les línies vermelles. El reconeixement facial fa possible, per primer cop, que ens identifiquin des de qualsevol lloc, amb o sense el nostre consentiment, o que usurpin les nostres dades biomètriques. Un problema que no resoldrem canviant la contrasenya.  </p>
 
 
 
@@ -477,11 +477,11 @@ https://twitter.com/soIardan/status/1198664176304037890?s=20
 
 
 
-<figure class="wp-block-image"><img loading="lazy" width="1088" height="726" src="/wp-content/uploads/2019/10/170518-D-DB155-006.jpg" alt="" class="wp-image-83" srcset="/wp-content/uploads/2019/10/170518-D-DB155-006.jpg 1088w, /wp-content/uploads/2019/10/170518-D-DB155-006-300x200.jpg 300w, /wp-content/uploads/2019/10/170518-D-DB155-006-1024x683.jpg 1024w, /wp-content/uploads/2019/10/170518-D-DB155-006-768x512.jpg 768w" sizes="(max-width: 1088px) 100vw, 1088px" /><figcaption>Imatge del Departament de Defensa dels EUA.</figcaption></figure>
+<figure class="wp-block-image"><img loading="lazy" width="1088" height="726" src="/arxiu/wp-content/uploads/2019/10/170518-D-DB155-006.jpg" alt="" class="wp-image-83" srcset="/arxiu/wp-content/uploads/2019/10/170518-D-DB155-006.jpg 1088w, /arxiu/wp-content/uploads/2019/10/170518-D-DB155-006-300x200.jpg 300w, /arxiu/wp-content/uploads/2019/10/170518-D-DB155-006-1024x683.jpg 1024w, /arxiu/wp-content/uploads/2019/10/170518-D-DB155-006-768x512.jpg 768w" sizes="(max-width: 1088px) 100vw, 1088px" /><figcaption>Imatge del Departament de Defensa dels EUA.</figcaption></figure>
 
 
 
-<p><a href="/2019/10/09/reconeixement-facial/">Dins les fronteres d&#8217;Europa</a>, França vol llançar enguany el seu sistema d’identificació per reconeixement facial i no en descarta el seu ús per a la vigilància. El govern alemany experimenta amb aquesta tecnologia en una concorreguda estació de tren per caçar terroristes. Les furgones policials de Gran Bretanya s&#8217;han equipat amb càmeres de reconeixement facial i, utilitzant aquest sistema, ja s&#8217;han detingut desenes de persones. Un home denuncià la Policia de Gal·les per fotografiar el seu rostre amb un sistema de reconeixement facial automàtic <a rel="noreferrer noopener" href="https://www.bbc.com/news/uk-48315979" target="_blank">mentre feia compres nadalenques</a>. </p>
+<p><a href="/arxiu/2019/10/09/reconeixement-facial/">Dins les fronteres d&#8217;Europa</a>, França vol llançar enguany el seu sistema d’identificació per reconeixement facial i no en descarta el seu ús per a la vigilància. El govern alemany experimenta amb aquesta tecnologia en una concorreguda estació de tren per caçar terroristes. Les furgones policials de Gran Bretanya s&#8217;han equipat amb càmeres de reconeixement facial i, utilitzant aquest sistema, ja s&#8217;han detingut desenes de persones. Un home denuncià la Policia de Gal·les per fotografiar el seu rostre amb un sistema de reconeixement facial automàtic <a rel="noreferrer noopener" href="https://www.bbc.com/news/uk-48315979" target="_blank">mentre feia compres nadalenques</a>. </p>
 
 
 
@@ -509,7 +509,7 @@ https://twitter.com/soIardan/status/1198664176304037890?s=20
 
 
 
-<figure class="wp-block-gallery columns-1 is-cropped"><ul class="blocks-gallery-grid"><li class="blocks-gallery-item"><figure><img loading="lazy" width="970" height="492" src="/wp-content/uploads/2019/10/security-wall-graffiti-black-wallpaper-preview.jpg" alt="" data-id="11" data-link="/2019/10/07/reconeixement-facial/security-wall-graffiti-black-wallpaper-preview/" class="wp-image-11" srcset="/wp-content/uploads/2019/10/security-wall-graffiti-black-wallpaper-preview.jpg 970w, /wp-content/uploads/2019/10/security-wall-graffiti-black-wallpaper-preview-300x152.jpg 300w, /wp-content/uploads/2019/10/security-wall-graffiti-black-wallpaper-preview-768x390.jpg 768w" sizes="(max-width: 970px) 100vw, 970px" /><figcaption class="blocks-gallery-item__caption">Obra de Banksy.</figcaption></figure></li></ul></figure>
+<figure class="wp-block-gallery columns-1 is-cropped"><ul class="blocks-gallery-grid"><li class="blocks-gallery-item"><figure><img loading="lazy" width="970" height="492" src="/arxiu/wp-content/uploads/2019/10/security-wall-graffiti-black-wallpaper-preview.jpg" alt="" data-id="11" data-link="/2019/10/07/reconeixement-facial/security-wall-graffiti-black-wallpaper-preview/" class="wp-image-11" srcset="/arxiu/wp-content/uploads/2019/10/security-wall-graffiti-black-wallpaper-preview.jpg 970w, /arxiu/wp-content/uploads/2019/10/security-wall-graffiti-black-wallpaper-preview-300x152.jpg 300w, /arxiu/wp-content/uploads/2019/10/security-wall-graffiti-black-wallpaper-preview-768x390.jpg 768w" sizes="(max-width: 970px) 100vw, 970px" /><figcaption class="blocks-gallery-item__caption">Obra de Banksy.</figcaption></figure></li></ul></figure>
 
 
 
@@ -536,15 +536,15 @@ https://twitter.com/soIardan/status/1198664176304037890?s=20
 <p>Davant l&#8217;imparable estesa del reconeixement facial, el desenvolupament d’una legislació específica és urgent, com ho és l&#8217;obertura d&#8217;un debat públic. Tot plegat, fa pensar que ens trobem davant d&#8217;un instrument que amenaça les llibertats civils, a banda de ser una eina policial perillosament inexacta. D&#8217;aquesta manera, és lògic que no s&#8217;utilitzi fins que no es valorin els possibles els danys i es prenguin totes les precaucions per evitar perjudicar les comunitats vulnerables o els drets civils. A més, com va apuntar Edward Snowden&nbsp;<a rel="noreferrer noopener" href="https://href.li/?https://www.eldiario.es/internacional/gobiernos-empezando-autoridad-plataformas-tecnologicas_0_942806555.html" target="_blank">en una entrevista al diario.es</a>, Apple, Amazon, Google o Facebook no tenen un país, però sí molts diners. I els governs intenten beneficiar-se del poder d’aquestes empreses i les empreses entenen que poden beneficiar-se amb menys regulació i l’habilitat d’influir directament sobre la legislació.  </p>
 ]]></content:encoded>
 					
-					<wfw:commentRss>/2019/10/13/els-perills-del-reconeixement-facial/feed/</wfw:commentRss>
+					<wfw:commentRss>https://latecnologa.github.io/arxiu/2019/10/13/els-perills-del-reconeixement-facial/feed/index.xml</wfw:commentRss>
 			<slash:comments>0</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">51</post-id>	</item>
 		<item>
 		<title>Reconeixement facial I: La imparable caça de rostres</title>
-		<link>/2019/10/07/reconeixement-facial/</link>
-					<comments>/2019/10/07/reconeixement-facial/#respond</comments>
+		<link>https://latecnologa.github.io/arxiu/2019/10/07/reconeixement-facial/</link>
+					<comments>https://latecnologa.github.io/arxiu/2019/10/07/reconeixement-facial/#respond</comments>
 		
 		<dc:creator><![CDATA[Anna Schnabel]]></dc:creator>
 		<pubDate>Mon, 07 Oct 2019 11:36:53 +0000</pubDate>
@@ -567,7 +567,7 @@ https://twitter.com/soIardan/status/1198664176304037890?s=20
 
 
 
-<p>A diferència d&#8217;altres sistemes d&#8217;identificació, el reconeixement facial permet convertir els nostres rostres en dades universals, úniques i permanents. La distància entre les pupil·les, la posició del nas o la longitud entre les comissures dels llavis es tradueixen en una plantilla que un ordinador compara automàticament amb milions de plantilles d’altres cares, per mitjà d&#8217;Intel·ligència Artificial. El caràcter intransferible d&#8217;aquestes dades ha impulsat en els darrers anys un camp actiu d&#8217;investigació i molts assajos per a implementar un sistema que, <a href="/2019/10/14/els-perills-del-reconeixement-facial/">malgrat tot, encara presenta errors</a>. </p>
+<p>A diferència d&#8217;altres sistemes d&#8217;identificació, el reconeixement facial permet convertir els nostres rostres en dades universals, úniques i permanents. La distància entre les pupil·les, la posició del nas o la longitud entre les comissures dels llavis es tradueixen en una plantilla que un ordinador compara automàticament amb milions de plantilles d’altres cares, per mitjà d&#8217;Intel·ligència Artificial. El caràcter intransferible d&#8217;aquestes dades ha impulsat en els darrers anys un camp actiu d&#8217;investigació i molts assajos per a implementar un sistema que, <a href="/arxiu/2019/10/14/els-perills-del-reconeixement-facial/">malgrat tot, encara presenta errors</a>. </p>
 
 
 
@@ -633,10 +633,10 @@ https://twitter.com/soIardan/status/1198664176304037890?s=20
 
 
 
-<p>El reconeixement facial ja forma part del nostre dia a dia, malgrat els <a href="/2019/10/14/els-perills-del-reconeixement-facial/">dubtes i desconfiances que aixeca arreu</a>. I, davant el desplegament d&#8217;aquesta tecnologia, organitzacions defensores dels drets es pregunten fins a quin punt val la pena perdre privacitat a canvi de la promesa d&#8217;una major seguretat. Algunes ciutats nordamericanes, com San Francisco o Berkeley, n&#8217;han prohibit l&#8217;ús. De moment, però, al tauler global, els partidaris guanyen el pols als detractors.</p>
+<p>El reconeixement facial ja forma part del nostre dia a dia, malgrat els <a href="/arxiu/2019/10/14/els-perills-del-reconeixement-facial/">dubtes i desconfiances que aixeca arreu</a>. I, davant el desplegament d&#8217;aquesta tecnologia, organitzacions defensores dels drets es pregunten fins a quin punt val la pena perdre privacitat a canvi de la promesa d&#8217;una major seguretat. Algunes ciutats nordamericanes, com San Francisco o Berkeley, n&#8217;han prohibit l&#8217;ús. De moment, però, al tauler global, els partidaris guanyen el pols als detractors.</p>
 ]]></content:encoded>
 					
-					<wfw:commentRss>/2019/10/07/reconeixement-facial/feed/</wfw:commentRss>
+					<wfw:commentRss>https://latecnologa.github.io/arxiu/2019/10/07/reconeixement-facial/feed/index.xml</wfw:commentRss>
 			<slash:comments>0</slash:comments>
 		
 		

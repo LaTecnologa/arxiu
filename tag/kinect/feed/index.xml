@@ -12,8 +12,8 @@
 
 <channel>
 	<title>Kinect &#8211; La Tecnòloga</title>
-	<atom:link href="/tag/kinect/feed/" rel="self" type="application/rss+xml" />
-	<link>/</link>
+	<atom:link href="/arxiu/tag/kinect/feed/index.xml" rel="self" type="application/rss+xml" />
+	<link>https://latecnologa.github.io/arxiu/</link>
 	<description>La revista tecnològica digital en català</description>
 	<lastBuildDate>Thu, 04 Jun 2020 22:32:03 +0000</lastBuildDate>
 	<language>ca</language>
@@ -24,16 +24,16 @@
 	<generator>https://wordpress.org/?v=5.8.2</generator>
 
 <image>
-	<url>/wp-content/uploads/2019/10/icona_64_fons_trans.png</url>
+	<url>https://latecnologa.github.io/arxiu/wp-content/uploads/2019/10/icona_64_fons_trans.png</url>
 	<title>Kinect &#8211; La Tecnòloga</title>
-	<link>/</link>
+	<link>https://latecnologa.github.io/arxiu/</link>
 	<width>32</width>
 	<height>32</height>
 </image> 
 <site xmlns="com-wordpress:feed-additions:1">177489427</site>	<item>
 		<title>Videojocs per evitar caigudes de la gent gran</title>
-		<link>/2020/03/27/videojocs-evitar-caigudes-avis/</link>
-					<comments>/2020/03/27/videojocs-evitar-caigudes-avis/#respond</comments>
+		<link>https://latecnologa.github.io/arxiu/2020/03/27/videojocs-evitar-caigudes-avis/</link>
+					<comments>https://latecnologa.github.io/arxiu/2020/03/27/videojocs-evitar-caigudes-avis/#respond</comments>
 		
 		<dc:creator><![CDATA[Anna Schnabel]]></dc:creator>
 		<pubDate>Fri, 27 Mar 2020 21:35:53 +0000</pubDate>
@@ -72,7 +72,7 @@
 <p>La proposta de la investigadora es basa en la metodologia del Disseny Centrat en l’Usuari (DCU), que busca involucrar-lo el més aviat possible en el procés per anar avaluant la usabilitat i la validesa clínica del sistema en múltiples ocasions. L&#8217;objectiu és obtenir una eina final efectiva, eficient i satisfactòria per a l&#8217;usuari tenint en compte el seu context. </p>
 ]]></content:encoded>
 					
-					<wfw:commentRss>/2020/03/27/videojocs-evitar-caigudes-avis/feed/</wfw:commentRss>
+					<wfw:commentRss>https://latecnologa.github.io/arxiu/2020/03/27/videojocs-evitar-caigudes-avis/feed/index.xml</wfw:commentRss>
 			<slash:comments>0</slash:comments>
 		
 		

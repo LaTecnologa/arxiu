@@ -12,8 +12,8 @@
 
 <channel>
 	<title>Activisme &#8211; La Tecnòloga</title>
-	<atom:link href="/tag/activisme/feed/" rel="self" type="application/rss+xml" />
-	<link>/</link>
+	<atom:link href="/arxiu/tag/activisme/feed/index.xml" rel="self" type="application/rss+xml" />
+	<link>https://latecnologa.github.io/arxiu/</link>
 	<description>La revista tecnològica digital en català</description>
 	<lastBuildDate>Fri, 05 Jun 2020 13:29:51 +0000</lastBuildDate>
 	<language>ca</language>
@@ -24,16 +24,16 @@
 	<generator>https://wordpress.org/?v=5.8.2</generator>
 
 <image>
-	<url>/wp-content/uploads/2019/10/icona_64_fons_trans.png</url>
+	<url>https://latecnologa.github.io/arxiu/wp-content/uploads/2019/10/icona_64_fons_trans.png</url>
 	<title>Activisme &#8211; La Tecnòloga</title>
-	<link>/</link>
+	<link>https://latecnologa.github.io/arxiu/</link>
 	<width>32</width>
 	<height>32</height>
 </image> 
 <site xmlns="com-wordpress:feed-additions:1">177489427</site>	<item>
 		<title>Hong Kong: 4 consells sobre camuflatge digital</title>
-		<link>/2019/10/23/camuflatge-digital-hong-kong/</link>
-					<comments>/2019/10/23/camuflatge-digital-hong-kong/#respond</comments>
+		<link>https://latecnologa.github.io/arxiu/2019/10/23/camuflatge-digital-hong-kong/</link>
+					<comments>https://latecnologa.github.io/arxiu/2019/10/23/camuflatge-digital-hong-kong/#respond</comments>
 		
 		<dc:creator><![CDATA[Anna Schnabel]]></dc:creator>
 		<pubDate>Wed, 23 Oct 2019 15:09:51 +0000</pubDate>
@@ -94,15 +94,15 @@
 <p>Si teniu alguna queixa contra el comportament de la policia en algun moment, has de recordar el número de placa, la localització, el temps i els detalls per informar de l&#8217;incident a la seva comissaria. També has de presentar una queixa al Centre de denúncies contra la policia i sol·licitar assessorament legal independent tan aviat com sigui possible.</p>
 ]]></content:encoded>
 					
-					<wfw:commentRss>/2019/10/23/camuflatge-digital-hong-kong/feed/</wfw:commentRss>
+					<wfw:commentRss>https://latecnologa.github.io/arxiu/2019/10/23/camuflatge-digital-hong-kong/feed/index.xml</wfw:commentRss>
 			<slash:comments>0</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">120</post-id>	</item>
 		<item>
 		<title>La tecnologia que pot transformar l&#8217;activisme</title>
-		<link>/2019/10/22/tecnologia-transforma-activisme/</link>
-					<comments>/2019/10/22/tecnologia-transforma-activisme/#respond</comments>
+		<link>https://latecnologa.github.io/arxiu/2019/10/22/tecnologia-transforma-activisme/</link>
+					<comments>https://latecnologa.github.io/arxiu/2019/10/22/tecnologia-transforma-activisme/#respond</comments>
 		
 		<dc:creator><![CDATA[Anna Schnabel]]></dc:creator>
 		<pubDate>Mon, 21 Oct 2019 22:07:49 +0000</pubDate>
@@ -220,7 +220,7 @@ https://twitter.com/imGeheimen/status/1184194150167650304?s=20
 <ul><li><a rel="noreferrer noopener" aria-label="TECH CRUNCH: Catalan separatists have tooled up with a decentralized app for civil disobedience (s'obre en una nova pestanya)" href="https://techcrunch.com/2019/10/17/catalan-separatists-have-tooled-up-with-a-decentralized-app-for-civil-disobedience/" target="_blank">TECH CRUNCH: Catalan separatists have tooled up with a decentralized app for civil disobedience</a>.</li><li><a rel="noreferrer noopener" aria-label="WIRED: Catalonia has created a new kind of online activism. Everyone should pay attention (s'obre en una nova pestanya)" href="https://www.wired.co.uk/article/barcelonia-riots-catalonia-protests-news" target="_blank">WIRED: Catalonia has created a new kind of online activism. Everyone should pay attention</a>.</li><li><a rel="noreferrer noopener" aria-label="XATAKA: Tsunami Democràtic, así es la app de las protestas independentistas: con sistema 'Retroshare' y códigos QR basados en la ubicación (s'obre en una nova pestanya)" style="font-size: 1.125rem;" href="https://www.xataka.com/aplicaciones/tsunami-democratic-asi-app-protestas-independentistas-sistema-retroshare-codigos-qr-basados-ubicacion" target="_blank">XATAKA: Tsunami Democràtic, así es la app de las protestas independentistas: con sistema &#8216;Retroshare&#8217; y códigos QR basados en la ubicación</a><span style="font-size: 1.125rem;">.</span></li><li><a rel="noreferrer noopener" aria-label="REGIÓ 7: Tsunami Democràtic: què és i qui hi ha al darrere? (s'obre en una nova pestanya)" href="https://www.regio7.cat/arreu-catalunya-espanya-mon/2019/10/15/que-es-tsunami-democratic/573839.html" target="_blank">REGIÓ 7: Tsunami Democràtic: què és i qui hi ha al darrere?</a></li><li><a rel="noreferrer noopener" aria-label="CATALUNYA RÀDIO: Genís Roca: &quot;L'elit de Tsunami deuen ser menys de 10 persones. Tecnològicament no els podran trobar&quot; (s'obre en una nova pestanya)" href="https://www.ccma.cat/catradio/alacarta/el-suplement/genis-roca-lelit-de-tsunami-deuen-ser-menys-de-10-persones-tecnologicament-no-els-podran-trobar/audio/1052358/" target="_blank">CATALUNYA RÀDIO: Genís Roca: &#8220;L&#8217;elit de Tsunami deuen ser menys de 10 persones. Tecnològicament no els podran trobar&#8221;</a>.</li><li><a rel="noreferrer noopener" aria-label="VIA EMPRESA: La revolta com a motor d'innovació (s'obre en una nova pestanya)" href="https://www.viaempresa.cat/opinio/genis-roca-revolta-motor-innovacio-tsunami-democratic_2076257_102.html" target="_blank">VIA EMPRESA: La revolta com a motor d&#8217;innovació</a>.</li><li><a rel="noreferrer noopener" href="https://www.eldiario.es/tecnologia/tsunami-tecnologico_0_953655054.html" target="_blank">ELDIARIO.ES: El tsunami también es tecnológico</a>.</li></ul>
 ]]></content:encoded>
 					
-					<wfw:commentRss>/2019/10/22/tecnologia-transforma-activisme/feed/</wfw:commentRss>
+					<wfw:commentRss>https://latecnologa.github.io/arxiu/2019/10/22/tecnologia-transforma-activisme/feed/index.xml</wfw:commentRss>
 			<slash:comments>0</slash:comments>
 		
 		

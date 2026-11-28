@@ -11,8 +11,8 @@
 <channel>
 	<title>
 	Comentaris a: PyData: La comunitat que impulsa el Software Científic Lliure també es reuneix a Mallorca	</title>
-	<atom:link href="/2020/01/23/pydata-mallorca-2020-software-lliure-cientific/feed/" rel="self" type="application/rss+xml" />
-	<link>/2020/01/23/pydata-mallorca-2020-software-lliure-cientific/</link>
+	<atom:link href="/arxiu/2020/01/23/pydata-mallorca-2020-software-lliure-cientific/feed/index.xml" rel="self" type="application/rss+xml" />
+	<link>https://latecnologa.github.io/arxiu/2020/01/23/pydata-mallorca-2020-software-lliure-cientific/</link>
 	<description>La revista tecnològica digital en català</description>
 	<lastBuildDate>Wed, 20 May 2020 17:59:16 +0000</lastBuildDate>
 	<sy:updatePeriod>
@@ -23,7 +23,7 @@
 	<item>
 		<title>
 		Per: Les veritats incòmodes del negoci del software &#8211; La Tecnòloga		</title>
-		<link>/2020/01/23/pydata-mallorca-2020-software-lliure-cientific/#comment-46</link>
+		<link>https://latecnologa.github.io/arxiu/2020/01/23/pydata-mallorca-2020-software-lliure-cientific/#comment-46</link>
 
 		<dc:creator><![CDATA[Les veritats incòmodes del negoci del software &#8211; La Tecnòloga]]></dc:creator>
 		<pubDate>Wed, 20 May 2020 17:59:16 +0000</pubDate>

@@ -12,8 +12,8 @@
 
 <channel>
 	<title>Cookies &#8211; La Tecnòloga</title>
-	<atom:link href="/tag/cookies/feed/" rel="self" type="application/rss+xml" />
-	<link>/</link>
+	<atom:link href="/arxiu/tag/cookies/feed/index.xml" rel="self" type="application/rss+xml" />
+	<link>https://latecnologa.github.io/arxiu/</link>
 	<description>La revista tecnològica digital en català</description>
 	<lastBuildDate>Fri, 08 May 2020 16:15:28 +0000</lastBuildDate>
 	<language>ca</language>
@@ -24,16 +24,16 @@
 	<generator>https://wordpress.org/?v=5.8.2</generator>
 
 <image>
-	<url>/wp-content/uploads/2019/10/icona_64_fons_trans.png</url>
+	<url>https://latecnologa.github.io/arxiu/wp-content/uploads/2019/10/icona_64_fons_trans.png</url>
 	<title>Cookies &#8211; La Tecnòloga</title>
-	<link>/</link>
+	<link>https://latecnologa.github.io/arxiu/</link>
 	<width>32</width>
 	<height>32</height>
 </image> 
 <site xmlns="com-wordpress:feed-additions:1">177489427</site>	<item>
 		<title>Google posa fi a les &#8216;cookies&#8217;, l&#8217;eina que rastreja els usuaris</title>
-		<link>/2020/01/15/google-elimina-chrome-cookies-privadesa/</link>
-					<comments>/2020/01/15/google-elimina-chrome-cookies-privadesa/#respond</comments>
+		<link>https://latecnologa.github.io/arxiu/2020/01/15/google-elimina-chrome-cookies-privadesa/</link>
+					<comments>https://latecnologa.github.io/arxiu/2020/01/15/google-elimina-chrome-cookies-privadesa/#respond</comments>
 		
 		<dc:creator><![CDATA[La Tecnòloga]]></dc:creator>
 		<pubDate>Wed, 15 Jan 2020 21:14:20 +0000</pubDate>
@@ -105,7 +105,7 @@
 <p>En total, més de la meitat dels llocs analitzats no tenien l&#8217;opció de rebutjar el seguiment. I dels que la tenien, només un 12,6% permetien rebutjar-lo amb igual o inferior nombre de clics necessaris per acceptar-les.</p>
 ]]></content:encoded>
 					
-					<wfw:commentRss>/2020/01/15/google-elimina-chrome-cookies-privadesa/feed/</wfw:commentRss>
+					<wfw:commentRss>https://latecnologa.github.io/arxiu/2020/01/15/google-elimina-chrome-cookies-privadesa/feed/index.xml</wfw:commentRss>
 			<slash:comments>0</slash:comments>
 		
 		

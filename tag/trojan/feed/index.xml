@@ -12,8 +12,8 @@
 
 <channel>
 	<title>trojan &#8211; La Tecnòloga</title>
-	<atom:link href="/tag/trojan/feed/" rel="self" type="application/rss+xml" />
-	<link>/</link>
+	<atom:link href="/arxiu/tag/trojan/feed/index.xml" rel="self" type="application/rss+xml" />
+	<link>https://latecnologa.github.io/arxiu/</link>
 	<description>La revista tecnològica digital en català</description>
 	<lastBuildDate>Fri, 08 May 2020 16:25:51 +0000</lastBuildDate>
 	<language>ca</language>
@@ -24,16 +24,16 @@
 	<generator>https://wordpress.org/?v=5.8.2</generator>
 
 <image>
-	<url>/wp-content/uploads/2019/10/icona_64_fons_trans.png</url>
+	<url>https://latecnologa.github.io/arxiu/wp-content/uploads/2019/10/icona_64_fons_trans.png</url>
 	<title>trojan &#8211; La Tecnòloga</title>
-	<link>/</link>
+	<link>https://latecnologa.github.io/arxiu/</link>
 	<width>32</width>
 	<height>32</height>
 </image> 
 <site xmlns="com-wordpress:feed-additions:1">177489427</site>	<item>
 		<title>Un troià capaç d&#8217;espiar a través del webcam per menys de 25 euros</title>
-		<link>/2019/12/02/un-troia-capac-despiar-a-traves-del-webcam-per-poc-mes-de-20-euros/</link>
-					<comments>/2019/12/02/un-troia-capac-despiar-a-traves-del-webcam-per-poc-mes-de-20-euros/#respond</comments>
+		<link>https://latecnologa.github.io/arxiu/2019/12/02/un-troia-capac-despiar-a-traves-del-webcam-per-poc-mes-de-20-euros/</link>
+					<comments>https://latecnologa.github.io/arxiu/2019/12/02/un-troia-capac-despiar-a-traves-del-webcam-per-poc-mes-de-20-euros/#respond</comments>
 		
 		<dc:creator><![CDATA[La Tecnòloga]]></dc:creator>
 		<pubDate>Mon, 02 Dec 2019 15:27:46 +0000</pubDate>
@@ -73,7 +73,7 @@
 
 
 
-<p>Sovint, les víctimes són enganyades amb algun tipus d&#8217;enginyeria social. De fet, sol ser la pròpia víctima qui, sense saber-ho, descarrega i executa el virus al seu ordinador. Una vegada activat, els cibercriminals poden espiar-la i robar-li les dades, però també esborrar-les, modificar-les, copiar-les o segrestar-les, <a href="/2019/11/05/com-evitar-el-ransomware-el-virus-que-recorre-europa/">tal com va fer el virus Ransomware amb la Cadena SER</a>, obligant l&#8217;emissora a interrompre el seu funcionament habitual durant vàries setmanes. </p>
+<p>Sovint, les víctimes són enganyades amb algun tipus d&#8217;enginyeria social. De fet, sol ser la pròpia víctima qui, sense saber-ho, descarrega i executa el virus al seu ordinador. Una vegada activat, els cibercriminals poden espiar-la i robar-li les dades, però també esborrar-les, modificar-les, copiar-les o segrestar-les, <a href="/arxiu/2019/11/05/com-evitar-el-ransomware-el-virus-que-recorre-europa/">tal com va fer el virus Ransomware amb la Cadena SER</a>, obligant l&#8217;emissora a interrompre el seu funcionament habitual durant vàries setmanes. </p>
 
 
 
@@ -96,7 +96,7 @@
 <ul><li>Actualitzar els sistemes de manera automatitzada i centrada.</li><li>Fer còpies de seguretat periòdiques.</li><li>Controlar els accessos, restringir l’ús d’aplicacions o d’equips no permesos.</li><li>Disposar de mitjans per navegar amb seguretat, xifrant les comunicacions i actualitzant els navegadors.</li><li>Configurar el correu electrònic amb filtres antispam i autenticació de correus entrants.</li><li>Desactivar les opcions d’Autorun i Autoplay a les unitats externes, com els USB o els CD.</li><li>Protegir la seguretat del wifi.</li><li>En el cas d’una empresa, formar els treballadors en matèria de ciberseguretat.</li></ul>
 ]]></content:encoded>
 					
-					<wfw:commentRss>/2019/12/02/un-troia-capac-despiar-a-traves-del-webcam-per-poc-mes-de-20-euros/feed/</wfw:commentRss>
+					<wfw:commentRss>https://latecnologa.github.io/arxiu/2019/12/02/un-troia-capac-despiar-a-traves-del-webcam-per-poc-mes-de-20-euros/feed/index.xml</wfw:commentRss>
 			<slash:comments>0</slash:comments>
 		
 		

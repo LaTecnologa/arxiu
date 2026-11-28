@@ -4245,7 +4245,7 @@ img.aligncenter,
 }
 
 .slick-loading .slick-list {
-	background: #fff url('/wp-content/themes/type-plus/inc/slick/ajax-loader.gif') center center no-repeat;
+	background: #fff url('/arxiu/wp-content/themes/type-plus/inc/slick/ajax-loader.gif') center center no-repeat;
 }
 
 /* Arrows */
@@ -4298,24 +4298,24 @@ img.aligncenter,
 
 .slick-prev {
 	left: 20px;
-	background-image: url('/wp-content/themes/type-plus/inc/slick/arrow-left.svg');
+	background-image: url('/arxiu/wp-content/themes/type-plus/inc/slick/arrow-left.svg');
 }
 
 [dir='rtl'] .slick-prev {
 	right: 0;
 	left: auto;
-	background-image: url('/wp-content/themes/type-plus/inc/slick/arrow-right.svg');
+	background-image: url('/arxiu/wp-content/themes/type-plus/inc/slick/arrow-right.svg');
 }
 
 .slick-next {
 	right: 20px;
-	background-image: url('/wp-content/themes/type-plus/inc/slick/arrow-right.svg');
+	background-image: url('/arxiu/wp-content/themes/type-plus/inc/slick/arrow-right.svg');
 }
 
 [dir='rtl'] .slick-next {
 	right: auto;
 	left: 0;
-	background-image: url('/wp-content/themes/type-plus/inc/slick/arrow-left.svg');
+	background-image: url('/arxiu/wp-content/themes/type-plus/inc/slick/arrow-left.svg');
 }
 
 /* Dots */
@@ -5302,12 +5302,12 @@ h2.section-heading,
 }
 
 .shop-slider .slick-prev {
-	background-image: url('/wp-content/themes/type-plus/inc/slick/arrow-left-grey.svg');
+	background-image: url('/arxiu/wp-content/themes/type-plus/inc/slick/arrow-left-grey.svg');
 	left: 10px;
 }
 
 .shop-slider .slick-next {
-	background-image: url('/wp-content/themes/type-plus/inc/slick/arrow-right-grey.svg');
+	background-image: url('/arxiu/wp-content/themes/type-plus/inc/slick/arrow-right-grey.svg');
 	right: 10px;
 }
 

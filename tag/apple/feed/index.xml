@@ -12,8 +12,8 @@
 
 <channel>
 	<title>Apple &#8211; La Tecnòloga</title>
-	<atom:link href="/tag/apple/feed/" rel="self" type="application/rss+xml" />
-	<link>/</link>
+	<atom:link href="/arxiu/tag/apple/feed/index.xml" rel="self" type="application/rss+xml" />
+	<link>https://latecnologa.github.io/arxiu/</link>
 	<description>La revista tecnològica digital en català</description>
 	<lastBuildDate>Wed, 20 May 2020 17:59:11 +0000</lastBuildDate>
 	<language>ca</language>
@@ -24,16 +24,16 @@
 	<generator>https://wordpress.org/?v=5.8.2</generator>
 
 <image>
-	<url>/wp-content/uploads/2019/10/icona_64_fons_trans.png</url>
+	<url>https://latecnologa.github.io/arxiu/wp-content/uploads/2019/10/icona_64_fons_trans.png</url>
 	<title>Apple &#8211; La Tecnòloga</title>
-	<link>/</link>
+	<link>https://latecnologa.github.io/arxiu/</link>
 	<width>32</width>
 	<height>32</height>
 </image> 
 <site xmlns="com-wordpress:feed-additions:1">177489427</site>	<item>
 		<title>Les veritats incòmodes del negoci del software</title>
-		<link>/2020/02/09/les-veritats-incomodes-del-negoci-del-software/</link>
-					<comments>/2020/02/09/les-veritats-incomodes-del-negoci-del-software/#respond</comments>
+		<link>https://latecnologa.github.io/arxiu/2020/02/09/les-veritats-incomodes-del-negoci-del-software/</link>
+					<comments>https://latecnologa.github.io/arxiu/2020/02/09/les-veritats-incomodes-del-negoci-del-software/#respond</comments>
 		
 		<dc:creator><![CDATA[Carles Sala i Anna Schnabel]]></dc:creator>
 		<pubDate>Sun, 09 Feb 2020 11:03:38 +0000</pubDate>
@@ -64,7 +64,7 @@
 
 
 
-<p>El 14 de gener, Microsoft anunciava la fi del suport per a un dels seus sistemes operatius més exitosos, Windows 7. Des d’aleshores, ja no es reparen els errors que es descobreixen i, per tant, <a rel="noreferrer noopener" aria-label=" (opens in a new tab)" href="/2019/11/05/com-evitar-el-ransomware-el-virus-que-recorre-europa/" target="_blank">ja no és segur continuar utilitzant-lo</a>. Per això, Windows ofereix dues opcions: <a rel="noreferrer noopener" aria-label=" (opens in a new tab)" href="https://www.genbeta.com/windows/microsoft-extendera-soporte-windows-7-tres-anos-a-quienes-paguen" target="_blank">o bé pagar pel suport durant tres anys més</a>, o bé <a rel="noreferrer noopener" aria-label=" (opens in a new tab)" href="https://www.xataka.com/basics/fin-soporte-windows-7-que-significa-que-implicaciones-tiene-como-actualizar-gratis-a-windows-10" target="_blank">actualitzar de manera gratuïta a Windows 10</a>. De fet, els sistemes operatius de Microsoft són, amb gran diferència, els més habituals del planeta -quasi un 90% dels usuaris fan servir alguna variant de Windows, com es pot comprovar a la gràfica de Stadista. Però aquest gegant tecnològic no té el quasi-monopoli dels sistemes operatius per casualitat. Ni tan sols per la qualitat del seu <em>software</em>. Si el seu fundador, Bill Gates, <a rel="noreferrer noopener" aria-label=" (opens in a new tab)" href="https://www.forbes.com/billionaires/#702e5e42251c" target="_blank">és un habitual de la llista dels més rics del món</a>, es deu més aviat a l’ús de pràctiques èticament qüestionables -i algunes sancionades- per atrapar a milions d’usuaris i ofegar la competència.</p>
+<p>El 14 de gener, Microsoft anunciava la fi del suport per a un dels seus sistemes operatius més exitosos, Windows 7. Des d’aleshores, ja no es reparen els errors que es descobreixen i, per tant, <a rel="noreferrer noopener" aria-label=" (opens in a new tab)" href="/arxiu/2019/11/05/com-evitar-el-ransomware-el-virus-que-recorre-europa/" target="_blank">ja no és segur continuar utilitzant-lo</a>. Per això, Windows ofereix dues opcions: <a rel="noreferrer noopener" aria-label=" (opens in a new tab)" href="https://www.genbeta.com/windows/microsoft-extendera-soporte-windows-7-tres-anos-a-quienes-paguen" target="_blank">o bé pagar pel suport durant tres anys més</a>, o bé <a rel="noreferrer noopener" aria-label=" (opens in a new tab)" href="https://www.xataka.com/basics/fin-soporte-windows-7-que-significa-que-implicaciones-tiene-como-actualizar-gratis-a-windows-10" target="_blank">actualitzar de manera gratuïta a Windows 10</a>. De fet, els sistemes operatius de Microsoft són, amb gran diferència, els més habituals del planeta -quasi un 90% dels usuaris fan servir alguna variant de Windows, com es pot comprovar a la gràfica de Stadista. Però aquest gegant tecnològic no té el quasi-monopoli dels sistemes operatius per casualitat. Ni tan sols per la qualitat del seu <em>software</em>. Si el seu fundador, Bill Gates, <a rel="noreferrer noopener" aria-label=" (opens in a new tab)" href="https://www.forbes.com/billionaires/#702e5e42251c" target="_blank">és un habitual de la llista dels més rics del món</a>, es deu més aviat a l’ús de pràctiques èticament qüestionables -i algunes sancionades- per atrapar a milions d’usuaris i ofegar la competència.</p>
 
 
 
@@ -104,7 +104,7 @@
 
 
 
-<p>Les pràctiques monopolistes de Microsoft també van arribar a la Comissió Europea (CE), que el 2000 va començar a investigar el gegant tecnològic per dos motius: la manca d’informació per assegurar la interoperabilitat -o sigui, la compatibilitat d’aquest sistema operatiu amb altres components de <em>hardware</em>-, i la incorporació del Windows Media Player, que requeria un esquema de llicències incompatible amb el <em><a href="/2020/01/23/pydata-mallorca-2020-software-lliure-cientific/">Software Lliure</a></em>. Va caler esperar quatre anys perquè la CE resolgués que la companyia de Bill Gates havia comès, efectivament, tots dos abusos i <a rel="noreferrer noopener" aria-label=" (opens in a new tab)" href="https://fsfe.org/activities/ms-vs-eu/timeline.en.html" target="_blank">li va imposar una multa de 497,2 milions de dòlars</a>.</p>
+<p>Les pràctiques monopolistes de Microsoft també van arribar a la Comissió Europea (CE), que el 2000 va començar a investigar el gegant tecnològic per dos motius: la manca d’informació per assegurar la interoperabilitat -o sigui, la compatibilitat d’aquest sistema operatiu amb altres components de <em>hardware</em>-, i la incorporació del Windows Media Player, que requeria un esquema de llicències incompatible amb el <em><a href="/arxiu/2020/01/23/pydata-mallorca-2020-software-lliure-cientific/">Software Lliure</a></em>. Va caler esperar quatre anys perquè la CE resolgués que la companyia de Bill Gates havia comès, efectivament, tots dos abusos i <a rel="noreferrer noopener" aria-label=" (opens in a new tab)" href="https://fsfe.org/activities/ms-vs-eu/timeline.en.html" target="_blank">li va imposar una multa de 497,2 milions de dòlars</a>.</p>
 
 
 
@@ -143,7 +143,7 @@
 <p>Linux ha creat els efectes especials de <a rel="noreferrer noopener" aria-label=" (opens in a new tab)" href="http://www.dicosmo.org/HoldUp/English/hijacking_the_world/" target="_blank">pel·lícules com Titanic i gestiona la distribució de correspondència</a> a l’Oficina de Correus dels Estats Units des de fa més de vint anys. Segons Stadista, ja es fa servir a un 13% dels servidors de tot el món, <a rel="noreferrer noopener" aria-label=" (opens in a new tab)" href="https://en.wikipedia.org/wiki/Usage_share_of_operating_systems" target="_blank">tot i que altres fonts eleven la xifra i compten que Linux manté una posició dominant als servidors d’Internet públics</a>. I no només això. Aquest sistema operatiu ja s’utilitza de manera habitual en disciplines tècniques <a rel="noreferrer noopener" aria-label=" (opens in a new tab)" href="https://en.wikipedia.org/wiki/List_of_Linux_adopters" target="_blank">a universitats i centres d’investigació de tot el planeta</a>. Administracions públiques d’Amèrica del Nord i de la Unió Europea estan fent la transició a Linux per la seva estabilitat i obertura del codi font que, al seu torn, és més segur. Espanya va atrevir-se a implementar les distribucions LinEx i Guadalinux el 2003 i 2004, mentre <a rel="noreferrer noopener" aria-label=" (opens in a new tab)" href="https://computerhoy.com/noticias/software/barcelona-cambiara-windows-linux-antes-2019-74335" target="_blank">Barcelona va anunciar el 2018 que passaria tota la seva infrastructura a Linux</a>.&nbsp;</p>
 ]]></content:encoded>
 					
-					<wfw:commentRss>/2020/02/09/les-veritats-incomodes-del-negoci-del-software/feed/</wfw:commentRss>
+					<wfw:commentRss>https://latecnologa.github.io/arxiu/2020/02/09/les-veritats-incomodes-del-negoci-del-software/feed/index.xml</wfw:commentRss>
 			<slash:comments>0</slash:comments>
 		
 		

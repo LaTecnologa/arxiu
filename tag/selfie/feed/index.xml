@@ -12,8 +12,8 @@
 
 <channel>
 	<title>Selfie &#8211; La Tecnòloga</title>
-	<atom:link href="/tag/selfie/feed/" rel="self" type="application/rss+xml" />
-	<link>/</link>
+	<atom:link href="/arxiu/tag/selfie/feed/index.xml" rel="self" type="application/rss+xml" />
+	<link>https://latecnologa.github.io/arxiu/</link>
 	<description>La revista tecnològica digital en català</description>
 	<lastBuildDate>Fri, 31 Jul 2020 12:24:40 +0000</lastBuildDate>
 	<language>ca</language>
@@ -24,16 +24,16 @@
 	<generator>https://wordpress.org/?v=5.8.2</generator>
 
 <image>
-	<url>/wp-content/uploads/2019/10/icona_64_fons_trans.png</url>
+	<url>https://latecnologa.github.io/arxiu/wp-content/uploads/2019/10/icona_64_fons_trans.png</url>
 	<title>Selfie &#8211; La Tecnòloga</title>
-	<link>/</link>
+	<link>https://latecnologa.github.io/arxiu/</link>
 	<width>32</width>
 	<height>32</height>
 </image> 
 <site xmlns="com-wordpress:feed-additions:1">177489427</site>	<item>
 		<title>Seducció en línia: Internet ha canviat les regles del joc?</title>
-		<link>/2020/02/27/seduccio-online-adeu-als-jocs-de-mirades/</link>
-					<comments>/2020/02/27/seduccio-online-adeu-als-jocs-de-mirades/#respond</comments>
+		<link>https://latecnologa.github.io/arxiu/2020/02/27/seduccio-online-adeu-als-jocs-de-mirades/</link>
+					<comments>https://latecnologa.github.io/arxiu/2020/02/27/seduccio-online-adeu-als-jocs-de-mirades/#respond</comments>
 		
 		<dc:creator><![CDATA[Anna Schnabel]]></dc:creator>
 		<pubDate>Thu, 27 Feb 2020 22:02:29 +0000</pubDate>
@@ -164,7 +164,7 @@
 <p>Tot i així, vuit de cada deu persones continuen convençudes que l’amor pot durar per sempre. I la majoria -dos terços dels homes i més de la meitat de les dones- creuen que sense una parella romàntica falta a la vida quelcom d&#8217;essencial. De fet, la noció d’amor etern és encara tan present que més d’un 40% prefereix romandre en una relació que no és del tot satisfactòria, que no pas estar sol. Però, igual que la tecnologia ha fet aparèixer noves formes de començar una relació, també ha propiciat noves maneres d’acabar-les. Segons el mateix informe, quasi el 60% de la gent creu que és més fàcil tallar a través d’un missatge o les xarxes socials que no pas en persona. Simplement esvaïnt-se.</p>
 ]]></content:encoded>
 					
-					<wfw:commentRss>/2020/02/27/seduccio-online-adeu-als-jocs-de-mirades/feed/</wfw:commentRss>
+					<wfw:commentRss>https://latecnologa.github.io/arxiu/2020/02/27/seduccio-online-adeu-als-jocs-de-mirades/feed/index.xml</wfw:commentRss>
 			<slash:comments>0</slash:comments>
 		
 		
